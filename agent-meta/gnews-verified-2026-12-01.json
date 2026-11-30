@@ -1,0 +1,182 @@
+[
+  {
+    "num": 1,
+    "source": "MotorTrend",
+    "title": "We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’s Fascinating Tech With Big Upside - MotorTrend",
+    "url": "https://www.motortrend.com/news/pirelli-smart-cyber-tire-tech-how-it-works",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "By collecting real-time data in a “smart” way, the new Pirelli Cyber Tire system helps make cars handle and brake better regardless of driving modes."
+  },
+  {
+    "num": 2,
+    "source": "ArsTechnica",
+    "title": "Porsche 718 Boxster prototype drive: This electric roadster is real",
+    "url": "https://arstechnica.com/cars/2026/11/fake-gears-and-real-911-dna-driving-porsches-electric-718-boxster/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null
+  },
+  {
+    "num": 3,
+    "source": "ArsTechnica",
+    "title": "No more heated seat subscriptions for cars in New York from 2027",
+    "url": "https://arstechnica.com/cars/2026/11/new-york-says-no-more-subscriptions-for-in-car-features-or-does-it/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null
+  },
+  {
+    "num": 4,
+    "source": "Evo-GN",
+    "title": "I drove a Porsche Boxster EV prototype and I'm seriously impressed. But will it sell? - Evo",
+    "url": "https://www.evo.co.uk/porsche/718-boxster/209308/new-porsche-boxster-ev-prototype-review-impressive-but-will-it-sell",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "A drive in the electric Boxster reveals Porsche has made an impressive electric sports car"
+  },
+  {
+    "num": 5,
+    "source": "Evo-GN",
+    "title": "BMW M3 (F80, 2014-2018) review – the M3 that became one of the best - Evo",
+    "url": "https://www.evo.co.uk/bmw/m3/209306/bmw-m3-f80-2014-2018-review-the-worst-m3-that-became-one-of-the-best",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The turbocharged F80 M3 took some time to find its feet, but later versions were hugely impressive performance cars"
+  },
+  {
+    "num": 6,
+    "source": "MotorTrend",
+    "title": "Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry With Ferrari - MotorTrend",
+    "url": "https://www.motortrend.com/news/2027-ford-gt41-le-mans-hypercar-what-we-know",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "Ford’s 2027 GT41 returns to Le Mans with a 5.4-liter V-8, LMDh chassis, and a mission to challenge Ferrari for the overall win."
+  },
+  {
+    "num": 7,
+    "source": "ArsTechnica",
+    "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+    "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null
+  },
+  {
+    "num": 8,
+    "source": "Evo-GN",
+    "title": "America’s Porsche 911 GT3 is exciting, but it wanted to throw me off the road - Evo",
+    "url": "https://www.evo.co.uk/corvette/z06/209313/chevrolet-corvette-z06-review-americas-911-gt3-is-unruly-and-not-in-a-good-way",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The C8-generation Corvette Z06 is the most ‘European’ yet, with a Ferrari 458-inspired V8 and a chassis tuned for the track. Here’s what it’s like on the road"
+  },
+  {
+    "num": 9,
+    "source": "MotorTrend",
+    "title": "America’s Auto Industry Was Built on Some Truly Wild Gambles - MotorTrend",
+    "url": "https://www.motortrend.com/features/wild-stories-that-shaped-american-auto-industry",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "From GM’s early battles to the Edsel and Chrysler Turbine, these seven stories reveal the ambition, mistakes, and schemes that shaped Detroit’s history."
+  },
+  {
+    "num": 10,
+    "source": "Evo-GN",
+    "title": "Electric Mazda MX-5 teased in patent filings - Evo",
+    "url": "https://www.evo.co.uk/mazda/mx-5/206222/next-generation-mazda-mx-5-what-do-we-know",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The current Mazda MX-5 might have hit its teenage years but a new one is on the way, even if it&#x27;s not deemed essential for the UK market"
+  },
+  {
+    "num": 11,
+    "source": "TopGear",
+    "title": "Here are 11 electric estates you can buy right now - Top Gear",
+    "url": "https://www.topgear.com/car-news/electric/here-are-11-electric-estates-you-can-buy-right-now",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "Plus: one more that&#x27;s coming soon. Because everyone knows an estate is infinitely cooler than an SUV"
+  },
+  {
+    "num": 12,
+    "source": "TopGear",
+    "title": "Exclusive: Gordon Murray is working on a ‘completely new’ car with a new engine - Top Gear",
+    "url": "https://www.topgear.com/car-news/interview/exclusive-gordon-murray-working-a-completely-new-car-a-new-engine",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "F1 and road car legend tells TG he’s now cooking up his next project"
+  },
+  {
+    "num": 13,
+    "source": "SupercarBlog",
+    "title": "Hennessey Venom F5 laps Top Gear track 2 secs slower than Jesko",
+    "url": "https://www.thesupercarblog.com/hennessey-venom-f5-laps-top-gear-track-2-secs-slower-than-jesko/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The Hennessey Venom F5 Revolution Evo has just been around the Top Gear test track with the Stig at the wheel. It clocked a lap time of 1 min 13.0"
+  },
+  {
+    "num": 14,
+    "source": "SupercarBlog",
+    "title": "De Tomaso P72 makes its Middle East debut in Dubai",
+    "url": "https://www.thesupercarblog.com/de-tomaso-p72-makes-its-middle-east-debut-in-dubai/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The gorgeous De Tomaso P72 made its Middle East debut recently. The supercar was unveiled during an event organized by Super Cars Majlis"
+  },
+  {
+    "num": 15,
+    "source": "TheDrive",
+    "title": "City Accused of Towing 150 Cars From Driveways and Backyards Over Expired Registration",
+    "url": "https://www.thedrive.com/news/city-accused-of-towing-dozens-of-cars-from-peoples-driveways-over-expired-registration",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "A class action lawsuit accuses a Missouri city of seizing over 150 cars from private property, including many parked in people&#039;s backyards, for the terrible crime of expired tags."
+  },
+  {
+    "num": 16,
+    "source": "InsideEVs",
+    "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+    "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": null
+  },
+  {
+    "num": 17,
+    "source": "TheDrive",
+    "title": "Genesis GV90’s Coach Doors Could Spread to Other Models: ‘We Know How To Do It’",
+    "url": "https://www.thedrive.com/news/genesis-gv90s-coach-doors-could-spread-to-other-models-we-know-how-to-do-it",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The GV90&#039;s electric platform made it easier to reinforce the structure around the doors, but Genesis&#039; director of product planning tells us the application isn&#039;t limited to EVs."
+  },
+  {
+    "num": 18,
+    "source": "InsideEVs",
+    "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+    "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": null
+  },
+  {
+    "num": 19,
+    "source": "InsideEVs",
+    "title": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+    "url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": null
+  },
+  {
+    "num": 20,
+    "source": "Motor1",
+    "title": "BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait",
+    "url": "https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": null
+  }
+]

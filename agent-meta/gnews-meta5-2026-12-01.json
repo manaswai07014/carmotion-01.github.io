@@ -1,0 +1,177 @@
+[
+  {
+    "num": 2,
+    "source": "ArsTechnica",
+    "title": "Porsche 718 Boxster prototype drive: This electric roadster is real",
+    "url": "https://arstechnica.com/cars/2026/11/fake-gears-and-real-911-dna-driving-porsches-electric-718-boxster/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null,
+    "meta": {},
+    "paras": [],
+    "fetch_err": "HTTPError: HTTP Error 405: Not Allowed",
+    "real_title": null,
+    "h1": null,
+    "content_paras": []
+  },
+  {
+    "num": 3,
+    "source": "ArsTechnica",
+    "title": "No more heated seat subscriptions for cars in New York from 2027",
+    "url": "https://arstechnica.com/cars/2026/11/new-york-says-no-more-subscriptions-for-in-car-features-or-does-it/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null,
+    "meta": {},
+    "paras": [],
+    "fetch_err": "HTTPError: HTTP Error 405: Not Allowed",
+    "real_title": null,
+    "h1": null,
+    "content_paras": []
+  },
+  {
+    "num": 7,
+    "source": "ArsTechnica",
+    "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+    "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+    "status": "HTTP_405",
+    "http_code": 405,
+    "desc": null,
+    "meta": {},
+    "paras": [],
+    "fetch_err": "HTTPError: HTTP Error 405: Not Allowed",
+    "real_title": null,
+    "h1": null,
+    "content_paras": []
+  },
+  {
+    "num": 16,
+    "source": "InsideEVs",
+    "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+    "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "Chinese automakers are racing to be approved for importation into Canada, but meanwhile, Tesla reportedly accounts for 90% of the country",
+    "meta": {
+      "description": "Chinese automakers are racing to be approved for importation into Canada, but meanwhile, Tesla reportedly accounts for 90% of the country",
+      "og:title": "Tesla Already Ate Up 90% Of Canada&#039;s Chinese EV Import Quota",
+      "og:description": "Chinese automakers are racing to be approved for importation into Canada, but meanwhile, Tesla reportedly accounts for 90% of the country",
+      "twitter:title": "Tesla Already Ate Up 90% Of Canada&#039;s Chinese EV Import Quota",
+      "twitter:description": "One Canadian legislator says that Tesla accounts for 90% of the country&#039;s Chinese EV imports since the quota launched earlier this year"
+    },
+    "paras": [],
+    "real_title": "Tesla Already Ate Up 90% Of Canada&#039;s Chinese EV Import Quota",
+    "h1": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+    "content_paras": [
+      "News News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs Chime in with article commenting.",
+      "News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs page ad skin HomeTeslaNews Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year Photo by: InsideEVs Rob Stumpf By: Rob Stumpf Nov 29, at 8:00am ET Add InsideEVs as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment Tesla reportedly leads the charts for Chinese-built vehicles imported into Canada. One Canadian legislator says that Tesla makes up 90% of the import quota thus far. Imports of the China-built Model 3 Premium have been paused until next year. Canada recently opened the door to a limited number of Chinese EVs. Companies like BYD, Geely, Xiaomi, and others now the opportunity to sell some cars in Canada (which they would very much like to do) without having to pay exorbitant tariffs.",
+      "But instead of new brands capturing more market share in the Great White North, the main company importing EVs from China right now is Tesla, as CTV reported.",
+      "Photo by: Tesla Since imports began on March 1st, the country has imported 16,291 Chinese-built EVs. That's not much in the grand scheme of Canada's auto market, but it's a chunk nonetheless. And a great deal of those are from the American EV brand..",
+      "\"90% of the quotas have gone to Tesla,\" Adam Chambers, a Canadian Member of Parliament and Vice-Chair of the Standing Committee on Industry and Technology, said, per CTV.",
+      "\"Would Canadians be happy to know so far that Tesla so far is the primary beneficiary of the Chinese electric vehicle policy? Is that the intention for that to continue for the government? Is the intention to enrich Mr. Musk?\"",
+      "Canada does not currently publish data publicly that backs up Chambers' claim, nor could it be verified with certainty by Canadian Transport Minister Steven MacKinnon, CTV says. However, MacKinnon did acknowledge that Tesla had used its manufacturing capacity in Shanghai to bring vehicles to Canada.",
+      "Tesla stopped taking orders for its Shanghai-built Model 3 Premium last month. On its website, Tesla says that orders would resume in early 2027 when Canada allocates additional quota for the American automaker to import more of its China-built vehicles."
+    ]
+  },
+  {
+    "num": 18,
+    "source": "InsideEVs",
+    "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+    "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
+    "meta": {
+      "description": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
+      "og:title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+      "og:description": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
+      "twitter:title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+      "twitter:description": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that."
+    },
+    "paras": [],
+    "real_title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+    "h1": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+    "content_paras": [
+      "News News Charging Autonomous Vehicles Battery Tech Manufacturing / Production Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs Chime in with article commenting.",
+      "News Charging Autonomous Vehicles Battery Tech Manufacturing / Production Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs page ad skin HomeFordFathomNews $30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that. Photo by: Ford Suvrat Kothari By: Suvrat Kothari Nov 28, at 9:00am ET Add InsideEVs as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment In a small corner between two conference rooms at the 2-million-square feet BlueOval Battery Park Michigan, Ford brought the upcoming Fathom electric truck’s battery pack for journalists to look at.",
+      "The Fathom will get something that’s rare in the U.S. but common on high-tech EVs in China: low-cost lithium-iron-phosphate (LFP) cells in a prismatic form factor. That combination is a key enabler of the Fathom's $29,495 starting price, and Ford said it does more than just cut costs.",
+      "Charles Poon, the vice president of vehicle hardware engineering at Ford, said the prismatic LFP cells will allow the Fathom to be low-cost and fun-to-drive.",
+      "“Those two are what enable us to deliver an affordable structure for the vehicle,” Poon said during a media roundtable at BlueOval Battery Park Michigan last week. It allowed Ford to “take out a lot of components from the vehicle and still be able to be a very fun driving very stiff vehicle,” he said.",
+      "11 Source: Ford Why LFP And Why Now Most EVs in the U.S. use cylindrical nickel-manganese-cobalt (NMC) cells. It's a well-established chemistry and form factor, known for the high energy density that gives EVs long driving range.",
+      "Chinese LFP technology, however, has narrowed the gap to NMC in energy density and performance in recent years, while keeping a cost advantage because it forgoes expensive raw materials like nickel and cobalt. That combination is why Chinese EVs offer impressive range and fast charging at affordable prices.",
+      "The cells made at BlueOval Battery Park Michigan use technology licensed from CATL, the world's largest battery maker. Ford said the cell design is unique to the company and not something available in CATL's global portfolio. LFP batteries are 20-30% cheaper than NMC ones, Ford said, which made them a good fit for a low-cost EV like the Fathom."
+    ]
+  },
+  {
+    "num": 19,
+    "source": "InsideEVs",
+    "title": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+    "url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "China",
+    "meta": {
+      "description": "China",
+      "og:title": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+      "og:description": "China",
+      "twitter:title": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+      "twitter:description": "China&#039;s car market is full of wild features, from in-car refrigerators to self-closing doors. These are my favorites. "
+    },
+    "paras": [
+      "News News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs Chime in with article commenting.",
+      "Browse this and many other websites without banner ads, personalized tracking and video ads.",
+      "News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs page ad skin HomeNewsChina 4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting China's car market is full of wild features, from in-car refrigerators to self-closing doors. These are my favorites. Photo by: Li Auto Kevin Williams By: Kevin Williams Nov 28, at 8:00am ET Add InsideEVs as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment Chinese cars are jam-packed with interesting features that aren't common in the American market. These four features are some of my favorites after driving dozens of Chinese vehicles. Capabilities like refrigerators and self-closing doors are commonplace in the Chinese market. Chinese cars are famous (or infamous, if you’re not so keen on the integration of tech into cars) for serving up a stunning amount of features and technology. As the country’s car companies race to one-up one another in a fiercely competitive market, they’ve rolled out cars that can float, deploy built-in drones, and hop in place.",
+      "It’s no wonder that many Americans are eagerly waiting for the day when they can take one of these cars home themselves. After driving dozens of Chinese EV and plug-in hybrid models, I’ve identified a few common features that I think U.S. drivers are missing out on.",
+      "Electronic automatic doors aren’t a China-specific innovation. Doors that open and close at the touch of a button are options (or standard features) on big, pricey cars like the BMW iX5, Rolls-Royce Spectre, Cadillac Escalade IQ, or the Tesla Model X.",
+      "However, while the feature tends to be primarily for cars that are deep in luxury territory in the U.S., it’s ubiquitous in China, specifically among premium EV models. All of Zeekr’s cars, for example, have the feature either standard or as an option, including the Zeekr X, a small crossover that starts at the equivalent of under $30,000."
+    ],
+    "real_title": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+    "h1": "4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting",
+    "content_paras": [
+      "News News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs Chime in with article commenting.",
+      "News Charging Autonomous Vehicles Manufacturing / Production Battery Tech Sales All news Reviews Car Reviews First Drives Test Drives E-Bike Reviews Tech Review Comparisons All reviews Features Features Podcast Opinion EV 101 Deals Buying Advice All Features Videos Podcasts Photos Newsletter Best EVs page ad skin HomeNewsChina 4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting China's car market is full of wild features, from in-car refrigerators to self-closing doors. These are my favorites. Photo by: Li Auto Kevin Williams By: Kevin Williams Nov 28, at 8:00am ET Add InsideEVs as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment Chinese cars are jam-packed with interesting features that aren't common in the American market. These four features are some of my favorites after driving dozens of Chinese vehicles. Capabilities like refrigerators and self-closing doors are commonplace in the Chinese market. Chinese cars are famous (or infamous, if you’re not so keen on the integration of tech into cars) for serving up a stunning amount of features and technology. As the country’s car companies race to one-up one another in a fiercely competitive market, they’ve rolled out cars that can float, deploy built-in drones, and hop in place.",
+      "It’s no wonder that many Americans are eagerly waiting for the day when they can take one of these cars home themselves. After driving dozens of Chinese EV and plug-in hybrid models, I’ve identified a few common features that I think U.S. drivers are missing out on.",
+      "Electronic automatic doors aren’t a China-specific innovation. Doors that open and close at the touch of a button are options (or standard features) on big, pricey cars like the BMW iX5, Rolls-Royce Spectre, Cadillac Escalade IQ, or the Tesla Model X.",
+      "However, while the feature tends to be primarily for cars that are deep in luxury territory in the U.S., it’s ubiquitous in China, specifically among premium EV models. All of Zeekr’s cars, for example, have the feature either standard or as an option, including the Zeekr X, a small crossover that starts at the equivalent of under $30,000.",
+      "Automatic doors aren’t necessarily everyone’s cup of tea, but I would argue that they make a car feel more expensive and luxurious. It didn’t take me long to get used to the process of touching a button to open the door, sitting down, and then pressing the brake to close it. Sitting in the Zeekr X, it felt like I was in my own affordable version of a Rolls-Royce—at least in one respect.",
+      "Photo by: InsideEVs China’s car market is also full of less practical features that are simply meant to be charming and cute. For example, lots of models come with fun cartoon characters and mascots baked in.",
+      "Consider Nio’s Nomi. This AI-powered mascot takes the form of an orb on the dash with eyes that blink and look around. It not only acts as an in-car Amazon Alexa-style assistant that can answer questions or tell jokes, but it reacts to things you do, like playing music. Its design has captured the creativity of Nio drivers all around China; there’s a whole culture and third-party ecosystem around making cute outfits and accessories for Nomi."
+    ]
+  },
+  {
+    "num": 20,
+    "source": "Motor1",
+    "title": "BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait",
+    "url": "https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/",
+    "status": "LIVE",
+    "http_code": 200,
+    "desc": "The V12 could return as Alpina",
+    "meta": {
+      "description": "The V12 could return as Alpina",
+      "og:title": "BMW Alpina&#039;s V12 Is Reportedly Coming, But You&#039;ll Have to Wait",
+      "og:description": "The V12 could return as Alpina",
+      "twitter:title": "BMW Alpina&#039;s V12 Is Reportedly Coming, But You&#039;ll Have to Wait",
+      "twitter:description": "BMW&#039;s luxury division reportedly has several new models planned, including a flagship powered by 12 cylinders."
+    },
+    "paras": [
+      "News Official Industry Supercars Manufacturing / Production Aftermarket / Tuning Technology All news Reviews New Car Reviews First Drives Why Buy? Comparisons Retro Reviews Pros & Cons All reviews Features Motor101 Features Lists Everything We Know Opinion State of Motion All Features Videos Photos Auto Shows Newsletter Best Cars Chime in with article commenting.",
+      "Browse this and many other websites without banner ads, personalized tracking and video ads.",
+      "Official Industry Supercars Manufacturing / Production Aftermarket / Tuning Technology All news Reviews New Car Reviews First Drives Why Buy? Comparisons Retro Reviews Pros & Cons All reviews Features Motor101 Features Lists Everything We Know Opinion State of Motion All Features Videos Photos Auto Shows Newsletter Best Cars HomeBMWNews BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait BMW's luxury division reportedly has several new models planned, including a flagship powered by 12 cylinders. Photo by: Alpina Jeff Perez By: Jeff Perez Nov 30, at 6:00pm ET Add Motor1.com as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment BMW Alpina is getting ready to launch its first models under BMW Group ownership, with the first vehicle scheduled to show up sometime next year. But the brand's future could include something even more exciting than a new B7 or XB7: the return of the V12.",
+      "According to a report from Car and Driver, citing inside sources, Alpina has several new models in the works, including multiple B7 variants, a new XB7 based on the next-generation X7, and a flagship powered by a 12-cylinder engine.",
+      "The latter isn't expected anytime soon, but BMW apparently hasn't given up on the V12 just yet.",
+      "The upcoming 7-Series-based Alpina is expected to offer six-cylinder, V8, and electric powertrain options, but the next-generation model could make room for a V12. BMW's current 7 Series (G70) debuted in 2022 and was originally expected to remain in production through 2029. A reported extension to 2032 could give BMW more time to develop its successor and a new flagship powertrain."
+    ],
+    "real_title": "BMW Alpina&#039;s V12 Is Reportedly Coming, But You&#039;ll Have to Wait",
+    "h1": "BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait",
+    "content_paras": [
+      "News Official Industry Supercars Manufacturing / Production Aftermarket / Tuning Technology All news Reviews New Car Reviews First Drives Why Buy? Comparisons Retro Reviews Pros & Cons All reviews Features Motor101 Features Lists Everything We Know Opinion State of Motion All Features Videos Photos Auto Shows Newsletter Best Cars Chime in with article commenting.",
+      "Official Industry Supercars Manufacturing / Production Aftermarket / Tuning Technology All news Reviews New Car Reviews First Drives Why Buy? Comparisons Retro Reviews Pros & Cons All reviews Features Motor101 Features Lists Everything We Know Opinion State of Motion All Features Videos Photos Auto Shows Newsletter Best Cars HomeBMWNews BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait BMW's luxury division reportedly has several new models planned, including a flagship powered by 12 cylinders. Photo by: Alpina Jeff Perez By: Jeff Perez Nov 30, at 6:00pm ET Add Motor1.com as a preferred source in Google Facebook X LinkedIn Flipboard Reddit WhatsApp E-Mail copy Share Comment BMW Alpina is getting ready to launch its first models under BMW Group ownership, with the first vehicle scheduled to show up sometime next year. But the brand's future could include something even more exciting than a new B7 or XB7: the return of the V12.",
+      "According to a report from Car and Driver, citing inside sources, Alpina has several new models in the works, including multiple B7 variants, a new XB7 based on the next-generation X7, and a flagship powered by a 12-cylinder engine.",
+      "The upcoming 7-Series-based Alpina is expected to offer six-cylinder, V8, and electric powertrain options, but the next-generation model could make room for a V12. BMW's current 7 Series (G70) debuted in 2022 and was originally expected to remain in production through 2029. A reported extension to 2032 could give BMW more time to develop its successor and a new flagship powertrain.",
+      "The next 7 Series is expected to ride on BMW's CLAR Flex architecture, which can accommodate gasoline, plug-in hybrid, extended-range EV, and fully electric powertrains. That flexibility could also make a V12 possible without requiring a dedicated platform.",
+      "BMW discontinued its twin-turbocharged 6.6-liter V12 in the M760i and 760i, ending production of its own 12-cylinder engines. Rolls-Royce, however, continues to use V12 power, making the configuration increasingly exclusive within the BMW Group.",
+      "Photo by: BMW Alpina's Future Could Extend Beyond Sedans and SUVs Alpina's upcoming lineup is expected to include the B7 sedan and XB7 SUV, with gasoline and electric variants of both. The B7 could use a turbocharged 3.0-liter inline-six or a twin-turbo 4.4-liter V8 producing as much as 600 horsepower, while the iB7 and iXB7 (or whatever they may be called) would cater to electric buyers.",
+      "The V12 isn't the only ambitious project reportedly in development, either. Alpina could also introduce a limited-production two-door flagship inspired by the Vision BMW Alpina concept shown at Villa d'Este. The four-seat coupe would reportedly sit above the regular BMW lineup, potentially positioning Alpina between BMW and Rolls-Royce while competing with Mercedes-Maybach."
+    ]
+  }
+]

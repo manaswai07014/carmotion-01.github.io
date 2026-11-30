@@ -29,7 +29,7 @@ RSS_FEEDS = [
     ('Carscoops',    'https://www.carscoops.com/feed'),
     ('InsideEVs',    'https://insideevs.com/feed/'),
     ('SupercarBlog', 'https://www.thesupercarblog.com/feed/'),
-    ('TTAC',         'https://www.thetruthaboutcars.com/feed'),
+    ('TTAC',         'https://www.thetruthaboutcars.com/feed/'),
     ('ArsTechnica',  'https://feeds.arstechnica.com/arstechnica/cars'),
 ]
 
@@ -47,6 +47,16 @@ def fix_google_news_url(url):
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
+
+# Browser-like User-Agent. The bare 'Mozilla/5.0' UA gets HTTP 429 (rate
+# limited) from Google News RSS endpoints — a full Chrome UA gets served
+# normally. 2026-11-30 confirmed: TopGear GN feed returned 429 with bare UA,
+# 10 articles with this UA on the same request.
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+)
+RSS_ACCEPT = "application/rss+xml,application/xml,text/xml,*/*"
 
 def log(msg): print(f'[{datetime.now().strftime("%H:%M")}] {msg}')
 
@@ -112,7 +122,10 @@ def fetch_feed_with_retry(name, url, retries=3, timeout=15):
     last_error = None
     for attempt in range(1, retries + 1):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            req = urllib.request.Request(url, headers={
+                'User-Agent': BROWSER_UA,
+                'Accept': RSS_ACCEPT,
+            })
             with urllib.request.urlopen(req, timeout=timeout, context=CTX) as resp:
                 raw = resp.read()
             root = ET.fromstring(raw)
@@ -162,7 +175,14 @@ def fetch_feed_with_retry(name, url, retries=3, timeout=15):
                 return []
 
         except urllib.error.HTTPError as e:
-            # Non-transient — don't retry
+            # 429 = rate limited, 503/502/504 = transient upstream — these ARE
+            # worth retrying (with backoff). 404/403/410 are genuinely
+            # non-transient. 2026-12-01: MotorTrend GN feed returned 429 and
+            # the old code bailed out immediately with zero articles.
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries:
+                log(f'HTTP {e.code} for {name} — retry {attempt}/{retries} in {2 ** attempt}s')
+                time.sleep(2 ** attempt)
+                continue
             log(f'Error fetching {name}: HTTP {e.code} ({url})')
             return []
         except urllib.error.URLError as e:

@@ -1,108 +1,107 @@
-# 📰 Daily Brief — 2026-08-10
+# 📰 Daily Brief — 2026-12-01
 
 ## ⚠️ DATA FRESHNESS
 - **Status:** ✅ LIVE (13 feeds OK)
-- **Generated:** 2026-08-10 00:00 HKT
+- **Generated:** 2026-12-01 07:04 HKT
 - **Articles:** 20
 
 ## 🏎️ Top Headlines (20 articles from 13 sources)
 
 📡 **Feeds:** TopGear: ✅, CarAndDriver: ✅, RoadandTrack: ✅, TheDrive: ✅, Jalopnik: ✅, Evo-GN: ✅, MotorTrend: ✅, Motor1: ✅, Carscoops: ✅, InsideEVs: ✅, SupercarBlog: ✅, TTAC: ✅, ArsTechnica: ✅
 
-**1. [ArsTechnica] EVgo starts building Tesla Superchargers under license**
-   🇨🇳 電動車go starts building 特斯拉 Superchargers under license
-🔗 https://arstechnica.com/cars/2026/08/evgo-starts-building-tesla-superchargers-under-license/
-
-**2. [MotorTrend] We Caught a Tesla Cybercab Prototype Charging, and It Revealed More Than Expected - MotorTrend**
-   🇨🇳 We Caught a 特斯拉 Cybercab Prototype Charging, and It R電動車ealed More Than Expected - 摩打Trend
-🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlTWGFESlllQTFONnA2M0dUMV9vZkZmMUhrbXc2YUNEcE9mNjZkX1V3X1pLamFGU0J3N1Jrck9NeUhiSDM0MFRzaGxPRHhJWHZCeTRGRndXRVpnUFAyNnZaX3RaanQyUS1ndm54a21ZUi12NWdyV3IySkt2Tm1abFE2RWJNcWxqQ0hGTjRmTXM?oc=5
+**1. [MotorTrend] We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’s Fascinating Tech With Big Upside - MotorTrend**
+   🇨🇳 We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’s Fascinating Tech With Big Upside - 摩打Trend
+🔗 https://news.google.com/rss/articles/CBMif0FVX3lxTFBON0hVcnBpa0c1SlZydUFYLUxKanhvUnZyUExvdER3Ukw0Sl85N3plR3pUTW5sZF9xNXlBVWstRzdmTkFmdkpRZDl4Z0RqZGxyemJRUDJPU0l1UVMyQVFCaGFMNVBvczhGSFo4Q2ZVejVIYjl2U1JscnpQMWwyYUE?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**3. [ArsTechnica] Pushing the limits: Infinite Machine's Olto is barely a bicycle**
-   🇨🇳 Pushing the limits: Infinite Machine's Olto is barely a bicycle
-🔗 https://arstechnica.com/cars/2026/08/pushing-the-limits-infinite-machines-olto-is-barely-a-bicycle/
+**2. [ArsTechnica] Porsche 718 Boxster prototype drive: This electric roadster is real**
+   🇨🇳 Porsche 718 Boxster prototype drive: This 電動車 roadster is real
+🔗 https://arstechnica.com/cars/2026/11/fake-gears-and-real-911-dna-driving-porsches-electric-718-boxster/
 
-**4. [TopGear] Volkswagen Golf GTI - long-term review - Top Gear**
-   🇨🇳 Volkswagen Golf GT跑車I - long-term r電動車iew - Top Gear
-🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnZ0MGxtWkdndnRhbHdJaGpJeHBGa01wdHZTVGVyaFkxWGd6S29ZY0w1YkpHaW82dXB3anVCem5DVUlTZFNFN0p5REpfQ1RzcnU5SVhfcjdVM3dLUDBPZWZzdnQzYURLalZnUlg0ZDcwZFE2bjYzWExlbEMwYmhELTB4djVlS0hNdDlWWjNnZEtaeEFZM3UyaQ?oc=5
+**3. [ArsTechnica] No more heated seat subscriptions for cars in New York from 2027**
+   🇨🇳 No more heated seat subscriptions for cars in 全新 York from 2027
+🔗 https://arstechnica.com/cars/2026/11/new-york-says-no-more-subscriptions-for-in-car-features-or-does-it/
+
+**4. [Evo-GN] I drove a Porsche Boxster EV prototype and I'm seriously impressed. But will it sell? - Evo**
+   🇨🇳 I drove a 保時捷 Boxster 電動車 prototype and I'm seriously impressed. But will it sell? - 電動車o
+🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFdTSHRra2JJY2F4VHQ1dno3WXVxckdwQnkyZXc1ZmJhelNkNlhseEdzaU9QNmtxcF9fNm1zcmNMNWpQdWZfLVFNd2o2YWhuVW1SWHMwbnZnY3lPZEEySml6SEdIY3RtQTllekVRZUlnNkx6ZkhpbDI2aDhfN24tN3hsdUI3bkdSc1lXVFVfWXVYblRsb21YZVNlZUtXM1ZEaFVINEZ3c2RPcndEaUlQYllXRFRSMXc?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**5. [ArsTechnica] China is Tesla's cash cow, but for how much longer?**
-   🇨🇳 China is Tesla's cash cow, but for how much longer?
-🔗 https://arstechnica.com/cars/2026/08/china-is-teslas-cash-cow-but-for-how-much-longer/
-
-**6. [ArsTechnica] 2027 Chevrolet Corvette Grand Sport X proves code is as important as hardware**
-   🇨🇳 2027 Ch電動車rolet Corvette Grand 運動 X proves code is as important as hardware
-🔗 https://arstechnica.com/cars/2026/08/2027-chevrolet-corvette-grand-sport-x-proves-code-is-as-important-as-hardware/
-
-**7. [TTAC] SRT Unveils 'eBoost Air' Twin-Turbo Supercharger System**
-   🇨🇳 SRT Unveils 'eBoost Air' Twin-Turbo Supercharger System
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/srt-unveils-eboost-air-twin-turbo-supercharger-system-45136015?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 Stellantis’ Street and Racing Technology (SRT) division has developed a working prototype system designed to eliminate turbo lag on its forced-inducti...
-
-**8. [InsideEVs] What To Know About California's $3,500 EV Rebate—And Which Teslas Qualify**
-   🇨🇳 What To Know About California's $3,500 電動車 Rebate—And Which Teslas Qualify
-🔗 https://insideevs.com/news/804079/california-ev-incentive-how-it-works-tesla/
-
-**9. [TTAC] Sporty and Newly Updated: 2026 Lexus IS 350**
-   🇨🇳 運動y and 全新ly Updated: 2026年 Lexus IS 350
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/sporty-and-newly-updated-2026-lexus-is-350-45136006?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 A sporty and fun sport sedan, the Lexus IS 350 AWD checks a lot of boxes for me.
-
-**10. [TTAC] Question of the Day: Does Ford Need Another Electric Pickup Truck?**
-   🇨🇳 Question of the Day: Does 福特 Need Another 電動車 皮卡 Truck?
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/question-of-the-day-does-ford-need-another-electric-pickup-truck-45136009?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 Ford Motor Co.isn’t giving up on EVs just yet.Last year, it revealed plans for its Universal Electric Vehicle platform designed to make EVs cheaper to...
-
-**11. [TTAC] Tales From the Beat — Episode 142: Informed.Now CEO Kira Shishkin**
-   🇨🇳 Tales From the Beat — Episode 142: Informed.Now CEO Kira Shishkin
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/tales-from-the-beat-episode-142-informed-now-ceo-kira-shishkin-45136000?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 A spirited conversation with Kira Shishkin, creator and CEO of news text service informed.now that looks at how it works, how stories and links are ch...
-
-**12. [MotorTrend] The Rivian R2’s Real-World Range and Charging Numbers Are Better Than You Think - MotorTrend**
-   🇨🇳 The Rivian R2’s Real-World 續航 and Charging Numbers Are Better Than You Think - 摩打Trend
-🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxQZmlFSE5WM0VOYWpEZ2J6RHV4WC0xbWtXRnRjOHd6Mm05STVwT20zMm40dE51c3ZEbFZVQ3lVNExIZVgzR2FLS2E2Wkk1X1d2ZHpNZy10a1dybUtJdE5IcXcwYnFJWFJJeEdtd0ZlclR1Y3JGSzFRczJ0TmktVHI0NjBwNGlYSVhuQlRyWVR3?oc=5
+**5. [Evo-GN] BMW M3 (F80, 2014-2018) review – the M3 that became one of the best - Evo**
+   🇨🇳 BMW M3 (F80, 2014-2018) r電動車iew – the M3 that became one of the best - 電動車o
+🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmtTa0FLZXZUTHBfdmgzYUR2R1lYQ3c1QlhyTklld2tpMmFPLW9kTGZvX2ZPUERPZEo5VjhIalgtUnNBcEVLc2g4WEgzR1ZnVmpEanE3T3ZwcTE0bzhaUFJQSnFjU2FsNGg4RGg4ZEplNkhTODB2ZGN1MklfbWxFMkw4SEdLYi1PdjR0bFlMNUw0d1VXRVlSUDd4ZmUyanF4TkV2TzBVcw?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**13. [Evo-GN] Bugatti Destrier – pictures - evo.co.uk**
-   🇨🇳 Bugatti Destrier – pictures - 電動車o.co.uk
-🔗 https://news.google.com/rss/articles/CBMib0FVX3lxTFBwZFVjT1VaNVZTaFltZFFZbUZVeWpseDVEUjBSMERzd3dOdTB3bjBRR1d4YV9tUUVidjQtWTdnZlNCTVZQR0xqdEk2UmtDXzUtdTdTQlJMTkk5Ynd2V0NfN1V0eU9BSjBOOG1vaGpQdw?oc=5
+**6. [MotorTrend] Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry With Ferrari - MotorTrend**
+   🇨🇳 Ford’s 全新 GT跑車41 Hypercar R電動車ives Its Le Mans Rivalry With 法拉利 - 摩打Trend
+🔗 https://news.google.com/rss/articles/CBMiggFBVV95cUxORWxhUkZ3U3BaMllESnZqd1FZMWhVbE9oeDR0NWdRdmU5dm9vMDJ4dzhNbVBYMnZHMWdiOTNPWC1Yb1RPaG5WMEJZSVgtNnpTXy1PMmRVVmtxajhkdG1id3I3VDVNcXd4NTJjYUxWTTByWkZwZVByODYzNnNQRGtWa2Z3?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**14. [TTAC] Ford Reveals Name for New Electric Pickup Truck: Fathom**
-   🇨🇳 Ford R電動車eals Name for 全新 電動車 皮卡 Truck: Fathom
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/ford-reveals-name-for-new-electric-pickup-truck-fathom-45136003?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 Ford’s been teasing the arrival of its first-ever midsize electric pickup truck for months now, revealing today that the name of the latest member of ...
+**7. [ArsTechnica] Ford unveils the GT41 as it hopes to win Le Mans again**
+   🇨🇳 Ford unveils the GT跑車41 as it hopes to win Le Mans again
+🔗 https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/
 
-**15. [MotorTrend] Ford’s New Small Affordable EV Truck Is Called Fathom, Not Ranchero - MotorTrend**
-   🇨🇳 Ford’s 全新 Small Affordable 電動車 Truck Is Called Fathom, Not Ranchero - 摩打Trend
-🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEVHd2g3bUJlRWdKQlF6MG50ckV6VWpzV00zUWc0SURlTjZXLWdOM3JCdDhpNlp0ZmVaM1B2WHFISzNrYWFIY1ZOZWtaQnN6MjMwSVRkUTB2bEt1blRVNXVFNFYzcU1iXzJvbHFVdGJzZnA0RmlJUGVMTW1uTmREdWZrTWE?oc=5
+**8. [Evo-GN] America’s Porsche 911 GT3 is exciting, but it wanted to throw me off the road - Evo**
+   🇨🇳 America’s 保時捷 911 GT跑車3 is exciting, but it wanted to throw me off the road - 電動車o
+🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFhyMHdoZ1ZUX3R1c1lyWnl5bHJBSUFQMHN5V2dib1FTOXRiMk01Z1BvRGIxV2p5UTdldVU0MFJTdy03YU5saDBJZmtBVGRKLVpCQzlOcTBjcEtOcjhHTXlFbE5QSmE1OXV2SGxaUGNzYk1zRkZfeDRfMl9pUDVZdE9vTmFEY2tsR01MTG1IbjUxcjdzWnN6ZDdCZUJiSy0yQTlOMXJWd3AzQ1dMTFpmT2xWbzZJaGdtYTFxZQ?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**16. [ArsTechnica] Ford picks "Fathom" for its affordable truck name, starts at $28,350**
-   🇨🇳 Ford picks "Fathom" for its affordable truck name, starts at $28,350
-🔗 https://arstechnica.com/cars/2026/08/ford-picks-fathom-for-its-affordable-truck-name-starts-at-28350/
-
-**17. [TTAC] Kia Owner Catches Dealership "Cannibalizing" Her Vehicle on Camera**
-   🇨🇳 Kia Owner Catches Dealership "Cannibalizing" Her Vehicle on Camera
-🔗 https://www.thetruthaboutcars.com/cars/news-blog/kia-owner-catches-dealership-cannibalizing-her-vehicle-on-camera-45135997?utm_medium=auto&utm_source=rss&utm_campaign=all_full
-   📝 Poullard immediately pulled out her smartphone and began recording.In the video, which quickly went viral after being posted to social media, Poullard...
-
-**18. [MotorTrend] We Keep Hearing About Solid-State Batteries. Here’s What’s Actually Coming First. - MotorTrend**
-   🇨🇳 We Keep Hearing About Solid-State Batteries. Here’s What’s Actually 來了 First. - 摩打Trend
-🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE1MYXZObG9GRW1GOTBkeWd0cF9OYWRfa3ZsVzRUNjFCTHRDM1o3TGhmSERxNUYxZ0VROFlVd1dodkNuUnRfdGY3Y25GYjhFSHhGS1U0R3BGWGlDZzQwbFpwdVo0VERfaTlRMnppRzFMUVdrQndVc21RMg?oc=5
+**9. [MotorTrend] America’s Auto Industry Was Built on Some Truly Wild Gambles - MotorTrend**
+   🇨🇳 America’s Auto Industry Was Built on Some Truly Wild Gambles - 摩打Trend
+🔗 https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEhJT0oyNjlyNzBDZ3V2cTUyWDByZlM1VExIREZKLVZwN3Z4NWZEUk5MMzRNWVY4cG1SZGh0NGhjVHAtdGlsamFjeGhYanZ3TzRTOHIySEw5UGRFUTFscmxFSVNNZU1iYzlNckxLMmJhb3ZWU09pVmF2SGRUTjlNX05ONTk1N1BOVE44?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**19. [Evo-GN] The world’s best affordable sports car has been updated, but we can’t buy it - evo.co.uk**
-   🇨🇳 The world’s best affordable 運動s car has been updated, but we can’t buy it - 電動車o.co.uk
-🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNazJibVJ6RzdPYzBhZTJiMHlsQy1raHRxczJsVDRWeVZRN3hieUw2bVdvWGtibXg0Zjk4ck01V08yc2tBcVZQYVh1VEVua3FYUExxSUhnMml4b29xRmRFa2ZSWG12b3hieFJudVFZU3dqUXBqYVlBUHNfQTByRkhlZ29TcW9nYXNmWEM1aVJOMHBRSGNRSXcxUUNWSGp3QQ?oc=5
+**10. [Evo-GN] Electric Mazda MX-5 teased in patent filings - Evo**
+   🇨🇳 電動車 萬事得 MX-5 teased in patent filings - 電動車o
+🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVByUjNDc1lyRVpOVHpoMXZOWmRRMmRub1VfWnVvRTBQOFlLQmt0cll4bVBCZlFOQ240Q0E4ZFhZWWxkM3FVUFJqVXJEMEdFMWljNFp5MjhxNXNsVTNmSWwxcFVxVkVWazBpckxaRlJRUmVHd3YyalEwdzJYU1haTUJkQjdZRW9sSnc?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
 
-**20. [TopGear] BMW iX3 50 xDrive M Sport - long-term review - Top Gear**
-   🇨🇳 BMW iX3 50 xDrive M 運動 - long-term r電動車iew - Top Gear
-🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWt2OUJjUWdrSGlVdEtnd3FjRWlXbDVQUDBHUlNBMlF6Q3pzNUgzdUdpRUluVmM1azUtTGpwZ3FCVEgta2U4cVZhbzh2YXBzWE9UV2NzNWRXLUtldU9vU2k1RnhjTzNHbHNtSndNWWM3SlFVQzE4VkVyOWk2UDB1YXk2ZFBIMjNRLWNMZDQyQlRzMkhHcmFyRXc3ZFlEZWZqdEp3WlVxT0ZmQQ?oc=5
+**11. [TopGear] Here are 11 electric estates you can buy right now - Top Gear**
+   🇨🇳 Here are 11 電動車 estates you can buy right now - Top Gear
+🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWVwc0NTdkhsNm9hQnl1bFMyZDR2QXo5NGFpZGNJX0RmVEJvbmZKOWFIOWlKQXVoc1hyNVFFVUVVcVZMa0VzUFl3eEVlczRXZ3BLN2hsdUxWQTFpRC10d3ZHaTNYdG43RFlLeklXdFJpbml3UWIzcWJ1alRBWEltLXdEc3M5b3BlQnJsa1I4OU1vY0VaMWE4?oc=5
    📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
+
+**12. [TopGear] Exclusive: Gordon Murray is working on a ‘completely new’ car with a new engine - Top Gear**
+   🇨🇳 Exclusive: Gordon Murray is working on a ‘completely 全新’ car with a 全新 引擎 - Top Gear
+🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1JPMzVYZlBkekFsQ1JPS2hGM05RNGpCU3dsaG1lNnNaUWFpaldwazNOTTRkOU9fS1NPNXI0RnlnNjQxSU85Mm80aTNDV01OcFN3Mkd6WHJlbGRGV01mQ2NUeG5VeWpsWU9ZUk11UmdTWnotaXJITDUtUWVsWjU3bGFTTFA1TUItbU9LUXhHN2VYMVE4MURyQVY2SHU2bFhFUEtHVVZIbGEwQThJ?oc=5
+   📝 Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
+
+**13. [SupercarBlog] Hennessey Venom F5 laps Top Gear track 2 secs slower than Jesko**
+   🇨🇳 Hennessey Venom F5 laps Top Gear track 2 secs slower than Jesko
+🔗 https://www.thesupercarblog.com/hennessey-venom-f5-laps-top-gear-track-2-secs-slower-than-jesko/
+   📝 The Hennessey Venom F5 Revolution Evo has just been around the Top Gear test track with the Stig at the wheel. It clocked a lap time of 1 min 13.0
+
+**14. [SupercarBlog] De Tomaso P72 makes its Middle East debut in Dubai**
+   🇨🇳 De Tomaso P72 makes its Middle East 首發 in Dubai
+🔗 https://www.thesupercarblog.com/de-tomaso-p72-makes-its-middle-east-debut-in-dubai/
+   📝 The gorgeous De Tomaso P72 made its Middle East debut recently. The supercar was unveiled during an event organized by Super Cars Majlis
+
+**15. [TheDrive] City Accused of Towing 150 Cars From Driveways and Backyards Over Expired Registration**
+   🇨🇳 City Accused of Towing 150 Cars From Driveways and Backyards Over Expired Registration
+🔗 https://www.thedrive.com/news/city-accused-of-towing-dozens-of-cars-from-peoples-driveways-over-expired-registration
+   📝 A class action lawsuit accuses a Missouri city of seizing over 150 cars from private property, including many parked in people&#039;s backyards, for t...
+
+**16. [InsideEVs] Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota**
+   🇨🇳 Tesla Already Ate Up 90% Of Canada's Chinese 電動車 Import Quota
+🔗 https://insideevs.com/news/816536/tesla-china-ev-import-canada/
+
+**17. [TheDrive] Genesis GV90’s Coach Doors Could Spread to Other Models: ‘We Know How To Do It’**
+   🇨🇳 Genesis GV90’s Coach Doors Could Spread to Other Models: ‘We Know How To Do It’
+🔗 https://www.thedrive.com/news/genesis-gv90s-coach-doors-could-spread-to-other-models-we-know-how-to-do-it
+   📝 The GV90&#039;s electric platform made it easier to reinforce the structure around the doors, but Genesis&#039; director of product planning tells us ...
+
+**18. [InsideEVs] $30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible**
+   🇨🇳 $30,000 福特 Fathom: Inside The Structural LFP 電池 That Makes It All Possible
+🔗 https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/
+
+**19. [InsideEVs] 4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting**
+   🇨🇳 4 Of The Coolest Chinese Car Features That Americans Are Missing Out On, From Fridges To Lighting
+🔗 https://insideevs.com/news/816685/chinese-ev-features-wild-four/
+
+**20. [Motor1] BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait**
+   🇨🇳 BMW Alpina's V12 Is Reportedly 來了, But You'll Have to Wait
+🔗 https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/
 
 ---
-*🤖 Auto-generated at 2026-08-10 00:00*
+*🤖 Auto-generated at 2026-12-01 07:05*
 *📊 Data: 20 articles with summaries from 9 RSS feeds*
