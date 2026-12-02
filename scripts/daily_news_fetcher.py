@@ -336,8 +336,18 @@ Brand translations: {brand_glossary}
         translations = []
         for line in response_text.split('\n'):
             line = line.strip()
-            # Skip empty lines and explanatory lines
-            if not line or re.match(r'^[A-Z][a-z]', line) or line.startswith(('Here', 'The', 'A ', 'This', 'These', 'That')):
+            # W100 (2026-12-02): the old guard skipped ANY line starting with
+            # an uppercase letter followed by a lowercase one — which silently
+            # dropped legitimate Chinese translations whose first word is a
+            # Latin brand name (Stellantis / Audi / Porsche / Toyota / Ford /
+            # Nissan / BMW ...). That is why the LLM returned 18/20 and the
+            # whole batch fell back to the glossary (producing the known
+            # "電動車o.co.uk" / "GT跑車I" garbage). We now only drop lines that
+            # are clearly meta-commentary in English, not brand-led lines.
+            if not line:
+                continue
+            # Drop obvious meta/preamble lines (English commentary only)
+            if re.match(r'^(Here|Here are|These are|This is|That is|Note|Sure|Certainly)\b', line):
                 continue
             # Remove leading numbers/dots like "1. " or "1) "
             line = re.sub(r'^[\d\.\)\-]+\s*', '', line).strip()

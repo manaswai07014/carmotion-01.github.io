@@ -19,7 +19,7 @@ Usage:
     python3 scripts/news_to_website.py --date 2026-07-19
     python3 scripts/news_to_website.py --dry-run
 """
-import os, re, sys, json, argparse, datetime, urllib.parse
+import os, re, sys, json, argparse, datetime, urllib.parse, time
 from pathlib import Path
 
 BASE     = Path(os.path.expanduser("~/car-evolution-project"))
@@ -64,7 +64,10 @@ SLUG_WS  = re.compile(r"[\s_-]+")
 # Articles whose fetched body has fewer than this many words (combined
 # across all paragraphs) are skipped. This drops short/brief news items
 # and ensures every published post has substantial source content.
-MIN_BODY_WORDS = 800
+# W100 (2026-12-02): this had silently drifted to 800 (commit dd5eaae,
+# 2026-08-09) even though the boss directive and the skill reference both
+# say 1000. Restored to 1000 to match the directive.
+MIN_BODY_WORDS = 1000
 
 
 def slugify(text, maxlen=70):
@@ -476,10 +479,36 @@ def _load_llm_config():
             except Exception:
                 pass
     if nv_key and nv_base:
+        # W100 (2026-12-02): the model MUST be read from ~/.hermes/.env as well as
+        # os.environ. Under cron the shell env is minimal, so os.environ misses
+        # RECIPE_NVIDIA_MODEL and the literal default below was used — but
+        # deepseek-ai/deepseek-v4.1-flash hit end-of-life on 2026-11-16 and every
+        # LLM rephrase returned HTTP 410, silently degrading 100% of articles to
+        # the regex engine (LLM rephrased: 0 / fallback: 6 every day since).
+        # env_vals wins over the dead default; os.environ still overrides it.
+        nv_model = (
+            os.environ.get("RECIPE_NVIDIA_MODEL")
+            or env_vals.get("RECIPE_NVIDIA_MODEL")
+            or ""
+        )
+        if not nv_model:
+            # Last resort: config.yaml model.default, then a known-live model.
+            try:
+                cfg_y = _yaml.safe_load(
+                    (Path.home() / ".hermes" / "config.yaml").read_text()
+                ) or {}
+                nv_model = (cfg_y.get("model") or {}).get("default") or ""
+            except Exception:
+                nv_model = ""
+        nv_model = nv_model or "minimaxai/minimax-m3.1-flash"
+        if "deepseek-v4.1-flash" in nv_model:
+            print(f"  [LLM] WARNING: configured model {nv_model} is EOL (410) — "
+                  f"overriding with minimaxai/minimax-m3.1-flash")
+            nv_model = "minimaxai/minimax-m3.1-flash"
         return {
             "api_key": nv_key,
             "base_url": nv_base.rstrip("/"),
-            "model": os.environ.get("RECIPE_NVIDIA_MODEL", "deepseek-ai/deepseek-v4.1-flash"),
+            "model": nv_model,
             "provider_type": "openai",
         }
 
@@ -625,17 +654,59 @@ def _llm_rephrase(title: str, source: str, brand: str, tags: list,
                 print("  [LLM] openai lib not installed - falling back")
                 return ""
             client = OpenAI(api_key=cfg["api_key"], base_url=cfg["base_url"])
-            resp = client.chat.completions.create(
-                model=cfg["model"],
-                messages=[
-                    {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_prompt},
-                ],
-                temperature=0.6,
-                max_tokens=900,
-                timeout=timeout,
-            )
+            # W100 (2026-12-02): max_tokens=900 was too small for the 1000-word
+            # target AND the model emits a reasoning trace first. Measured with
+            # the live API: max_tokens=900 -> finish_reason=length, content=""
+            # (3954 chars of reasoning_content eaten the budget). max_tokens=900
+            # + thinking-off -> 714 words, finish_reason=stop. So we keep a
+            # generous budget and disable thinking, retrying plain as fallback.
+            #
+            # W100 (2026-12-02): the bare OpenAI client had NO retry, so a single
+            # transient NVIDIA HTTP 429 (rate limit — observed on the same day
+            # this job also failed) silently degraded the whole article to the
+            # regex engine. Now we retry with backoff on 429/5xx before giving up.
+            def _call(max_tokens, extra_body=None):
+                kwargs = dict(
+                    model=cfg["model"],
+                    messages=[
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt},
+                    ],
+                    temperature=0.6,
+                    max_tokens=max_tokens,
+                    timeout=timeout,
+                )
+                if extra_body is not None:
+                    kwargs["extra_body"] = extra_body
+                return client.chat.completions.create(**kwargs)
+
+            def _with_retry(label, max_tokens, extra_body=None, attempts=3):
+                last_exc = None
+                for attempt in range(1, attempts + 1):
+                    try:
+                        return _call(max_tokens, extra_body)
+                    except Exception as exc:  # noqa: BLE001
+                        last_exc = exc
+                        msg = str(exc)
+                        transient = ("429" in msg or "Too Many Requests" in msg
+                                     or "500" in msg or "502" in msg
+                                     or "503" in msg or "504" in msg)
+                        if not transient or attempt == attempts:
+                            raise
+                        wait = 10 * attempt
+                        print(f"  [LLM] {label} transient error (attempt "
+                              f"{attempt}/{attempts}): {msg[:120]} — retrying in {wait}s")
+                        time.sleep(wait)
+                raise last_exc  # pragma: no cover
+
+            resp = _with_retry("thinking-off", 3000,
+                               {"chat_template_kwargs": {"thinking": False}})
             text = resp.choices[0].message.content or ""
+            if not text.strip():
+                # thinking-off rejected or model still reasoned — retry plain
+                print("  [LLM] thinking-off returned empty content — retrying plain")
+                resp = _with_retry("plain", 3000)
+                text = resp.choices[0].message.content or ""
 
         # Strip any leading/trailing whitespace + stray markdown fences
         text = text.strip()
