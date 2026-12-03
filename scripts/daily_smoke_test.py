@@ -167,6 +167,58 @@ def check_brief_completeness() -> list[str]:
     return problems
 
 
+def check_published_post_quality(today: str) -> list[str]:
+    """W101 (2026-12-03): check what the READERS actually got, not just the log.
+
+    The pipeline log is a historical record of the 00:00 run. When that run
+    degrades (e.g. the 2026-12-03 timeout incident), the log stays red even
+    after the posts have been repaired and republished. Worse, a green log
+    can coexist with short posts if the LLM path is skipped.
+
+    So check the actual published files for today: every post must have the
+    three required sections and a body of at least MIN_BODY_WORDS (1000),
+    which is the boss directive (2026-08-09). The regex-engine fallback
+    emits ~250-400 word stubs, so this check catches real degradation
+    regardless of what the log says.
+    """
+    problems = []
+    posts_dir = BASE / "website" / "_posts"
+    posts = sorted(posts_dir.glob(f"{today}-*.md"))
+    if not posts:
+        problems.append(
+            f"Published posts: no {today}-*.md files in website/_posts/ — "
+            f"the site has no article for today")
+        return problems
+
+    MIN_WORDS = 1000
+    junk_line = re.compile(
+        r"^\s*(Craigslist|Follow Jalopnik on Google:?|Add to favorites|"
+        r"In this morning's edition|From Automotive News:)\s*$",
+        re.MULTILINE)
+
+    for p in posts:
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        body = text.split("---", 2)[-1] if text.startswith("---") else text
+        words = len(body.split())
+        sections = all(s in body for s in ("## The Story", "## Why It Matters",
+                                           "## CarMotion Daily's Take"))
+        junk = junk_line.findall(body)
+        if words < MIN_WORDS:
+            problems.append(
+                f"Published post '{p.name}': body is {words} words "
+                f"(min {MIN_WORDS}) — the LLM rephrase did not produce the "
+                f"full rewrite")
+        if not sections:
+            problems.append(
+                f"Published post '{p.name}': missing one of the required "
+                f"sections (The Story / Why It Matters / CarMotion Daily's Take)")
+        if junk:
+            problems.append(
+                f"Published post '{p.name}': leaked boilerplate lines "
+                f"{sorted(set(junk))} — the regex fallback engine ran")
+    return problems
+
+
 def main():
     now = datetime.now().strftime('%Y-%m-%d %H:%M HKT')
     today = datetime.now().strftime('%Y-%m-%d')
@@ -204,7 +256,18 @@ def main():
     else:
         print("  ✅ pipeline log present, LLM counters look healthy")
 
-    # 3. W100: brief completeness (headline count + links + corruption)
+    # 3. W101: published post quality — what the readers actually got
+    print("\n📰 Published Post Quality:")
+    post_problems = check_published_post_quality(today)
+    if post_problems:
+        for p in post_problems:
+            print(f"  ❌ {p}")
+        problems.extend(post_problems)
+    else:
+        n_posts = len(list((BASE / "website" / "_posts").glob(f"{today}-*.md")))
+        print(f"  ✅ {n_posts} post(s): 1000+ words, 3 sections, no boilerplate")
+
+    # 4. W100: brief completeness (headline count + links + corruption)
     print("\n📰 Daily Brief Completeness:")
     brief_problems = check_brief_completeness()
     if brief_problems:
