@@ -185,7 +185,14 @@ def main():
         # W97 (2026-10-23): raised 300 → 1200. news_to_website.py makes several
         # LLM calls (3 article rephrases + metadata) and the shared llm_client now
         # routes them through NVIDIA, which is slower per call than MiniMax was.
-        timeout=1200,
+        #
+        # W101 (2026-12-03): raised 1200 → 2400. The per-article LLM rephrase
+        # timeout is now 240s (measured 60-150s per real call) and a timeout is
+        # now retried, so the worst case per article is ~240s + backoff. Three
+        # articles plus body fetches, image downloads and metadata calls no
+        # longer fit inside 1200s — the step was being killed mid-run, which
+        # produced exactly the "LLM rephrased: 0" symptom this budget hides.
+        timeout=2400,
     )
     if not ok2:
         print("\n⚠️ Step 2 had issues — continuing to git anyway")
@@ -202,7 +209,13 @@ def main():
 
     # Parse LLM stats from captured log
     llm_success = sum(1 for l in log_lines if "[LLM] + rewrite generated" in l)
-    llm_fallback = sum(1 for l in log_lines if "falling back" in l.lower() or "fell back" in l.lower())
+    # W101 (2026-12-03): the old expression matched BOTH
+    #   "[LLM] call failed: ... - falling back to regex engine"   AND
+    #   "[LLM] fell back to regex engine for this article"
+    # so every failed article was counted twice (3 articles -> "fallback: 6").
+    # Count only the per-article marker emitted by rewrite_content().
+    llm_fallback = sum(1 for l in log_lines
+                       if "fell back to regex engine for this article" in l.lower())
     llm_disabled = any("disabled (--no-llm)" in l for l in log_lines)
 
     # Step 3: Git commit + push

@@ -550,8 +550,21 @@ def _load_llm_config():
 
 
 _LLM_CFG_CACHE = None
+
+# W101 (2026-12-03): the rephrase payload is a 1000+ word rewrite. Measured
+# against the live NVIDIA endpoint (minimaxai/minimax-m3.1-flash) on
+# 2026-12-03 with a real Jalopnik article body: 147.4s; synthetic bodies:
+# 60.6s and 130.7s. The old timeout=60 therefore timed out on essentially
+# every article, so the pipeline silently published regex-engine stubs
+# (282-366 words instead of 1000+) with leaked boilerplate, while the daily
+# smoke test still reported the run as OK. Default raised to 240s (~60%
+# headroom over the slowest observed call) and made overridable via
+# LLM_REPHRASE_TIMEOUT without touching any credential or system env.
+LLM_REPHRASE_TIMEOUT = int(os.environ.get("LLM_REPHRASE_TIMEOUT", "240"))
+
+
 def _llm_rephrase(title: str, source: str, brand: str, tags: list,
-                   paragraphs: list, lede: str = "", timeout: int = 60) -> str:
+                   paragraphs: list, lede: str = "", timeout: int = None) -> str:
     """
     Call the configured LLM once to produce a factually-faithful,
     originally-worded rewrite of an article body. Returns the rewritten text
@@ -573,6 +586,19 @@ def _llm_rephrase(title: str, source: str, brand: str, tags: list,
 
     cfg = _LLM_CFG_CACHE
     provider_type = cfg.get("provider_type", "openai")
+
+    # W101 (2026-12-03): resolve the effective timeout. An explicit argument
+    # wins; otherwise use LLM_REPHRASE_TIMEOUT (default 240s, see the constant
+    # above). A timeout of 60 (the old hardcoded value) is rejected outright
+    # because it is provably too short for a 1000-word rewrite and silently
+    # degrades every article to the regex engine.
+    if timeout is None:
+        timeout = LLM_REPHRASE_TIMEOUT
+    if timeout < 120:
+        print(f"  [LLM] WARNING: timeout={timeout}s is too short for a "
+              f"1000-word rewrite — raising to {LLM_REPHRASE_TIMEOUT}s")
+        timeout = LLM_REPHRASE_TIMEOUT
+    print(f"  [LLM] model={cfg.get('model')} timeout={timeout}s")
 
     # Join paragraphs into full source text. Cap at ~12000 chars — enough for
     # a 1000+ word rewrite without truncating mid-paragraph. The 1000-word
@@ -653,7 +679,16 @@ def _llm_rephrase(title: str, source: str, brand: str, tags: list,
             except ImportError:
                 print("  [LLM] openai lib not installed - falling back")
                 return ""
-            client = OpenAI(api_key=cfg["api_key"], base_url=cfg["base_url"])
+            # W101 (2026-12-03): max_retries=0 on the SDK client. The OpenAI
+            # SDK retries timeouts/connection errors internally (default
+            # max_retries=2), which is blind here: a 60s timeout became 183s
+            # of wall clock per article and still failed, and with the new
+            # 240s timeout it would become 720s per article — blowing past the
+            # pipeline's 1200s Step 2 budget for 3 articles. We do our own
+            # targeted retry below (429/5xx only, with backoff), so the SDK's
+            # blind retry is redundant and harmful.
+            client = OpenAI(api_key=cfg["api_key"], base_url=cfg["base_url"],
+                            max_retries=0)
             # W100 (2026-12-02): max_tokens=900 was too small for the 1000-word
             # target AND the model emits a reasoning trace first. Measured with
             # the live API: max_tokens=900 -> finish_reason=length, content=""
@@ -691,7 +726,14 @@ def _llm_rephrase(title: str, source: str, brand: str, tags: list,
                         transient = ("429" in msg or "Too Many Requests" in msg
                                      or "500" in msg or "502" in msg
                                      or "503" in msg or "504" in msg)
-                        if not transient or attempt == attempts:
+                        # W101 (2026-12-03): a read timeout is transient too —
+                        # the endpoint is slow (60-150s measured), so a single
+                        # timeout should be retried rather than dropping the
+                        # whole article to the regex engine. Only the LAST
+                        # attempt is allowed to fail through.
+                        is_timeout = ("timed out" in msg.lower()
+                                      or "timeout" in msg.lower())
+                        if not (transient or is_timeout) or attempt == attempts:
                             raise
                         wait = 10 * attempt
                         print(f"  [LLM] {label} transient error (attempt "
