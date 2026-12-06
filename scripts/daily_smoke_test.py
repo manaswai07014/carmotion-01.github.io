@@ -332,19 +332,25 @@ def main():
 
     # 6. Run unit tests
     print("\n🧪 Unit Tests:")
-    test_script = BASE / "scripts" / "test_regex_parsing.py"
-    if test_script.exists():
+    for test_name, test_file in (
+        ("test_regex_parsing.py", "test_regex_parsing.py"),
+        # W103 (2026-12-06): regression test for the live-deploy title
+        # normalisation fix (curly-apostrophe false negative).
+        ("test_verify_live_deploy_title.py", "test_verify_live_deploy_title.py"),
+    ):
+        test_script = BASE / "scripts" / test_file
+        if not test_script.exists():
+            print(f"  ⚠️  {test_name} not found — skipped")
+            continue
         result = subprocess.run(
             [sys.executable, str(test_script)],
             capture_output=True, text=True, timeout=60
         )
         if result.returncode == 0:
-            print("  ✅ test_regex_parsing.py: ALL PASSED")
+            print(f"  ✅ {test_name}: ALL PASSED")
         else:
-            problems.append(f"Unit tests FAILED:\n{result.stdout}\n{result.stderr}")
-            print(f"  ❌ Unit tests FAILED")
-    else:
-        print("  ⚠️  test_regex_parsing.py not found — skipped")
+            problems.append(f"Unit tests FAILED ({test_name}):\n{result.stdout}\n{result.stderr}")
+            print(f"  ❌ {test_name}: FAILED")
 
     # Summary
     print("\n" + "=" * 60)

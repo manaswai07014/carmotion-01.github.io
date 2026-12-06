@@ -48,6 +48,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from datetime import datetime
@@ -149,6 +150,31 @@ def expected_url(slug: str) -> str:
     return f"{LIVE_BASE}/news/{d.year}/{d.month:02d}/{d.day:02d}/{slug}/"
 
 
+def _norm_text(s: str) -> str:
+    """Normalise text for a robust title comparison.
+
+    W103 (2026-12-06): the naive `title not in body` check produced a FALSE
+    NEGATIVE on real posts whose titles contain a typographic apostrophe
+    (e.g. "Why It’s So Easy for NASCAR Drivers…"). The front-matter title
+    uses U+2019 while the rendered HTML keeps the same character, but the
+    earlier hand-written probe used a straight apostrophe — and any small
+    case/entity/whitespace difference silently fails the check and reports
+    a healthy site as STALE.
+
+    Normalise: unicode NFKC, curly quotes -> straight, HTML entities for
+    quotes, strip tags, collapse whitespace, lowercase.
+    """
+    s = unicodedata.normalize("NFKC", s or "")
+    s = (s.replace("’", "'").replace("‘", "'")
+          .replace("“", '"').replace("”", '"')
+          .replace("&rsquo;", "'").replace("&lsquo;", "'")
+          .replace("&ldquo;", '"').replace("&rdquo;", '"')
+          .replace("&", "&"))
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip().lower()
+
+
 def live_has_post(url: str, title: str) -> tuple[bool, str]:
     """Assert the live page serves THIS post, not just any 200 page."""
     status, body = http_text(url)
@@ -157,9 +183,10 @@ def live_has_post(url: str, title: str) -> tuple[bool, str]:
     if not body:
         return False, "empty body"
     if title:
-        # Accept the title with or without HTML entity escaping.
-        probe = title.replace("&", "&")
-        if title not in body and probe not in body:
+        # W103: compare normalised text, not raw substrings, so typography
+        # differences (curly vs straight quotes, case, entities, whitespace)
+        # cannot produce a false "stale" verdict.
+        if _norm_text(title) not in _norm_text(body):
             return False, "page served but post title absent (stale build)"
     return True, "title present"
 
