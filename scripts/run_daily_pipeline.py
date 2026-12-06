@@ -221,6 +221,30 @@ def main():
     # Step 3: Git commit + push
     git_commit_push(date_str, no_push=args.no_push)
 
+    # Step 4 (W102, 2026-12-04): Layer 3 post-deploy verification + self-heal.
+    #
+    # WHY THIS STEP EXISTS: from 2026-11-18 to 2026-12-04 the CF Pages GitHub
+    # App binding was dead. The pipeline pushed to GitHub every day and logged
+    # "Step 3 (git): done", but Cloudflare never built — the live site served
+    # a 16-day-stale build while 21 commits piled up on origin/main. The daily
+    # smoke test also exited 0 every day because it only inspected local files.
+    #
+    # "git push succeeded" is NOT evidence that the site is live. This step
+    # asserts the live URL actually serves TODAY's post (title present, not
+    # just HTTP 200), and if it is stale, triggers a CF Pages deployment via
+    # the API — which works even when the GitHub App binding is broken.
+    print("\n--- W102: live deploy verification ---")
+    live_ok = True
+    if not args.no_push:
+        live_ok = run(
+            [sys.executable, str(SCRIPTS / "verify_live_deploy.py")],
+            "Step 4/4: Verify live site serves today's post (+ self-heal deploy)",
+            # Build + deploy on CF takes ~90-180s; give it room for the poll loop.
+            timeout=600,
+        )
+    else:
+        print("  ⏭️ skipped (--no-push)")
+
     # Summary
     print(f"\n{'='*60}")
     print(f"📋 Pipeline Summary — {date_str}")
@@ -228,6 +252,7 @@ def main():
     print(f"  Step 1 (fetch):  {'✅' if ok1 else '❌'}")
     print(f"  Step 2 (website): {'✅' if ok2 else '⚠️'}")
     print(f"  Step 3 (git):    {'✅' if not args.no_push else '⏭️ skipped'}")
+    print(f"  Step 4 (live):   {'✅' if live_ok else '❌ STALE'}")
     if llm_disabled:
         print(f"  LLM:             ⏭️ disabled (--no-llm)")
     else:
@@ -241,6 +266,7 @@ def main():
         "Step 1 (fetch)": '✅' if ok1 else '❌',
         "Step 2 (website)": '✅' if ok2 else '⚠️',
         "Step 3 (git)": 'skipped' if args.no_push else 'done',
+        "Step 4 (live)": 'skipped' if args.no_push else ('✅' if live_ok else '❌ STALE'),
         "LLM rephrased": llm_success,
         "LLM fallback": llm_fallback,
         "LLM disabled": llm_disabled,

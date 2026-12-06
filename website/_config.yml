@@ -20,6 +20,16 @@ markdown: kramdown
 highlighter: rouge
 permalink: /news/:year/:month/:day/:title/
 
+# W103 (2026-12-06): include posts whose front-matter date is still ahead of
+# the build clock. Every daily post is stamped "08:00 +0800" (00:00 UTC) but
+# the pipeline runs at 00:00 HKT (the crontab entry says "08:00 HKT (00:00
+# UTC)" but the system TZ is Asia/Hong_Kong, so "0 0 * * *" actually fires at
+# 00:00 HKT = 16:00 UTC the PREVIOUS day). At build time the post date was
+# therefore 8 hours in the future, and Jekyll's default future:false EXCLUDED
+# it — the live site kept serving yesterday's posts (HTTP 404 on today's URL)
+# until a later ad-hoc rebuild happened.
+future: true
+
 # Collections
 collections:
   news:

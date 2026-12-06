@@ -219,6 +219,49 @@ def check_published_post_quality(today: str) -> list[str]:
     return problems
 
 
+def check_live_deploy(today: str) -> list[str]:
+    """W102 (2026-12-04): check the LIVE site, not just local files.
+
+    From 2026-11-18 to 2026-12-04 the Cloudflare Pages GitHub App binding was
+    dead. Every day the pipeline pushed to GitHub and logged "Step 3 (git):
+    done", but CF never built — the live site served a 16-day-stale build
+    while 21 commits piled up on origin/main. This smoke test exited 0 every
+    single day because it only inspected local files and the pipeline log.
+
+    The lesson: "git push succeeded" is NOT evidence that the site is live,
+    and HTTP 200 on the homepage is NOT evidence that the site is current —
+    a stale build serves 200 for everything. The only trustworthy assertion
+    is that the live URL for TODAY's post serves that post's own title.
+
+    Uses scripts/verify_live_deploy.py in --check-only mode so the smoke
+    test never mutates external state.
+    """
+    problems = []
+    script = BASE / "scripts" / "verify_live_deploy.py"
+    if not script.exists():
+        problems.append(
+            "Live deploy check: scripts/verify_live_deploy.py is missing — "
+            "cannot confirm the live site serves today's content")
+        return problems
+
+    result = subprocess.run(
+        [sys.executable, str(script), "--check-only"],
+        capture_output=True, text=True, timeout=180,
+    )
+    out = (result.stdout or "") + (result.stderr or "")
+    if result.returncode != 0:
+        reason = ""
+        for line in out.splitlines():
+            if "STALE" in line or "HTTP" in line or "missing" in line:
+                reason = line.strip()
+                break
+        problems.append(
+            "Live site is serving a STALE build — today's post is not on "
+            f"the live site ({reason or 'verification failed'}). The git push "
+            "may have succeeded while Cloudflare Pages never rebuilt.")
+    return problems
+
+
 def main():
     now = datetime.now().strftime('%Y-%m-%d %H:%M HKT')
     today = datetime.now().strftime('%Y-%m-%d')
@@ -277,7 +320,17 @@ def main():
     else:
         print("  ✅ 20 headlines, all links present, no glossary corruption")
 
-    # 4. Run unit tests
+    # 5. W102: live deploy check — does the live site actually serve today's post?
+    print("\n🌐 Live Deploy Check:")
+    live_problems = check_live_deploy(today)
+    if live_problems:
+        for p in live_problems:
+            print(f"  ❌ {p}")
+        problems.extend(live_problems)
+    else:
+        print("  ✅ live site serves today's post")
+
+    # 6. Run unit tests
     print("\n🧪 Unit Tests:")
     test_script = BASE / "scripts" / "test_regex_parsing.py"
     if test_script.exists():
