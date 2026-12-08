@@ -219,6 +219,48 @@ def check_published_post_quality(today: str) -> list[str]:
     return problems
 
 
+def check_git_tracked_today(today: str) -> list[str]:
+    """W104 (2026-12-08): a post that exists on disk but was never committed
+    is NOT published — it never reaches GitHub, never triggers a CF Pages
+    build, and never appears on the live site.
+
+    This exact blind spot hid the 2026-12-08 live 404: the Tuesday weekly
+    roundup script only WROTE the .md file and never committed it, so the
+    file sat UNTRACKED until the next day's daily pipeline picked it up
+    (one day late). The post-quality check passed (the file had 1000+ words
+    after the LLM fix) while the live site was still serving 404.
+
+    So: every post file for today must be tracked by git AND present in
+    origin/main's tree.
+    """
+    problems = []
+    posts_dir = BASE / "website" / "_posts"
+    posts = sorted(posts_dir.glob(f"{today}-*.md"))
+    if not posts:
+        return problems
+
+    def git(*args) -> str:
+        r = subprocess.run(["git", *args], cwd=str(BASE),
+                           capture_output=True, text=True, timeout=60)
+        return (r.stdout or "") + (r.stderr or "")
+
+    tracked = set(git("ls-files", "website/_posts/").splitlines())
+    remote = set(git("ls-tree", "-r", "--name-only", "origin/main").splitlines())
+
+    for p in posts:
+        rel = f"website/_posts/{p.name}"
+        if rel not in tracked:
+            problems.append(
+                f"Published post '{p.name}' is UNTRACKED in git — it will "
+                f"never reach GitHub or the live site. The generating script "
+                f"must git add + commit + push it.")
+        elif rel not in remote:
+            problems.append(
+                f"Published post '{p.name}' is committed but NOT on "
+                f"origin/main — the git push did not land it.")
+    return problems
+
+
 def check_live_deploy(today: str) -> list[str]:
     """W102 (2026-12-04): check the LIVE site, not just local files.
 
@@ -319,6 +361,18 @@ def main():
         problems.extend(brief_problems)
     else:
         print("  ✅ 20 headlines, all links present, no glossary corruption")
+
+    # 4b. W104: git-tracked check — a post on disk but not on origin/main is
+    # not published, however good its content is.
+    print("\n📦 Git Publish Check:")
+    git_problems = check_git_tracked_today(today)
+    if git_problems:
+        for p in git_problems:
+            print(f"  ❌ {p}")
+        problems.extend(git_problems)
+    else:
+        n_posts = len(list((BASE / "website" / "_posts").glob(f"{today}-*.md")))
+        print(f"  ✅ {n_posts} post(s) tracked and present on origin/main")
 
     # 5. W102: live deploy check — does the live site actually serve today's post?
     print("\n🌐 Live Deploy Check:")

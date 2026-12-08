@@ -24,6 +24,11 @@ BASE = Path(os.path.expanduser("~/car-evolution-project"))
 POSTS = BASE / "website" / "_posts"
 OUT_POSTS = BASE / "website" / "_posts"
 
+# W104 (2026-12-08): the boss's 1000-word floor (2026-08-09 directive), applied
+# to the weekly roundup as well. The daily smoke test enforces it on every
+# published post, so a stub roundup fails the noon smoke test every Tuesday.
+MIN_BODY_WORDS = 1000
+
 # Reuse the LLM config loader from news_to_website.py
 sys.path.insert(0, str(BASE / "scripts"))
 try:
@@ -126,15 +131,20 @@ def generate_roundup(posts: list) -> str:
         "The roundup should have editorial value — not just a list, but a narrative "
         "with connecting themes and forward-looking commentary.\n\n"
         "Structure:\n"
-        "## The Story\nGive a 3-4 sentence overview of the week's big themes.\n\n"
-        "## This Week's Top 5\nList 5 key stories with 1-2 sentences each (not verbatim from source).\n\n"
-        "## Why It Matters\n2-3 sentences on the bigger picture trends.\n\n"
-        "## CarMotion Daily's Take\n2-3 sentences of editorial opinion on what to watch next week.\n\n"
+        "## The Story\n"
+        "Write 450-600 words of connected narrative covering the week's big "
+        "themes. Name specific brands, models and numbers.\n\n"
+        "## This Week's Top Stories\n"
+        "List 8-10 key stories, 60-90 words each (not verbatim from source).\n\n"
+        "## Why It Matters\n"
+        "Write 200-300 words on the bigger picture trends.\n\n"
+        "## CarMotion Daily's Take\n"
+        "Write 150-200 words of editorial opinion on what to watch next week.\n\n"
         "Rules:\n"
         "1. DO NOT copy sentences verbatim from the source.\n"
-        "2. Keep numbers/brands/medel names exactly as given.\n"
+        "2. Keep numbers/brands/model names exactly as given.\n"
         "3. Output Markdown only — no preamble, no code fences.\n"
-        "4. Under 500 words total."
+        "4. The whole article MUST be at least 1000 words and at most 1300 words."
     )
 
     user_prompt = (
@@ -147,32 +157,59 @@ def generate_roundup(posts: list) -> str:
     provider_type = cfg.get("provider_type", "openai")
     try:
         text = ""
-        if provider_type == "anthropic":
-            from anthropic import Anthropic
-            client = Anthropic(api_key=cfg["api_key"], base_url=cfg["base_url"])
-            resp = client.messages.create(
-                model=cfg["model"],
-                max_tokens=1200,
-                system=system_prompt,
-                messages=[{"role": "user", "content": user_prompt}],
-                temperature=0.6,
-            )
-            for block in resp.content:
-                if hasattr(block, "text"):
-                    text += block.text
-        else:
+
+        def _call(max_tokens=3000, extra_body=None, user_text=None):
+            """Single call interface for both providers.
+
+            W104 (2026-12-08): the model emits a reasoning trace BEFORE the
+            visible content. With max_tokens=1200 the whole budget was eaten
+            by that trace -> finish_reason=length and content="" (measured
+            live 2026-12-08: 5364 reasoning chars, 0 content chars), so the
+            script silently fell back to the stub template for EVERY Tuesday
+            since the W100 model fix (the 12-01 and 12-08 roundups).
+            Thinking-off + a 3000-token budget returns finish_reason=stop
+            with the real article (measured: 1791 content chars, 0 reasoning).
+            """
+            msg_user = user_text or user_prompt
+            if provider_type == "anthropic":
+                from anthropic import Anthropic
+                client = Anthropic(api_key=cfg["api_key"], base_url=cfg["base_url"])
+                resp = client.messages.create(
+                    model=cfg["model"],
+                    max_tokens=max_tokens,
+                    system=system_prompt,
+                    messages=[{"role": "user", "content": msg_user}],
+                    temperature=0.6,
+                )
+                out = ""
+                for block in resp.content:
+                    if hasattr(block, "text"):
+                        out += block.text
+                return out
+
             from openai import OpenAI
-            client = OpenAI(api_key=cfg["api_key"], base_url=cfg["base_url"])
-            resp = client.chat.completions.create(
-                model=cfg["model"],
-                messages=[
+            # max_retries=0 — the OpenAI SDK's blind retry turns one timeout
+            # into 3x the wall clock. Own targeted retry handles it instead.
+            client = OpenAI(api_key=cfg["api_key"], base_url=cfg["base_url"],
+                            max_retries=0, timeout=240)
+            kwargs: dict = {
+                "model": cfg["model"],
+                "messages": [
                     {"role": "system", "content": system_prompt},
-                    {"role": "user", "content": user_prompt},
+                    {"role": "user", "content": msg_user},
                 ],
-                temperature=0.6,
-                max_tokens=1200,
-            )
-            text = resp.choices[0].message.content or ""
+                "temperature": 0.6,
+                "max_tokens": max_tokens,
+            }
+            if extra_body is not None:
+                kwargs["extra_body"] = extra_body
+            resp = client.chat.completions.create(**kwargs)
+            return resp.choices[0].message.content or ""
+
+        text = _call(extra_body={"chat_template_kwargs": {"thinking": False}})
+        if not text.strip():
+            print("  [LLM] thinking-off returned empty content — retrying plain")
+            text = _call()
 
         text = text.strip()
         if text.startswith("```"):
@@ -183,7 +220,40 @@ def generate_roundup(posts: list) -> str:
             print("[LLM] output missing required sections — using fallback")
             return generate_roundup_fallback(posts)
 
-        print(f"[LLM] + roundup generated ({len(text)} chars) [{cfg['model']}]")
+        # W104 (2026-12-08): word-count guard. A short roundup fails the
+        # boss's 1000-word directive (2026-08-09) AND the daily smoke test's
+        # published-post quality check. Never publish a stub silently: if the
+        # LLM output is under the floor, retry once with a stricter prompt,
+        # then fall back (loudly) so the operator sees it.
+        words = len(text.split())
+        if words < MIN_BODY_WORDS:
+            print(f"[LLM] roundup only {words} words (< {MIN_BODY_WORDS}) — "
+                  f"retrying with a stricter prompt")
+            try:
+                retry_prompt = (
+                    user_prompt
+                    + f"\n\nIMPORTANT: your previous answer was only {words} words. "
+                    f"Write a FULL article of at least {MIN_BODY_WORDS} words. "
+                    f"Expand every section with concrete brand, model and "
+                    f"number detail. Do not summarise in one line."
+                )
+                retry_text = _call(
+                    extra_body={"chat_template_kwargs": {"thinking": False}},
+                    user_text=retry_prompt,
+                )
+                if retry_text.strip() and "## The Story" in retry_text:
+                    text = retry_text.strip()
+                    words = len(text.split())
+            except Exception as e:
+                print(f"  [LLM] retry failed: {e}")
+
+        if len(text.split()) < MIN_BODY_WORDS:
+            print(f"[LLM] roundup still under {MIN_BODY_WORDS} words "
+                  f"({len(text.split())}) — using fallback")
+            return generate_roundup_fallback(posts)
+
+        print(f"[LLM] + roundup generated ({len(text)} chars, {words} words) "
+              f"[{cfg['model']}]")
         return text.strip() + "\n"
 
     except Exception as e:
@@ -270,11 +340,69 @@ tags: [{', '.join(top_tags + ['Original'])}]
     return out_path
 
 
+def git_commit_push(date_str: str) -> bool:
+    """W104 (2026-12-08): commit + push the roundup to GitHub.
+
+    ROOT CAUSE of the 2026-12-08 live 404: generate_weekly_roundup.py only
+    WROTE the .md file. It never committed it. The roundup file therefore
+    stayed UNTRACKED in git, and the next day's daily pipeline (Step 3 git
+    add -A website/) is the only thing that ever picked it up — a full day
+    late. Proof: every historical roundup was committed by the NEXT day's
+    "[daily-pipeline] CarMotion Daily <D+1>" commit (12-01 roundup -> commit
+    921d599 dated 2026-12-02; 11-24 roundup -> 5a1e3e1 dated 2026-11-25).
+    So on the day it is generated, the roundup is NOT on GitHub and NOT live.
+    """
+    import subprocess
+
+    def run(args):
+        r = subprocess.run(args, cwd=str(BASE), capture_output=True, text=True)
+        return r.returncode, (r.stdout or "") + (r.stderr or "")
+
+    rc, out = run(["git", "add", "-A", "website/"])
+    if rc != 0:
+        print(f"  ⚠️ git add failed: {out.strip()[:120]}")
+        return False
+
+    rc, out = run(["git", "commit", "-m",
+                   f"[weekly-roundup] CarMotion Weekly Roundup {date_str}"])
+    if rc == 0:
+        print("  ✓ committed roundup to main")
+    elif "nothing to commit" in out:
+        print("  ✓ nothing to commit (already up to date)")
+    else:
+        print(f"  ⚠️ git commit: {out.strip()[:140]}")
+
+    rc, out = run(["git", "push", "origin", "main"])
+    if rc == 0:
+        print("  ✓ pushed main")
+    else:
+        print(f"  ⚠️ push main: {out.strip()[:140]}")
+
+    # Rebuild the gh-pages subtree so GitHub Pages also serves the roundup.
+    run(["git", "branch", "-D", "gh-pages-tmp"])
+    rc, out = run(["git", "subtree", "split", "--prefix=website",
+                   "-b", "gh-pages-tmp"])
+    if rc != 0:
+        print(f"  ⚠️ subtree split failed: {out.strip()[:120]}")
+        return False
+    rc, out = run(["git", "push", "--force", "origin", "gh-pages-tmp:gh-pages"])
+    if rc == 0:
+        print("  ✓ pushed gh-pages (GitHub Pages will rebuild)")
+    else:
+        print(f"  ⚠️ push gh-pages: {out.strip()[:140]}")
+
+    run(["git", "checkout", "main"])
+    run(["git", "branch", "-D", "gh-pages-tmp"])
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser(description="Generate weekly roundup article")
     ap.add_argument("--date", help="YYYY-MM-DD; defaults to today", default=None)
     ap.add_argument("--days", type=int, default=7, help="How many days to look back (default: 7)")
     ap.add_argument("--dry-run", action="store_true", help="Don't write any files")
+    ap.add_argument("--no-push", action="store_true",
+                    help="Write the post but do not git commit/push")
     args = ap.parse_args()
 
     date_str = args.date or datetime.date.today().isoformat()
@@ -292,7 +420,27 @@ def main():
         print(f"  • [{p['date'].strftime('%a %b %d')}] {p['title'][:70]}")
     print()
 
-    render_roundup_post(posts, date_str, dry_run=args.dry_run)
+    out_path = render_roundup_post(posts, date_str, dry_run=args.dry_run)
+
+    # W104 (2026-12-08): word-count guard at the write boundary too — never
+    # publish a stub roundup silently. The boss directive is 1000+ words
+    # (2026-08-09) and the daily smoke test enforces it on every post.
+    if not args.dry_run:
+        body_text = out_path.read_text(encoding="utf-8", errors="ignore")
+        body_only = body_text.split("---", 2)[-1] if body_text.startswith("---") else body_text
+        final_words = len(body_only.split())
+        if final_words < MIN_BODY_WORDS:
+            print(f"  ❌ roundup body is only {final_words} words "
+                  f"(< {MIN_BODY_WORDS}) — the LLM fell back to the stub "
+                  f"template. NOT committing; the daily pipeline will not "
+                  f"publish a short post.")
+            sys.exit(1)
+        print(f"  ✓ body {final_words} words (≥ {MIN_BODY_WORDS})")
+
+    if not args.dry_run and not args.no_push:
+        print("\n▶ Git commit + push (roundup)")
+        git_commit_push(date_str)
+
     print("\n✓ Done.")
 
 
