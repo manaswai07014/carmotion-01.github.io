@@ -1,44 +1,45 @@
-# 📊 Daily Competitor Report — 2026-08-09 09:04 HKT
+# 📊 Daily Competitor Report — 2026-12-15 09:02 HKT
 
 ## ⚠️ DATA FRESHNESS
 - **Status:** ✅ LIVE
-- **Generated:** 2026-08-09 09:04 HKT
+- **Generated:** 2026-12-15 09:02 HKT
 - **API Status:** ✅ Successful
 
 ## 📱 Channel Overview
 | Channel | Subscribers | Shorts | Viral |
 |---------|------------|--------|-------|
-| @kizzombie | 968,000 | 658 | 192 |
-| @motomorfosis | 225,000 | 45 | 1 |
+| @kizzombie | 1,080,000 | 682 | 217 |
+| @motomorfosis | 287,000 | 84 | 5 |
 
 ## 🚨 Early Warning (Past 7 Days)
 | Channel | New Shorts | New Viral |
 |---------|-----------|----------|
-| @kizzombie | 0 | 0 |
-| @motomorfosis | 7 | 0 |
+| @kizzombie | 2 | 0 |
+| @motomorfosis | 2 | 0 |
+**@kizzombie recent uploads:**
+  • Pontiac Record Holders (2026-12-09) | 11,437 views
+  • Ford in NASCAR: All 7 Generations (2026-12-08) | 135,259 views
+
 **@motomorfosis recent uploads:**
-  • How Harley-Davidson Really Began! 🏍️ (2026-08-08) | 23,777 views
-  • Part 2: Mercedes Revived Its Most Iconic Doors! (2026-08-08) | 8,789 views
-  • The Battle That Transformed Asia's Scooter Market (2026-08-07) | 9,867 views
-  • The Chance Meeting That Created Rolls-Royce (2026-08-06) | 17,539 views
-  • Riding WWII Relics: Indonesia's First Police Bikes! 🏍️🇮🇩 (2026-08-04) | 78,031 views
+  • The Birth of the Motorcycle: 1867–1903 (2026-12-12) | 4,407 views
+  • The Strange Bicycle That Started It All | Bicycle Evolution (2026-12-10) | 10,961 views
 
 | Brand | kizzombie | motomorfosis | Opportunity |
 |-------|----------|--------------|-------------|
 | Bugatti | 1 | 1 | 🌊🌊 HIGH |
-| Ferrari | 3 | 0 | 🌊 MEDIUM |
+| Ferrari | 6 | 0 | 🔴 CROWDED |
 | McLaren | 0 | 1 | 🌊🌊 HIGH |
-| Porsche | 4 | 1 | 🌊 MEDIUM |
-| Lamborghini | 3 | 0 | 🌊 MEDIUM |
+| Porsche | 5 | 1 | 🔴 CROWDED |
+| Lamborghini | 4 | 2 | 🔴 CROWDED |
 | Aston Martin | 1 | 0 | 🌊🌊 HIGH |
 | Maserati | 1 | 0 | 🌊🌊 HIGH |
 | Bentley | 1 | 0 | 🌊🌊 HIGH |
-| Rolls-Royce | 1 | 1 | 🌊🌊 HIGH |
-| BMW | 18 | 2 | 🔴 CROWDED |
-| Mercedes | 23 | 3 | 🔴 CROWDED |
-| Nissan | 20 | 2 | 🔴 CROWDED |
-| Toyota | 36 | 5 | 🔴 CROWDED |
-| Honda | 23 | 3 | 🔴 CROWDED |
+| Rolls-Royce | 1 | 2 | 🌊 MEDIUM |
+| BMW | 21 | 8 | 🔴 CROWDED |
+| Mercedes | 28 | 6 | 🔴 CROWDED |
+| Nissan | 21 | 4 | 🔴 CROWDED |
+| Toyota | 40 | 8 | 🔴 CROWDED |
+| Honda | 24 | 6 | 🔴 CROWDED |
 
 ## 📡 Data Source
 - **Source:** YouTube Data API v3 (live) OR cached data
