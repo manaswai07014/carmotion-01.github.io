@@ -126,8 +126,9 @@ def check_pipeline_llm_health(today: str) -> list[str]:
         if marker in text:
             problems.append(
                 f"{log_path.name}: {text.count(marker)} article(s) published "
-                f"from the regex fallback engine — bodies will be short "
-                f"(~250-400 words) instead of the 1000+ word target")
+                f"from the regex fallback engine — bodies may be shorter and "
+                f"closer to the source (regex engine upgraded 08-01 now emits "
+                f"12-paragraph bodies, but LLM-depth rewrite was skipped)")
             break
 
     return problems
