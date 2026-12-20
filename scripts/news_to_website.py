@@ -745,9 +745,15 @@ def _llm_rephrase(title: str, source: str, brand: str, tags: list,
                                {"chat_template_kwargs": {"thinking": False}})
             text = resp.choices[0].message.content or ""
             if not text.strip():
-                # thinking-off rejected or model still reasoned — retry plain
-                print("  [LLM] thinking-off returned empty content — retrying plain")
-                resp = _with_retry("plain", 3000)
+                # W102 (2026-12-20): glm-5.3-flash sometimes ignores the
+                # thinking-off flag and burns the whole budget on its reasoning
+                # trace -> finish_reason=length with empty content (Bentley /
+                # MotorTrend articles, smoke test 2026-12-20). The plain retry
+                # at the same 3000 cap reproduces the same truncation, so give
+                # the plain retry a budget that fits reasoning + the ~1000-word
+                # body (measured: reasoning up to ~3000 tokens).
+                print("  [LLM] thinking-off returned empty content — retrying plain (max_tokens=8000)")
+                resp = _with_retry("plain", 8000)
                 text = resp.choices[0].message.content or ""
 
         # Strip any leading/trailing whitespace + stray markdown fences
