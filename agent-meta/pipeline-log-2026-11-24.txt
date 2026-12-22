@@ -1,0 +1,144 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 6 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:01] LLM returned 16/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (579 chars): '福特拒絕透露 Fathom 電池容量，所以我計返數\nWaymo 已停止旗下無人車喺高速公路行駛，原因如下\n特斯拉 3 萬美元 Cybercab 每月另收 299 美元\nDenza 用新 Bao 5 拖走一架波音 747……只用兩個車輪\n寶馬 iX3 50 xDrive M Sport——長期測試\n呢架 21,500 美元嘅貨車由設計麥拿倫 P1 嘅人操刀\n2027 大眾 GTI Rabbit Edition 為 Golf 帶來玩味同酷勁外觀\nFullgood Motor Summer：一個平行時空嘅大眾 ID Buzz PHEV\n2015-2020 福特 F-150 5.0 DIY 換机油——好容易！\n現代全新 2027 伊兰特緊湊型房車變得有趣得多\n福特重返日本，但一般市民買唔到\n換机油時，引擎應該熱定凍？\nF1 樂高迷你車賽登陸拉斯維加斯，名人坐鎮輪後，場面一片混亂\n呢架 1991 年'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 99 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-24 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-24
+============================================================
+📰 news_to_website.py v3 — 2026-11-24
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • ford-wont-tell-us-the-fathoms-battery-size-so-i-did-the-math — Ford Won’t Tell Us the Fathom’s Battery Size, So I Did the M
+  ✓ 3 fresh articles queued
+
+Processing up to 17 candidates (target 3 published)
+
+  [ 2] Waymo has stopped its robotaxis from driving on the freeway—here’s why
+       slug: waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Tesla’s $30,000 Cybercab comes with a $299 monthly catch
+       slug: teslas-30000-cybercab-comes-with-a-299-monthly-catch | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Denza towed a Boeing 747 using its new Bao 5… on two wh' → 'Denza towed a Boeing 747 using its new Bao 5… on two wh'
+  [ 4] Denza towed a Boeing 747 using its new Bao 5… on two wheels
+       slug: denza-towed-a-boeing-747-using-its-new-bao-5-on-two-wheels | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+       [Q3] title cleaned: 'This $21,500 truck was designed by the man who penned t' → 'This $21,500 truck was designed by the man who penned t'
+  [ 6] This $21,500 truck was designed by the man who penned the McLaren P1
+       slug: this-21500-truck-was-designed-by-the-man-who-penned-the-mclaren-p1 | tags: McLaren
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (769 words < 800 min) — skipping
+       [Q3] title cleaned: 'The 2027 Volkswagen GTI Rabbit Edition Brings Fun and C' → 'The 2027 Volkswagen GTI Rabbit Edition Brings Fun and C'
+  [ 7] The 2027 Volkswagen GTI Rabbit Edition Brings Fun and Cool Looks to th
+       slug: the-2027-volkswagen-gti-rabbit-edition-brings-fun-and-cool-looks-to-th | tags: Volkswagen
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (381 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Fullgood Motor Summer Is an Alternate Reality Volks' → 'The Fullgood Motor Summer Is an Alternate Reality Volks'
+  [ 8] The Fullgood Motor Summer Is an Alternate Reality Volkswagen ID Buzz P
+       slug: the-fullgood-motor-summer-is-an-alternate-reality-volkswagen-id-buzz-p | tags: Volkswagen, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (729 words < 800 min) — skipping
+       [Q3] title cleaned: 'Hyundai’s New 2027 Elantra Compact Sedan Just Got a Lot' → 'Hyundai’s New 2027 Elantra Compact Sedan Just Got a Lot'
+  [10] Hyundai’s New 2027 Elantra Compact Sedan Just Got a Lot More Interesti
+       slug: hyundais-new-2027-elantra-compact-sedan-just-got-a-lot-more-interestin | tags: Hyundai
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (409 words < 800 min) — skipping
+  [11] Ford Is Returning To Japan, But Regular Folks Can't Buy Them
+       slug: ford-is-returning-to-japan-but-regular-folks-cant-buy-them | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (379 words < 800 min) — skipping
+  [12] Should Your Engine Be Hot Or Cold For An Oil Change?
+       slug: should-your-engine-be-hot-or-cold-for-an-oil-change | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (494 words < 800 min) — skipping
+  [13] F1’s LEGO Minicar Race Hit Las Vegas with Celebrities Behind the Wheel
+       slug: f1s-lego-minicar-race-hit-las-vegas-with-celebrities-behind-the-wheel- | tags: Mini, Motorsport
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (88 words < 800 min) — skipping
+  [14] This 1991 Mercedes-Benz 560SEC on BaT Has an Extra Bit of Euro-Snob Ap
+       slug: this-1991-mercedes-benz-560sec-on-bat-has-an-extra-bit-of-euro-snob-ap | tags: Mercedes
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (539 words < 800 min) — skipping
+  [15] Max Verstappen Compares Las Vegas Grand Prix Win to Mario Kart Victory
+       slug: max-verstappen-compares-las-vegas-grand-prix-win-to-mario-kart-victory | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (434 words < 800 min) — skipping
+  [16] The U.S. Let Volvo Keep Selling Cars. Polestar Got A No. What About Me
+       slug: the-us-let-volvo-keep-selling-cars-polestar-got-a-no-what-about-merced | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] Hyundai Made the Elantra Cool Because It Thinks Sedans Are Worth Inves
+       slug: hyundai-made-the-elantra-cool-because-it-thinks-sedans-are-worth-inves | tags: Hyundai
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (375 words < 800 min) — skipping
+  [18] I’m Legally Obligated to Tell You That a BMW Z1 Is for Sale
+       slug: im-legally-obligated-to-tell-you-that-a-bmw-z1-is-for-sale | tags: BMW
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (502 words < 800 min) — skipping
+  [19] Tesla FSD V15 Makes Your Drive Look Like Grand Theft Auto
+       slug: tesla-fsd-v15-makes-your-drive-look-like-grand-theft-auto | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Supercar concepts of the 1990s that you forgot - Evo' → 'Supercar concepts of the 1990s that you forgot'
+  [20] Supercar concepts of the 1990s that you forgot
+       slug: supercar-concepts-of-the-1990s-that-you-forgot | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [body] 883 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMijAFBVV95cUxQN1hkOUJ... → https://www.evo.co.uk/features/209301/supercar-concepts-of-the-1990s-that-you-forgot
+  [download] ✓ supercar-concepts-of-the-1990s-that-you-forgot-1.jpg (82KB) via og:image
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/Ford%20GT90%20Concept.jpg?w=375&amp;h=210&a...)
+  [filter] skipped small image 375x211 (19KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/Bentley%20Hunaudie%CC%80res%20Concept.jpg?w...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2025/08%20Aug/Best_90s_cars_evo_zize5h.jpg?w=152&am...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-24-supercar-concepts-of-the-1990s-that-you-forgot.md
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-24 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 1 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-24
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

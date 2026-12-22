@@ -1,0 +1,136 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 8 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: empty feed (no articles)
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: empty feed (no articles)
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 83 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-19 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-19
+============================================================
+📰 news_to_website.py v3 — 2026-08-19
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Two hydrogen-burning engines powered this car to a new land speed reco
+       slug: two-hydrogen-burning-engines-powered-this-car-to-a-new-land-speed-reco | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] Formula E finds a new home on Disney+, ESPN+
+       slug: formula-e-finds-a-new-home-on-disney-espn | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Lincoln Wants To Build A Mercedes G-Class Rival On A Bronco For Half T
+       slug: lincoln-wants-to-build-a-mercedes-g-class-rival-on-a-bronco-for-half-t | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Tested: The 2027 Toyota Sequoia Trailhunter Is a Burly Adventurer
+       slug: tested-the-2027-toyota-sequoia-trailhunter-is-a-burly-adventurer | tags: Toyota
+       [body] ✓ 14 paragraphs fetched
+       [body] 1088 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a73419506/2027-toyota-s... → https://www.roadandtrack.com/reviews/a73419506/2027-toyota-sequoia-trailhunter-drive-review/
+  [download] ✓ tested-the-2027-toyota-sequoia-trailhunter-is-a-burly-adventurer-1.jpg (80KB) via og:image
+  [download] ✓ tested-the-2027-toyota-sequoia-trailhunter-is-a-burly-adventurer-2.jpg (80KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-19-tested-the-2027-toyota-sequoia-trailhunter-is-a-burly-adventurer.md
+  [ 5] Toyota Says GR GT Production Won’t Meet Demand ‘By Design’
+       slug: toyota-says-gr-gt-production-wont-meet-demand-by-design | tags: Toyota
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (384 words < 800 min) — skipping
+  [ 6] Strategic Oil Reserves So Low, The U.S. Risks Damaging The Salt Cavern
+       slug: strategic-oil-reserves-so-low-the-us-risks-damaging-the-salt-caverns-w | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (683 words < 800 min) — skipping
+  [ 7] GM To Lay Off Hundreds At Michigan Plant That Was Going To Build EVs
+       slug: gm-to-lay-off-hundreds-at-michigan-plant-that-was-going-to-build-evs | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Mercedes confirms V8 will not return to AMG C63, but it won’t die eith
+       slug: mercedes-confirms-v8-will-not-return-to-amg-c63-but-it-wont-die-either | tags: Mercedes
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (207 words < 800 min) — skipping
+  [ 9] Stellantis Recalling More Than 950,000 Cars, Vans, Trucks and SUVs Due
+       slug: stellantis-recalling-more-than-950000-cars-vans-trucks-and-suvs-due-to | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (359 words < 800 min) — skipping
+  [10] Toyota GR GT supercar is already sold out in America
+       slug: toyota-gr-gt-supercar-is-already-sold-out-in-america | tags: Toyota
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (213 words < 800 min) — skipping
+  [11] Here Are All The Ways You Would Fix IndyCar If You Had The Power
+       slug: here-are-all-the-ways-you-would-fix-indycar-if-you-had-the-power | tags: Motorsport
+       [body] ✓ 56 paragraphs fetched
+       [body] 2577 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2238978/ways-you-would-fix-indy-car... → https://www.jalopnik.com/2238978/ways-you-would-fix-indy-car-reader-answers/
+  [download] ✓ here-are-all-the-ways-you-would-fix-indycar-if-you-had-the-power-1.jpg (372KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/here-are-all-the-ways-you-would-fix-indycar...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-19-here-are-all-the-ways-you-would-fix-indycar-if-you-had-the-power.md
+  [12] $300K Camper Has A Fold-Out Balcony For The Middle Of Nowhere And A He
+       slug: 300k-camper-has-a-fold-out-balcony-for-the-middle-of-nowhere-and-a-hem | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] Buyers Would Rather Spend Thousands More At Carvana Than Suffer The Cr
+       slug: buyers-would-rather-spend-thousands-more-at-carvana-than-suffer-the-cr | tags: Industry
+       [body] ✓ 37 paragraphs fetched
+       [body] 1564 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2239049/buyers-would-rather-spend-e... → https://www.jalopnik.com/2239049/buyers-would-rather-spend-extra-at-carvan-dealers/
+  [download] ✓ buyers-would-rather-spend-thousands-more-at-carvana-than-suffer-the-cr-1.jpg (347KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/buyers-would-rather-spend-thousands-more-at...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-19-buyers-would-rather-spend-thousands-more-at-carvana-than-suffer-the-cr.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-19 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-19
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

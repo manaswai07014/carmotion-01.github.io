@@ -1,0 +1,214 @@
+{
+  "Ferrari|458 Italia": {
+    "status": 200,
+    "total": 557748
+  },
+  "Ferrari|488 GTB": {
+    "status": 200,
+    "total": 908613
+  },
+  "Ferrari|F40": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Ferrari|LaFerrari": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Ferrari|812 Superfast": {
+    "status": 200,
+    "total": 541863
+  },
+  "Mercedes|AMG GT": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Mercedes|C63 AMG": {
+    "status": 200,
+    "total": 793632
+  },
+  "Mercedes|E63 AMG": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Mercedes|SLS AMG": {
+    "status": 200,
+    "total": 284542
+  },
+  "Porsche|911": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Porsche|718 Cayman": {
+    "status": 200,
+    "total": 287296
+  },
+  "Porsche|Boxster": {
+    "status": 200,
+    "total": 565649
+  },
+  "Porsche|Panamera": {
+    "status": 200,
+    "total": 708165
+  },
+  "Porsche|Taycan": {
+    "status": 200,
+    "total": 695617
+  },
+  "Nissan|GT-R R35": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Nissan|Skyline GT-R": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Lamborghini|Huracan": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Lamborghini|Aventador": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Lamborghini|Gallardo": {
+    "status": 200,
+    "total": 672726
+  },
+  "Lamborghini|Murcielago": {
+    "status": 200,
+    "total": 957776
+  },
+  "Lamborghini|Diablo": {
+    "status": 200,
+    "total": 819777
+  },
+  "Toyota|Supra": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Toyota|GR Supra": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Toyota|86": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Toyota|AE86": {
+    "status": 200,
+    "total": 681725
+  },
+  "Toyota|Land Cruiser": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Model S": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Roadster": {
+    "status": 200,
+    "total": 1000000
+  },
+  "McLaren|720S": {
+    "status": 200,
+    "total": 689287
+  },
+  "McLaren|570S": {
+    "status": 200,
+    "total": 205245
+  },
+  "McLaren|600LT": {
+    "status": 200,
+    "total": 156304
+  },
+  "Bugatti|Veyron": {
+    "status": 200,
+    "total": 995290
+  },
+  "Bugatti|Chiron": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Bugatti|Divo": {
+    "status": 200,
+    "total": 550949
+  },
+  "BMW|M3": {
+    "status": 200,
+    "total": 1000000
+  },
+  "BMW|M4": {
+    "status": 200,
+    "total": 1000000
+  },
+  "BMW|M5": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Audi|R8": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Audi|TT": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Audi|RS6": {
+    "status": 200,
+    "total": 962437
+  },
+  "Tesla|Model 3": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Model X": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Model Y": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Cybertruck": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Tesla|Plaid": {
+    "status": 200,
+    "total": 981436
+  },
+  "Porsche|918 Spyder": {
+    "status": 200,
+    "total": 729447
+  },
+  "Porsche|Carrera GT": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Bugatti|Tourbillon": {
+    "status": 200,
+    "total": 610423
+  },
+  "Bugatti|Centodieci": {
+    "status": 200,
+    "total": 172338
+  },
+  "McLaren|675LT": {
+    "status": 200,
+    "total": 28065
+  },
+  "McLaren|P1": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Nissan|GT-R R34": {
+    "status": 200,
+    "total": 1000000
+  },
+  "Honda|NSX": {
+    "status": 200,
+    "total": 943608
+  }
+}

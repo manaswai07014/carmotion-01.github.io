@@ -1,0 +1,132 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 4 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 105 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-12 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-12
+============================================================
+📰 news_to_website.py v3 — 2026-08-12
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 31 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] EVgo starts building Tesla Superchargers under license
+       slug: evgo-starts-building-tesla-superchargers-under-license | tags: Tesla, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] Pushing the limits: Infinite Machine's Olto is barely a bicycle
+       slug: pushing-the-limits-infinite-machines-olto-is-barely-a-bicycle | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Volkswagen Golf GTI - long-term review - Top Gear' → 'Volkswagen Golf GTI - long-term review'
+  [ 3] Volkswagen Golf GTI - long-term review
+       slug: volkswagen-golf-gti-long-term-review | tags: Volkswagen, Electric, Reviews
+       [body] ✓ 21 paragraphs fetched
+       [body] 1237 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnZ0MGx... → https://www.topgear.com/long-term-car-reviews/volkswagen/golf/20-tsi-265-gti-5dr-dsg/report-3
+  [download] ✓ volkswagen-golf-gti-long-term-review-1.jpg (107KB) via og:image
+  [download] ✓ volkswagen-golf-gti-long-term-review-2.jpg (1256KB) via img
+  [download] ✓ volkswagen-golf-gti-long-term-review-3.jpg (1318KB) via img
+  [download] ✓ volkswagen-golf-gti-long-term-review-4.jpg (2125KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-12-volkswagen-golf-gti-long-term-review.md
+  [ 4] Fear Traps Buyers In Boring Grayscale Cars That They Park In Front Of 
+       slug: fear-traps-buyers-in-boring-grayscale-cars-that-they-park-in-front-of- | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [body] 1043 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2233849/fear-traps-buyers-boring-gr... → https://www.jalopnik.com/2233849/fear-traps-buyers-boring-grayscale-cars/
+  [download] ✓ fear-traps-buyers-in-boring-grayscale-cars-that-they-park-in-front-of--1.jpg (505KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/fear-traps-buyers-boring-grayscale-cars/int...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/fear-traps-buyers-boring-grayscale-cars/int...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/fear-traps-buyers-boring-grayscale-cars/wer...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/fear-traps-buyers-boring-grayscale-cars/wer...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-12-fear-traps-buyers-in-boring-grayscale-cars-that-they-park-in-front-of-.md
+  [ 5] A Historic Rotary Mazda Just Caught Fire At Laguna Seca, But Its Story
+       slug: a-historic-rotary-mazda-just-caught-fire-at-laguna-seca-but-its-story- | tags: Mazda
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] Toyota Recalls 500K Camrys over Blank Digital Gauge Display
+       slug: toyota-recalls-500k-camrys-over-blank-digital-gauge-display | tags: Toyota
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (389 words < 800 min) — skipping
+  [ 7] The Pininfarina and JAS Tensei NSX’s Interior Mixes Old and New
+       slug: the-pininfarina-and-jas-tensei-nsxs-interior-mixes-old-and-new | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (467 words < 800 min) — skipping
+  [ 8] Ford Showed Dealers Its Cheapest New Car Yet, A Boxy $25,000 SUV
+       slug: ford-showed-dealers-its-cheapest-new-car-yet-a-boxy-25000-suv | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] Cadillac expands its ultra-luxury customisation program to Escalade IQ
+       slug: cadillac-expands-its-ultra-luxury-customisation-program-to-escalade-iq | tags: Cadillac
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (209 words < 800 min) — skipping
+  [10] Tested: 2026 Toyota RAV4 GR Sport Takes the Compact SUV in a Surprisin
+       slug: tested-2026-toyota-rav4-gr-sport-takes-the-compact-suv-in-a-surprising | tags: Toyota
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (240 words < 800 min) — skipping
+  [11] View Interior Photos of the 2026 Toyota RAV4 GR Sport
+       slug: view-interior-photos-of-the-2026-toyota-rav4-gr-sport | tags: Toyota
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (129 words < 800 min) — skipping
+  [12] View Exterior Photos of the 2026 Toyota RAV4 GR Sport
+       slug: view-exterior-photos-of-the-2026-toyota-rav4-gr-sport | tags: Toyota
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (114 words < 800 min) — skipping
+  [13] My Birthday's In Two Weeks, So You Should Win Me This Verde Acquamarin
+       slug: my-birthdays-in-two-weeks-so-you-should-win-me-this-verde-acquamarina- | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [body] 884 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2234500/verde-acquamarina-1955-lanc... → https://www.jalopnik.com/2234500/verde-acquamarina-1955-lancia-aurelia-spider-monterey/
+  [download] ✓ my-birthdays-in-two-weeks-so-you-should-win-me-this-verde-acquamarina--1.jpg (429KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/verde-acquamarina-1955-lancia-aurelia-spide...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-12-my-birthdays-in-two-weeks-so-you-should-win-me-this-verde-acquamarina-.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-12 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-12
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

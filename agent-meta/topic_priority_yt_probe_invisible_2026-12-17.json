@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Rivian R2 evolution",
+    "http": 200,
+    "total": 167386
+  },
+  {
+    "query": "BMW iX4 evolution",
+    "http": 200,
+    "total": 14596
+  },
+  {
+    "query": "Citroen 2CV evolution",
+    "http": 200,
+    "total": 204623
+  },
+  {
+    "query": "REO Truck evolution",
+    "http": 200,
+    "total": 1000000
+  },
+  {
+    "query": "Microverdi evolution",
+    "http": 200,
+    "total": 14
+  },
+  {
+    "query": "KTM X-Bow evolution",
+    "http": 200,
+    "total": 322732
+  }
+]

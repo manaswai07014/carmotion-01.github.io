@@ -1,0 +1,472 @@
+{
+  "probe_ts": "2026-12-05 07:22:34",
+  "rss_source": "Google News RSS (v3: recency + velocity + diversity)",
+  "spike_threshold": 70,
+  "spikes": [],
+  "rows": [
+    {
+      "rank": 1,
+      "keyword": "Porsche 911",
+      "score_script": 55,
+      "velocity_script_exact": 2.0,
+      "velocity_daylevel": 2.0,
+      "sources_count": 38,
+      "recent_articles": 22,
+      "weighted_count": 17.7,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 15.000000000000002,
+        "recent_articles": 18,
+        "sources": 34
+      }
+    },
+    {
+      "rank": 2,
+      "keyword": "hypercar",
+      "score_script": 36,
+      "velocity_script_exact": 1.44,
+      "velocity_daylevel": 0.99,
+      "sources_count": 46,
+      "recent_articles": 15,
+      "weighted_count": 11.3,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 10.700000000000001,
+        "recent_articles": 12,
+        "sources": 52
+      }
+    },
+    {
+      "rank": 3,
+      "keyword": "Tesla Model 3",
+      "score_script": 31,
+      "velocity_script_exact": 1.07,
+      "velocity_daylevel": 1.41,
+      "sources_count": 40,
+      "recent_articles": 13,
+      "weighted_count": 10.7,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 15.6,
+        "recent_articles": 20,
+        "sources": 35
+      }
+    },
+    {
+      "rank": 4,
+      "keyword": "Ferrari",
+      "score_script": 28,
+      "velocity_script_exact": 2.0,
+      "velocity_daylevel": 2.0,
+      "sources_count": 50,
+      "recent_articles": 6,
+      "weighted_count": 4.2,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 6.3999999999999995,
+        "recent_articles": 7,
+        "sources": 50
+      }
+    },
+    {
+      "rank": 5,
+      "keyword": "BMW M3",
+      "score_script": 24,
+      "velocity_script_exact": 0.94,
+      "velocity_daylevel": 0.87,
+      "sources_count": 36,
+      "recent_articles": 6,
+      "weighted_count": 4.4,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 4.5,
+        "recent_articles": 6,
+        "sources": 36
+      }
+    },
+    {
+      "rank": 6,
+      "keyword": "Mercedes AMG",
+      "score_script": 23,
+      "velocity_script_exact": 0.93,
+      "velocity_daylevel": 1.06,
+      "sources_count": 35,
+      "recent_articles": 5,
+      "weighted_count": 3.4,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 4.3999999999999995,
+        "recent_articles": 5,
+        "sources": 36
+      }
+    },
+    {
+      "rank": 7,
+      "keyword": "drift car",
+      "score_script": 23,
+      "velocity_script_exact": 2.0,
+      "velocity_daylevel": 2.0,
+      "sources_count": 54,
+      "recent_articles": 2,
+      "weighted_count": 1.8,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 1.0,
+        "recent_articles": 1,
+        "sources": 23
+      }
+    },
+    {
+      "rank": 8,
+      "keyword": "Honda NSX",
+      "score_script": 21,
+      "velocity_script_exact": 1.02,
+      "velocity_daylevel": 1.72,
+      "sources_count": 40,
+      "recent_articles": 2,
+      "weighted_count": 1.5,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 0.8,
+        "recent_articles": 1,
+        "sources": 39
+      }
+    },
+    {
+      "rank": 9,
+      "keyword": "Toyota Supra",
+      "score_script": 21,
+      "velocity_script_exact": 0.79,
+      "velocity_daylevel": 0.82,
+      "sources_count": 38,
+      "recent_articles": 3,
+      "weighted_count": 1.8,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 2.0,
+        "recent_articles": 4,
+        "sources": 38
+      }
+    },
+    {
+      "rank": 10,
+      "keyword": "GR Supra",
+      "score_script": 20,
+      "velocity_script_exact": 0.3,
+      "velocity_daylevel": 0.31,
+      "sources_count": 41,
+      "recent_articles": 1,
+      "weighted_count": 0.5,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 3.0,
+        "recent_articles": 5,
+        "sources": 40
+      }
+    },
+    {
+      "rank": 11,
+      "keyword": "GTR R35",
+      "score_script": 20,
+      "velocity_script_exact": 0.77,
+      "velocity_daylevel": 1.08,
+      "sources_count": 38,
+      "recent_articles": 1,
+      "weighted_count": 0.8,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 0.0,
+        "recent_articles": 0,
+        "sources": 20
+      }
+    },
+    {
+      "rank": 12,
+      "keyword": "Lamborghini",
+      "score_script": 20,
+      "velocity_script_exact": 0.48,
+      "velocity_daylevel": 0.77,
+      "sources_count": 40,
+      "recent_articles": 2,
+      "weighted_count": 1.0,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 2.1,
+        "recent_articles": 3,
+        "sources": 42
+      }
+    },
+    {
+      "rank": 13,
+      "keyword": "Nissan GT-R",
+      "score_script": 20,
+      "velocity_script_exact": 0.4,
+      "velocity_daylevel": 0.41,
+      "sources_count": 36,
+      "recent_articles": 1,
+      "weighted_count": 0.8,
+      "total_items": 100,
+      "diversity_bonus": 20,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 1.0,
+        "recent_articles": 1,
+        "sources": 31
+      }
+    },
+    {
+      "rank": 14,
+      "keyword": "JDM",
+      "score_script": 0,
+      "velocity_script_exact": 0.3,
+      "velocity_daylevel": 0.3,
+      "sources_count": 48,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "total_items": 100,
+      "diversity_bonus": 0,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 0.0,
+        "recent_articles": 0,
+        "sources": 48
+      }
+    },
+    {
+      "rank": 15,
+      "keyword": "Mazda RX-7",
+      "score_script": 0,
+      "velocity_script_exact": 0.3,
+      "velocity_daylevel": 0.3,
+      "sources_count": 36,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "total_items": 100,
+      "diversity_bonus": 0,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 0.0,
+        "recent_articles": 0,
+        "sources": 30
+      }
+    },
+    {
+      "rank": 16,
+      "keyword": "electric supercar",
+      "score_script": 0,
+      "velocity_script_exact": 0.3,
+      "velocity_daylevel": 0.3,
+      "sources_count": 56,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "total_items": 100,
+      "diversity_bonus": 0,
+      "status": "google_news",
+      "error": null,
+      "history_days_used": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "prior_0100_run": {
+        "ts": "2026-12-05T01:00:11",
+        "weighted_count": 0.0,
+        "recent_articles": 0,
+        "sources": 27
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "Tesla Model S": {
+  "page": "Tesla Model S",
+  "production": "June 2012 – May 2026",
+  "layout": "{{plainlist",
+  "weight": "{{cvt",
+  "production_raw": "June 2012 – May 2026"
+ },
+ "Tesla Plaid": {
+  "page": "Tesla Model S Plaid"
+ },
+ "Tesla Model 3": {
+  "page": "Tesla Model 3",
+  "production": "2017–present",
+  "layout": "{{unbulleted list",
+  "weight": "{{cvt",
+  "production_raw": "2017–present"
+ },
+ "BMW M3": {
+  "page": "BMW M3",
+  "production": "{{unbulleted list",
+  "engine": "2.3—2.5&nbsp;L ''[[BMW S14#S14B23",
+  "layout": "{{unbulleted list",
+  "weight": "{{convert",
+  "production_raw": "{{unbulleted list",
+  "engine_raw": "2.3—2.5&nbsp;L ''[[BMW S14#S14B23|S14]]'' [[Inline-four engine|I4]]"
+ },
+ "Porsche 911": {
+  "page": "Porsche 911",
+  "production": "September 1964 – present",
+  "layout": "[[Rear-engine design",
+  "production_raw": "September 1964 – present"
+ },
+ "Aston Martin DBS": {
+  "page": "Aston Martin DBS",
+  "production": "{{ubl",
+  "engine": "{{ubl",
+  "layout": "[[FR layout]]",
+  "weight": "{{ubl",
+  "production_raw": "{{ubl |1967–1972|787 produced<ref>Records of The Aston Martin Owner's Club</ref>}}",
+  "engine_raw": "{{ubl |4.0&nbsp;L [[DOHC]] [[Straight-six engine|I6]]|5.3&nbsp;L [[V8 engine|V8]] (DBS V8)}}"
+ },
+ "Aston Martin DB11": {
+  "page": "Aston Martin DB11",
+  "production": "September 2016 – June 2023",
+  "engine": "{{ubl",
+  "layout": "[[Front mid-engine, rear-wheel-drive layout",
+  "weight": "{{ubl",
+  "production_raw": "September 2016 – June 2023",
+  "engine_raw": "{{ubl"
+ },
+ "McLaren 720S": {
+  "page": "McLaren 720S",
+  "production": "2017–2023 (720S)<br/>2023–present (750S)",
+  "engine": "4.0 L [[McLaren M840T engine",
+  "layout": "[[Rear mid-engine, rear-wheel drive layout",
+  "weight": "{{convert",
+  "production_raw": "2017–2023 (720S)<br/>2023–present (750S)",
+  "engine_raw": "4.0 L [[McLaren M840T engine|''M840T'']] [[twin-turbocharged]] [[V8 engine|V8]]"
+ },
+ "Bugatti Chiron": {
+  "page": "Bugatti Chiron",
+  "production": "2016–2024",
+  "engine": "{{convert",
+  "layout": "[[Mid-engine, four-wheel-drive layout]], [[All-wheel drive vehicle]]",
+  "weight": "{{unbulleted list",
+  "production_raw": "2016–2024",
+  "engine_raw": "{{convert|8.0|L|cuin|abbr=on|0}} quad-[[turbocharged]] [[Bugatti W16 engine|W16]]"
+ },
+ "Ferrari 458 Italia": {
+  "page": "Ferrari 458",
+  "production": "2009–2015",
+  "engine": "4.5&nbsp;L ''[[Ferrari F136 engine#Ferrari",
+  "power": "{{convert",
+  "layout": "[[Rear-engine, rear-wheel-drive layout",
+  "weight": "{{convert",
+  "production_raw": "2009–2015",
+  "engine_raw": "4.5&nbsp;L ''[[Ferrari F136 engine#Ferrari|Ferrari F136 F]]'' [[V8 engine|V8]]",
+  "power_raw": "{{convert|465|bhp|PS kW}} @ 6,250 rpm <br /> {{convert|520|N.m|lb.ft}} @ 5,750 rpm"
+ }
+}

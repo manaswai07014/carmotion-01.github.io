@@ -1,0 +1,126 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 6 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] LLM returned 19/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (667 chars): 'Ineos 將生產線移至美國，並將法國工廠售予中國比亞迪\n點樣令你嘅假期電動車公路旅行更輕鬆\n我哋試咗倍耐力嘅智能網絡輪胎——點解呢項科技令人著迷兼帶來巨大好處 - MotorTrend\n寶馬嘅紅燈停停走走功能將於12月影響美國汽車\n黑色星期五福特配件優惠：使用 BFCM 優惠碼可減 20%\n年度最佳汽車：歡迎蒞臨 2027 TopGear.com 頒獎典禮 - Top Gear\n而家你可以買齊成個 2026 F1 車陣……當然係以 1:64 比例 - Top Gear\n紐約禁止訂閱你已經擁有嘅硬件\n保時捷 718 Boxster 原型車試駕：呢部電動雙座敞篷車係真嘅\n紐約由 2027 年起取消汽車座椅加熱訂閱\n我哋駕駛咗全電動 2027 保時捷 718 Boxster，實在好得過頭 - MotorTrend\n我駕駛咗保時捷 Boxster 電動原型車，真係印象深刻。但佢會賣得出去嗎？ -'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 100 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-01 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-01
+============================================================
+📰 news_to_website.py v3 — 2026-12-01
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 18 unique slugs published in last 7d
+  ↳ skipped 4 duplicate(s):
+     • ineos-moving-production-to-america-sells-french-factory-to-chinas-byd — Ineos Moving Production to America, Sells French Factory to 
+     • how-to-make-your-holiday-ev-road-trip-easier — How To Make Your Holiday EV Road Trip Easier
+     • black-friday-deals-on-ford-accessories-20-off-with-code-bfcm — Black Friday Deals on Ford Accessories: 20% Off With Code BF
+     • the-best-cars-of-the-year-welcome-to-the-2027-topgearcom-awards — The best cars of the year: welcome to the 2027 TopGear.com A
+  ✓ 3 fresh articles queued
+
+Processing up to 13 candidates (target 3 published)
+
+       [Q3] title cleaned: 'We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’' → 'We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’'
+  [ 3] We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’s Fascinating T
+       slug: we-tried-out-pirellis-smart-cyber-tire-heres-why-its-fascinating-tech- | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (611 words < 800 min) — skipping
+  [ 4] BMW's Red-Light Stop-And-Go Hits U.S. Cars in December
+       slug: bmws-red-light-stop-and-go-hits-us-cars-in-december | tags: BMW
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (431 words < 800 min) — skipping
+       [Q3] title cleaned: 'You can now buy the whole 2026 F1 grid... at 1:64 scale' → 'You can now buy the whole 2026 F1 grid... at 1:64 scale'
+  [ 7] You can now buy the whole 2026 F1 grid... at 1:64 scale, that is
+       slug: you-can-now-buy-the-whole-2026-f1-grid-at-164-scale-that-is | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (327 words < 800 min) — skipping
+  [ 8] New York Bans Subscriptions for Hardware You Already Own
+       slug: new-york-bans-subscriptions-for-hardware-you-already-own | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (628 words < 800 min) — skipping
+  [ 9] Porsche 718 Boxster prototype drive: This electric roadster is real
+       slug: porsche-718-boxster-prototype-drive-this-electric-roadster-is-real | tags: Porsche, Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] No more heated seat subscriptions for cars in New York from 2027
+       slug: no-more-heated-seat-subscriptions-for-cars-in-new-york-from-2027 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry Wi' → 'Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry Wi'
+  [14] Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry With Ferrari
+       slug: fords-new-gt41-hypercar-revives-its-le-mans-rivalry-with-ferrari | tags: Ferrari, Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (432 words < 800 min) — skipping
+  [15] Ford unveils the GT41 as it hopes to win Le Mans again
+       slug: ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] A Used Cybertruck Is Selling A Month Faster Than A Ford F-150
+       slug: a-used-cybertruck-is-selling-a-month-faster-than-a-ford-f-150 | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] I’m Thankful For My Electric Car
+       slug: im-thankful-for-my-electric-car | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'America’s Auto Industry Was Built on Some Truly Wild Ga' → 'America’s Auto Industry Was Built on Some Truly Wild Ga'
+  [18] America’s Auto Industry Was Built on Some Truly Wild Gambles
+       slug: americas-auto-industry-was-built-on-some-truly-wild-gambles | tags: Industry
+       [body] ✓ 29 paragraphs fetched
+       [body] 1809 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEhJT0o... → https://www.motortrend.com/features/wild-stories-that-shaped-american-auto-industry
+  [download] ✓ americas-auto-industry-was-built-on-some-truly-wild-gambles-1.jpg (479KB) via og:image
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-01-americas-auto-industry-was-built-on-some-truly-wild-gambles.md
+       [Q3] title cleaned: 'Electric Mazda MX-5 teased in patent filings - Evo' → 'Electric Mazda MX-5 teased in patent filings'
+  [19] Electric Mazda MX-5 teased in patent filings
+       slug: electric-mazda-mx-5-teased-in-patent-filings | tags: Mazda, Electric
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (665 words < 800 min) — skipping
+       [Q3] title cleaned: 'Exclusive: Gordon Murray is working on a ‘completely ne' → 'Exclusive: Gordon Murray is working on a ‘completely ne'
+  [20] Exclusive: Gordon Murray is working on a ‘completely new’ car with a n
+       slug: exclusive-gordon-murray-is-working-on-a-completely-new-car-with-a-new- | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (421 words < 800 min) — skipping
+
+  ℹ 12 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-01 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-01
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

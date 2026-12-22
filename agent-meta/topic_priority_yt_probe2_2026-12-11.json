@@ -1,0 +1,52 @@
+[
+ {
+  "query": "Tesla Plaid evolution",
+  "status": 200,
+  "total": 964727
+ },
+ {
+  "query": "Tesla Model 3 evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "Aston Martin DB9 evolution",
+  "status": 200,
+  "total": 95185
+ },
+ {
+  "query": "Aston Martin One-77 evolution",
+  "status": 200,
+  "total": 130935
+ },
+ {
+  "query": "Aston Martin Valkyrie evolution",
+  "status": 200,
+  "total": 538918
+ },
+ {
+  "query": "Bugatti Bolide evolution",
+  "status": 200,
+  "total": 716444
+ },
+ {
+  "query": "Bugatti Divo evolution",
+  "status": 200,
+  "total": 551144
+ },
+ {
+  "query": "McLaren 720S evolution",
+  "status": 200,
+  "total": 689183
+ },
+ {
+  "query": "Mercedes AMG GT evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "Tesla Model S Plaid evolution",
+  "status": 200,
+  "total": 875441
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "query": "Mercedes C63 AMG evolution",
+  "status": 200,
+  "total": 805172
+ },
+ {
+  "query": "Aston Martin DB11 evolution",
+  "status": 200,
+  "total": 57993
+ },
+ {
+  "query": "Aston Martin DBS evolution",
+  "status": 200,
+  "total": 176282
+ },
+ {
+  "query": "Aston Martin Vantage evolution",
+  "status": 200,
+  "total": 459964
+ },
+ {
+  "query": "Bugatti Chiron evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "Tesla Model S evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "BMW M3 evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "Porsche 911 evolution",
+  "status": 200,
+  "total": 1000000
+ },
+ {
+  "query": "McLaren 720S evolution",
+  "status": 200,
+  "total": 689063
+ },
+ {
+  "query": "Nissan GT-R R35 evolution",
+  "status": 200,
+  "total": 1000000
+ }
+]

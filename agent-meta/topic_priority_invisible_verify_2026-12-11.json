@@ -1,0 +1,154 @@
+{
+ "Tesla Model S": {
+  "page": "Tesla Model S",
+  "production": "June 2012 – May 2026 | alt = A front-three quarter view of a gray Model S | caption = [[#2016–2019: First major update|2016–2019 model]] | designer = [[Franz von Holzhausen]] (2008) [[Peter Rawlinson (engineer)|Peter Rawlinson]] (Chief Engineer) | weight = {{cvt|4323|–|4960|lb}}{",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Tesla Plaid": {
+  "page": "Tesla Model S Plaid",
+  "production": null,
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Tesla Model 3": {
+  "page": "Tesla Model 3",
+  "production": "2017–present | assembly = {{unbulleted list | United States: [[Fremont, California]] ([[Tesla Fremont Factory|Fremont Factory]]) | China: [[Shanghai]] ([[Gigafactory Shanghai]]) }} | designer = [[Franz von Holzhausen]] | class = [[Mid-size car]] | body_style = 4-door [[Sedan (car",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": "{{unbulleted list | [[Rear-engine, rear-wheel drive layout|Rear-motor, rear-wheel drive]] | Dual-motor, [[all-wheel drive]] }} | related = [[Tesla Model Y]][[Tesla Cybercab]] | motor = {{unbulleted list | '''Rear''': [[Permanent magnet motor|Internal permanent magnet]], [[Relucta"
+ },
+ "BMW M3": {
+  "page": "BMW M3",
+  "production": "{{unbulleted list | 1986–2018 | 2020–present }} | class = [[Compact executive car]] ([[D-segment|D]]) | layout = {{unbulleted list | [[Front-engine, rear-wheel-drive]] | [[Front-engine, all-wheel-drive]] (2021–present) }} | related = {{unbulleted list | [[BMW 3 Series]] | [[BMW M",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": "{{unbulleted list | [[Front-engine, rear-wheel-drive]] | [[Front-engine, all-wheel-drive]] (2021–present) }} | related = {{unbulleted list | [[BMW 3 Series]] | [[BMW M4]] }}"
+ },
+ "Mercedes-AMG C53": {
+  "missing": true
+ },
+ "Shelby Super Snake": {
+  "page": "Shelby Super Snake",
+  "production": null,
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Rivian R2": {
+  "page": "Rivian R2",
+  "production": "April 2026–present | model_years = 2027 | assembly = United States: [[Normal, Illinois]] | designer = Jeff Hammoud | class = [[Mid-size SUV]] | body_style = 5-door [[SUV]] | layout = {{ubl | [[Rear-engine, rear-wheel-drive|Rear-motor, rear-wheel-drive]] | [[Dual-motor, all-wheel-",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": "| transmission = Single-speed | battery = 87.9 kWh [[NMC battery|NMC]] [[LGES]] | electric_range = {{convert|307-345|mi|km|0|abbr=on}} (EPA) | charging = [[North American Charging System|NACS]]: 210 kW (DC) | wheelbase = {{cvt|2935|mm|in}} | length = {{cvt|4715|mm|in}} | width = ",
+  "horsepower": null,
+  "torque": null,
+  "layout": "{{ubl | [[Rear-engine, rear-wheel-drive|Rear-motor, rear-wheel-drive]] | [[Dual-motor, all-wheel-drive]] }} | platform = Rivian Midsize Platform (MSP) | related = [[Rivian R3]] | motor = | powerout = | transmission = Single-speed | battery = 87.9 kWh [[NMC battery|NMC]] [[LGES]] "
+ },
+ "Lucid Gravity": {
+  "page": "Lucid Gravity",
+  "production": "2024–present | model_years = 2025–present | assembly = United States: [[Casa Grande, Arizona]] | designer = [[Derek Jenkins]] | class = [[Mid-size crossover SUV|Mid-size luxury crossover SUV]] ([[E-segment|E]]) | body_style = 5-door [[SUV]] | layout = {{unbulleted list | [[Rear-m",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": "{{cvt|480–828|hp}} | battery = 88, 93, 112 or 118 [[kWh]] [[Lithium-ion battery|lithium-ion]] | electric_range = Up to {{convert|450|mi|km}} | charging = {{unbulleted list | AC: 19.2 kW AC (240V at 80A) | DC: 250 or 300 kW, [[Combined Charging System|CCS]] connector }} | wheelbas",
+  "horsepower": null,
+  "torque": null,
+  "layout": "{{unbulleted list | [[Rear-motor, rear-wheel-drive]] | [[Dual-motor, all-wheel-drive]] | Tri-motor, all-wheel-drive }} | related = [[Lucid Air]] | transmission = One-speed fixed gear | powerout = {{cvt|480–828|hp}} | battery = 88, 93, 112 or 118 [[kWh]] [[Lithium-ion battery|lith"
+ },
+ "Lucid Cosmos": {
+  "page": "Lucid Cosmos",
+  "production": null,
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Dodge Neon": {
+  "page": "Dodge Neon",
+  "production": null,
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Kia Seltos": {
+  "page": "Kia Seltos",
+  "production": "2019−present | model_years = 2021−present (North America) | class = [[Subcompact crossover SUV]] ([[B-segment|B]]) (2019–present)[[Compact crossover SUV]] ([[C-segment|C]]) (2026–present) | body_style = 5-door [[Sport utility vehicle|SUV]]",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Subaru Outback": {
+  "page": "Subaru Outback",
+  "production": "1994–present | model_years = 1995–present | assembly = Japan: [[Ota, Gunma]]United States: [[Lafayette, Indiana]] ([[Subaru of Indiana Automotive|Lafayette Plant]], 1999–2025)",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": null,
+  "horsepower": null,
+  "torque": null,
+  "layout": null
+ },
+ "Mazda CX-50": {
+  "page": "Mazda CX-50",
+  "production": "January 2022 – present | model_years = 2023–present | assembly = {{unbulleted list | United States: [[Huntsville, Alabama]] ([[Mazda Toyota Manufacturing USA|MTMUS]]) | China: [[Nanjing]] ([[Changan Mazda]]) }} | designer = Eiji Kimoto, Takeshi Shinohara, Kouhei Kawakami, Young-J",
+  "engine": "{{unbulleted list | '''[[Petrol engine|Gasoline]]:''' | 2.0 L ''[[Skyactiv#2.0_L|Skyactiv-G PE-VPS]]'' I4 (China) | 2.5 L ''[[Skyactiv#2.5 L|Skyactiv-G PY-VPS]]'' [[Straight-four engine|I4]] | 2.5 L [[Skyactiv#2.5_L_Turbo|''Skyactiv-G PY-VPTS'']] [[Turbocharger|turbo]] I4 | '''[[",
+  "engine_make": null,
+  "power": null,
+  "powerout": "{{unbulleted list | PE-VPS: {{cvt|153|hp|PS|0}} | PY-VPS: {{cvt|187|hp|PS|0}} | PY-VPTS: {{cvt|227|–|256|hp|PS|0}} | HEV: {{cvt|176|hp|PS|0}} }} | transmission = {{unbulleted list | 6-speed ''[[Skyactiv#Skyactiv-Drive|Skyactiv-Drive]]'' [[Automatic transmission|automatic]] | [[Tr",
+  "horsepower": null,
+  "torque": null,
+  "layout": "[[Front-engine, all-wheel-drive]] | platform = [[Skyactiv#Small Product Group|Small Product Group]] | related = {{unbulleted list | [[Mazda CX-5#KM|Mazda CX-5 (KM)]] | [[Mazda3#BP|Mazda3 (BP)]] | [[Mazda CX-30]] }} | engine = {{unbulleted list | '''[[Petrol engine|Gasoline]]:''' "
+ },
+ "Rolls-Royce Spectre": {
+  "page": "Rolls-Royce Spectre",
+  "production": "2023–present | model_years = 2024–present | assembly = United Kingdom: [[West Sussex]], [[England]] ([[Goodwood plant]]) | designer = Jan Rosenthal | class = [[Ultra-luxury car|Full-size ultra-luxury car]] ([[F-segment|F]])[[Grand tourer]] ([[S-segment|S]]) | body_style = 2-door ",
+  "engine": null,
+  "engine_make": null,
+  "power": null,
+  "powerout": "{{ubl |Standard: |{{convert|430|kW|hp PS|abbr=on|0}} |{{convert|900|Nm|lbft|abbr=on|0}} |Black Badge: |{{convert|485|kW|hp PS|abbr=on|0}} |{{convert|1075|Nm|lbft|abbr=on|0}} |Standard (Series II): |{{convert|442|kW|hp PS|abbr=on|0}} |{{convert|900|Nm|lbft|abbr=on|0}} |Black Badge",
+  "horsepower": null,
+  "torque": null,
+  "layout": "[[Dual-motor, four-wheel-drive layout|Dual-motor all-wheel-drive]] | platform = [[Rolls-Royce Architecture of Luxury platform|Architecture of Luxury]] | related = [[Rolls-Royce Phantom VIII]][[Rolls-Royce Cullinan]] | motor = 2× BMW eDrive [[Synchronous motor|Separately Excited S"
+ },
+ "Dodge Challenger TRX": {
+  "missing": true
+ },
+ "BMW E39 M5 Touring": {
+  "error": "HTTP Error 429: Too Many Requests"
+ }
+}

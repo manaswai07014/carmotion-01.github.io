@@ -1,0 +1,222 @@
+[
+  {
+    "n": 1,
+    "source": "MotorTrend",
+    "title": "Ford Won’t Tell Us the Fathom’s Battery Size, So I Did the Math - MotorTrend",
+    "published": "Wed, 18 Nov 2026 21:47:47 GMT",
+    "link": "https://www.motortrend.com/news/2028-ford-fathom-battery-capacity-estimate",
+    "cn": "Ford 唔肯透露 3 萬美元 Fathom 電動皮卡嘅電池容量，MotorTrend 就靠新 LFP 電池規格自己計返個大概。",
+    "summary": "Ford wouldn&#x27;t share the battery capacity for the $30,000 Fathom EV truck&#x27;s base pack, but its new LFP cells gave us enough clues to do the math.",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 2,
+    "source": "ArsTechnica",
+    "title": "Waymo has stopped its robotaxis from driving on the freeway—here’s why",
+    "published": "Wed, 18 Nov 2026 16:24:34 +0000",
+    "link": "https://arstechnica.com/cars/2026/11/waymo-suspends-freeway-driving-after-california-construction-zone-complaint/",
+    "cn": "Waymo 因為軟件經常高速駛入高速公路施工區，被加州 DMV 勒令即刻停喺地面道路行，官方回應指冇人傷亡亦冇碰撞。",
+    "summary": "Waymo 因為軟件經常高速駛入高速公路施工區，被加州 DMV 勒令即時停止上高速；今次係今年第二次停駛高速公路行程。",
+    "http_code": 405,
+    "decode_status": "direct"
+  },
+  {
+    "n": 3,
+    "source": "ArsTechnica",
+    "title": "Tesla’s $30,000 Cybercab comes with a $299 monthly catch",
+    "published": "Wed, 18 Nov 2026 14:01:45 +0000",
+    "link": "https://arstechnica.com/cars/2026/11/tesla-will-sell-you-a-cybercab-for-30000-then-charge-299-a-month-to-use-it/",
+    "cn": "Tesla 3 萬美元 Cybercab 表面係買車，實際仲要月付 299 美元自駕訂閱費，唔交錢、車離線、甚至喺唔支援嘅地區，架車都唔會郁。",
+    "summary": "Tesla 賣 29,900 美元 Cybercab，但必須月付 299 美元「autonomy subscription」，斷線或不付款車就唔會行，仲可以限制你喺邊度用、阻止轉售。",
+    "http_code": 405,
+    "decode_status": "direct"
+  },
+  {
+    "n": 4,
+    "source": "TopGear",
+    "title": "Denza towed a Boeing 747 using its new Bao 5… on two wheels - Top Gear",
+    "published": "Wed, 18 Nov 2026 12:20:59 GMT",
+    "link": "https://www.topgear.com/car-news/suvs/denza-towed-a-boeing-747-using-its-new-bao-5-two-wheels",
+    "cn": "BYD 嘅 Denza Bao 5 喺 Dunsfold 用純電拖走一架波音 747，最後一輪淨係靠兩個車輪行咗 1,600 米，夠膽就上車。",
+    "summary": "BYD 旗下 Denza Bao 5 用純電模式喺 Dunsfold 拖走 180 噸波音 747，最後一輪甚至只靠兩個車輪行 1,600 米。",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 5,
+    "source": "Motor1",
+    "title": "Waymo Just Paused Driverless Freeway Rides Across The US (Update)",
+    "published": "Wed, 18 Nov 2026 08:04:09 +0000",
+    "link": "https://www.motor1.com/news/815824/waymo-freeway-pause-california-ruling/",
+    "cn": "加州封殺之後，Waymo 已經喺全美所有有高速服務嘅市場（Phoenix、Miami、Austin）一齊暫停無人高速載客服務，但仍然會派人喺高速測試。",
+    "summary": "加州封殺之後，Waymo 已經喺全美所有有高速公路服務嘅市場（Phoenix、Miami、Austin）暫停無人駕駛高速載客服務。",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 6,
+    "source": "TopGear",
+    "title": "This $21,500 truck was designed by the man who penned the McLaren P1 - Top Gear",
+    "published": "Wed, 18 Nov 2026 05:24:54 GMT",
+    "link": "https://www.topgear.com/car-news/usa/21500-truck-was-designed-man-who-penned-mclaren-p1",
+    "cn": "McLaren P1、Ferrari F430 同 Fiat 500 嘅設計者 Frank Stephenson，幫美國 REO Industries 設計咗部 21,500 美元嘅四缸 Runabout 貨車，全鋼車身、梯形底盤。",
+    "summary": "Frank Stephenson（McLaren P1、Ferrari F430、Fiat 500 設計者）為美國 REO Industries 設計 Runabout 系列，四缸、鋼製車身、梯形底盤，21,500 美元起。",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 7,
+    "source": "TopGear",
+    "title": "Someone cooked here: this wild El Camino creation won the 2026 Hot Wheels Legends Tour - Top Gear",
+    "published": "Tue, 17 Nov 2026 05:19:05 GMT",
+    "link": "https://www.topgear.com/car-news/modified/someone-cooked-here-wild-el-camino-creation-won-2026-hot-wheels-legends-tour",
+    "cn": "Tampa 車主 Matt McEntegart 用 1979 El Camino 車身配 Corvette 底盤加寬體 Monte Carlo 整出「SS Monte Mino」，贏咗 2026 Hot Wheels Legends Tour 全國賽。",
+    "summary": "Tampa 車主 Matt McEntegart 用 1979 El Camino 車身、Corvette 底盤加寬體 Monte Carlo 打造「SS Monte Mino」，贏得 2026 Hot Wheels Legends Tour。",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 8,
+    "source": "MotorTrend",
+    "title": "The 2027 Volkswagen GTI Rabbit Edition Brings Fun and Cool Looks to the Golf - MotorTrend",
+    "published": "Thu, 19 Nov 2026 23:38:53 GMT",
+    "link": "https://www.motortrend.com/news/first-look-2027-volkswagen-gti-rabbit-edition",
+    "cn": "2027 Volkswagen GTI Rabbit Edition 有限量版加料又加帥，預計明年春天開賣。",
+    "summary": "This intriguing limited edition will be available next spring.",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 9,
+    "source": "MotorTrend",
+    "title": "The Fullgood Motor Summer Is an Alternate Reality Volkswagen ID Buzz PHEV - MotorTrend",
+    "published": "Thu, 19 Nov 2026 23:13:44 GMT",
+    "link": "https://www.motortrend.com/news/first-look-fullgood-motor-summer-volkswagen-id-buzz-microbus",
+    "cn": "Fullgood Motor Summer 係「大眾 ID Buzz 混動版」嘅平行宇宙改款，另一個角度演譯 Microbus 正宗後繼車。",
+    "summary": "This modern interpretation of the Microbus takes a different approach for the legitimate successor.",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 10,
+    "source": "TTAC",
+    "title": "DIY Oil Change for the 2015-2020 Ford F-150 5.0 — It’s Easy!",
+    "published": "Thu, 19 Nov 2026 21:00:00 +0000",
+    "link": "https://www.thetruthaboutcars.com/cars/news-blog/diy-oil-change-for-the-2015-2020-ford-f-150-5-0-its-easy-45137155?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+    "cn": "2015 至 2020 Ford F-150 5.0 換機油唔難，TTAC 逐步教你自己搞掂，慳返車行維修費。",
+    "summary": "If you own a 2015 - 2020 5.0 Liter Ford F150 and you are tired of paying the dealership for oil changes here are the step-by-step instructions to do i...",
+    "http_code": 403,
+    "decode_status": "direct"
+  },
+  {
+    "n": 11,
+    "source": "TTAC",
+    "title": "Temerario Spyder Gets Lamborghini's First Folding Hardtop",
+    "published": "Thu, 19 Nov 2026 20:00:00 +0000",
+    "link": "https://www.thetruthaboutcars.com/cars/news-blog/temerario-spyder-gets-lamborghini-s-first-folding-hardtop-45137158?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+    "cn": "Lamborghini 終於有第一部電動收合硬頂開篷車，Temerario Spyder 用全電動系統，比舊 Huracán EVO Spyder 更靜更細。",
+    "summary": "Lamborghini has built plenty of convertibles, but it has never before bolted a powered retractable hardtop to one. The Temerario Spyder changes that, ...",
+    "http_code": 403,
+    "decode_status": "direct"
+  },
+  {
+    "n": 12,
+    "source": "MotorTrend",
+    "title": "Hyundai’s New 2027 Elantra Compact Sedan Just Got a Lot More Interesting - MotorTrend",
+    "published": "Thu, 19 Nov 2026 17:29:30 GMT",
+    "link": "https://www.motortrend.com/reviews/first-look-2027-2028-hyundai-elantra",
+    "cn": "2027 Hyundai Elantra 全新造型升級，內廳更豪華、資訊娛樂更先進，混動系統亦重新調整。",
+    "summary": "The new 2027 Hyundai Elantra gets a standout styling, a posh new interior, advanced infotainment, and a revised hybrid drivetrain for 2028.",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 13,
+    "source": "MotorTrend",
+    "title": "The 2028 Genesis G80 and GV80 Hybrids Are a Couple of Smooth New Movers - MotorTrend",
+    "published": "Thu, 19 Nov 2026 16:08:35 GMT",
+    "link": "https://www.motortrend.com/news/first-look-2028-genesis-g80-hybrid-gv80-hybrid",
+    "cn": "2028 Genesis G80 同 GV80 加入新混動系統，承諾接近電動車嘅平滑感、續航超過 500 英里，油耗亦更低。",
+    "summary": "The 2028 Genesis G80 and GV80 add new hybrid powertrains promising EV-like smoothness, more than 500 miles of range, and better fuel economy.",
+    "http_code": 200,
+    "decode_status": "decoded"
+  },
+  {
+    "n": 14,
+    "source": "TTAC",
+    "title": "1980 Mercedes-Benz 450SL — Is This a “Timeless” Design?",
+    "published": "Thu, 19 Nov 2026 16:00:00 +0000",
+    "link": "https://www.thetruthaboutcars.com/cars/news-blog/1980-mercedes-benz-450sl-is-this-a-timeless-design-45137152?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+    "cn": "1980 Mercedes-Benz 450SL 屬第三代 R107 SL，1971 至 1989 年生產咗 17 個款式年，造型幾乎冇大改，TTAC 問係咪經典到 timeless。",
+    "summary": "Known as the R107, the third generation of the Mercedes-Benz SL lasted for 17 model years.In this Time Warp Test Drive, we discover the secret to the ...",
+    "http_code": 403,
+    "decode_status": "direct"
+  },
+  {
+    "n": 15,
+    "source": "Jalopnik",
+    "title": "The Longest Stretch A Sports Car Has Gone Without A New Platform Is 84 Years",
+    "published": "Sun, 22 Nov 2026 22:05:00 +0000",
+    "link": "https://www.jalopnik.com/2319213/longest-stretch-sports-car-same-platform-84-years-morgan/",
+    "cn": "Morgan 由 1936 到 2020 年幾乎冇換過鋼製底盤，足足 84 年，同一部底盤行咗三代跑車。",
+    "summary": "Morgan kept the same basic steel chassis under nearly all its four-wheeled cars for 84 years, from 1936 to 2020. Talk about commitment.",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 16,
+    "source": "Jalopnik",
+    "title": "8 Things Your iPhone Does As You Flip Your Car Down An Embankment",
+    "published": "Sun, 22 Nov 2026 21:45:00 +0000",
+    "link": "https://www.jalopnik.com/2318998/things-iphone-does-car-crash-detection/",
+    "cn": "iPhone 偵測到嚴重車禍會自動打 911 並傳送座標，Jalopnik 盤一盤仲有 7 樣嘢佢會幫你做。",
+    "summary": "Your iPhone can tell when you&apos;ve been in a serious car crash and even call 911 with your coordinates. Here&apos;s what else it does to get you he...",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 17,
+    "source": "Jalopnik",
+    "title": "Maybe Don't Paint Your Car With House Paint",
+    "published": "Sun, 22 Nov 2026 21:05:00 +0000",
+    "link": "https://www.jalopnik.com/2319129/painting-car-with-house-paint-results/",
+    "cn": "Garbage Time 用屋企油漆幫 Toyota Corolla 噴車，擺咗一年之後個結果真係一塌糊塗。",
+    "summary": "The guys at Garbage Time painted a Toyota Corolla with hardware-store house paint, then let it sit for a year outside. The result was a real mess.",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 18,
+    "source": "Carscoops",
+    "title": "Should Your Engine Be Hot Or Cold For An Oil Change?",
+    "published": "Sun, 22 Nov 2026 21:00:00 +0000",
+    "link": "https://www.carscoops.com/2320728/should-an-engine-be-hot-or-cold-for-oil-change/",
+    "cn": "換機油究竟應該熱車換定冷車換？Carscoops 話其實有一個最理想嘅引擎油溫。",
+    "summary": "Changing the oil in your car may be one of the most routine maintenance tasks there is, but as it turns out, there is an ideal oil temperature for doi...",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 19,
+    "source": "Jalopnik",
+    "title": "Ranking Today's 4 Main V12 Supercars By Horsepower As They Scream Into The Sunset",
+    "published": "Sun, 22 Nov 2026 20:50:00 +0000",
+    "link": "https://www.jalopnik.com/2318221/todays-main-v12-supercars-hypercars-ranked-horsepower/",
+    "cn": "Aston Martin、Ferrari、Lamborghini、Pagani 仍然生產 V12 超跑，Jalopnik 今日就按馬力排晒名。",
+    "summary": "Aston Martin, Ferrari, Lamborghini, and Pagani all still make V12-powered supercars, but which one of them is the most powerful and the fastest?",
+    "http_code": 200,
+    "decode_status": "direct"
+  },
+  {
+    "n": 20,
+    "source": "Jalopnik",
+    "title": "Courts Are Undecided As To Whether Police Need Warrants For Flock Camera Data",
+    "published": "Sun, 22 Nov 2026 20:25:00 +0000",
+    "link": "https://www.jalopnik.com/2318209/courts-undecided-police-need-warrants-flock-camera-data/",
+    "cn": "美國法院對警方查 Flock 車牌辨識系統需唔需要令狀未有定論，Ohio 話唔使，Oklahoma 就唔同意。",
+    "summary": "A court in Ohio ruled that police don&apos;t need warrants to access information from automated license plate readers while an Oklahoma court disagree...",
+    "http_code": 200,
+    "decode_status": "direct"
+  }
+]

@@ -1,0 +1,125 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 5 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 101 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-27 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-27
+============================================================
+📰 news_to_website.py v3 — 2026-08-27
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Hyundai N Plans to Boost Sales to 100,000 a Year, Will Be Joined by 'V
+       slug: hyundai-n-plans-to-boost-sales-to-100000-a-year-will-be-joined-by-volu | tags: Hyundai
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (227 words < 800 min) — skipping
+  [ 2] GR’s New Lexus RX Morizo RR Is Coming To Bully The BMW X5 M
+       slug: grs-new-lexus-rx-morizo-rr-is-coming-to-bully-the-bmw-x5-m | tags: BMW
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] See Photos of the Hyundai E3W Three-Wheeler
+       slug: see-photos-of-the-hyundai-e3w-three-wheeler | tags: Hyundai
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (37 words < 800 min) — skipping
+  [ 4] Hyundai’s New Workhorse is This Futuristic Three-Wheeled Cutie
+       slug: hyundais-new-workhorse-is-this-futuristic-three-wheeled-cutie | tags: Hyundai
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (357 words < 800 min) — skipping
+       [Q3] title cleaned: 'Mazda’s axed the 2-litre MX-5, but its replacement gets' → 'Mazda’s axed the 2-litre MX-5, but its replacement gets'
+  [ 5] Mazda’s axed the 2-litre MX-5, but its replacement gets industrial pri
+       slug: mazdas-axed-the-2-litre-mx-5-but-its-replacement-gets-industrial-prime | tags: Mazda
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (498 words < 800 min) — skipping
+  [ 6] How One Tuning Shop Is Unlocking the Fiat Topolino’s True Top Speed
+       slug: how-one-tuning-shop-is-unlocking-the-fiat-topolinos-true-top-speed | tags: Fiat
+       [body] ✓ 10 paragraphs fetched
+       [body] 899 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/news/a73522107/fiat-topolino-ma... → https://www.roadandtrack.com/news/a73522107/fiat-topolino-madness-autoworks-tuner-speed-upgrade/
+  [download] ✓ how-one-tuning-shop-is-unlocking-the-fiat-topolinos-true-top-speed-1.jpg (983KB) via og:image
+  [download] ✓ how-one-tuning-shop-is-unlocking-the-fiat-topolinos-true-top-speed-2.jpg (983KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-27-how-one-tuning-shop-is-unlocking-the-fiat-topolinos-true-top-speed.md
+  [ 7] Europe’s 60th Anniversary Corolla Gets A Color The Rest Of Us Don’t
+       slug: europes-60th-anniversary-corolla-gets-a-color-the-rest-of-us-dont | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Honda's Next U.S. Factory Could Hinge On USMCA
+       slug: hondas-next-us-factory-could-hinge-on-usmca | tags: Honda
+       [body] ✓ 31 paragraphs fetched
+       [body] 1063 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2244580/honda-next-u-s-factory-hing... → https://www.jalopnik.com/2244580/honda-next-u-s-factory-hinge-usmca/
+  [download] ✓ hondas-next-us-factory-could-hinge-on-usmca-1.jpg (203KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/hondas-next-u-s-factory-could-hinge-on-usmc...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-27-hondas-next-us-factory-could-hinge-on-usmca.md
+  [ 9] These Are Your Favorite Hood Ornaments
+       slug: these-are-your-favorite-hood-ornaments | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (398 words < 800 min) — skipping
+  [10] View Photos of the 1976 Jeep CJ-5 and CJ-7 Renegade
+       slug: view-photos-of-the-1976-jeep-cj-5-and-cj-7-renegade | tags: Industry
+       [body] ✓ 2 paragraphs fetched
+       [SKIP] body too short (28 words < 800 min) — skipping
+  [11] 1976 Jeep CJ-5 and CJ-7 Renegade Test: A Virtuous Pair
+       slug: 1976-jeep-cj-5-and-cj-7-renegade-test-a-virtuous-pair | tags: Industry
+       [body] ✓ 36 paragraphs fetched
+       [body] 2452 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/reviews/a73464614/1976-jeep-cj-... → https://www.caranddriver.com/reviews/a73464614/1976-jeep-cj-5-and-cj-7-renegade-archive-test/
+  [download] ✓ 1976-jeep-cj-5-and-cj-7-renegade-test-a-virtuous-pair-1.jpg (1200KB) via og:image
+  [download] ✓ 1976-jeep-cj-5-and-cj-7-renegade-test-a-virtuous-pair-2.jpg (1200KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-27-1976-jeep-cj-5-and-cj-7-renegade-test-a-virtuous-pair.md
+
+  ℹ 8 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-27 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-27
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

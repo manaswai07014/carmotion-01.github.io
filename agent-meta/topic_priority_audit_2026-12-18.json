@@ -1,0 +1,3819 @@
+{
+ "rss": {
+  "Tesla Model 3": 61,
+  "Porsche 911": 42,
+  "BMW M3": 29,
+  "GR Supra": 27,
+  "Toyota Supra": 26,
+  "hypercar": 25,
+  "Nissan GT-R": 22,
+  "Lamborghini": 20,
+  "Mercedes AMG": 20,
+  "electric supercar": 20,
+  "Ferrari": 0,
+  "Honda NSX": 0,
+  "Mazda RX-7": 0,
+  "GTR R35": 0,
+  "JDM": 0,
+  "drift car": 0
+ },
+ "synthetic": {
+  "hypercar": 25,
+  "electric supercar": 20,
+  "JDM": 0,
+  "drift car": 0
+ },
+ "live": {
+  "bugatti": 2,
+  "ferrari": 6,
+  "mclaren": 1,
+  "porsche": 6,
+  "lamborghini": 6,
+  "aston martin": 1,
+  "maserati": 1,
+  "bentley": 1,
+  "rolls-royce": 3,
+  "bmw": 29,
+  "mercedes": 34,
+  "nissan": 25,
+  "toyota": 48,
+  "honda": 30
+ },
+ "cache_total": 910,
+ "cache_counts": {
+  "Ferrari": 10,
+  "Porsche": 6,
+  "Lamborghini": 9,
+  "McLaren": 3,
+  "Bugatti": 3,
+  "BMW": 30,
+  "Mercedes": 42,
+  "Audi": 10,
+  "Nissan": 28,
+  "Toyota": 54,
+  "Honda": 33,
+  "Mazda": 8,
+  "Ford": 55,
+  "Chevrolet": 31,
+  "Dodge": 26,
+  "Aston Martin": 2,
+  "Koenigsegg": 2,
+  "Tesla": 1,
+  "Range Rover": 8
+ },
+ "recent_brands": [],
+ "items": [
+  {
+   "idx": 1,
+   "src": "InsideEVs",
+   "title": "Wawa Now Has More Than 300 Charging Stations",
+   "url": "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/",
+   "tok": [
+    "300",
+    "819136",
+    "charging",
+    "com",
+    "ev",
+    "has",
+    "https",
+    "insideevs",
+    "ionna",
+    "more",
+    "new",
+    "news",
+    "now",
+    "station",
+    "stations",
+    "than",
+    "wawa"
+   ]
+  },
+  {
+   "idx": 2,
+   "src": "InsideEVs",
+   "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
+   "url": "https://insideevs.com/news/819135/rivian-point-to-point-launch/",
+   "tok": [
+    "819135",
+    "answer",
+    "com",
+    "driving",
+    "full",
+    "https",
+    "insideevs",
+    "its",
+    "launch",
+    "news",
+    "officially",
+    "out",
+    "point",
+    "rivian",
+    "rolling",
+    "s",
+    "self",
+    "starts",
+    "tesla",
+    "to"
+   ]
+  },
+  {
+   "idx": 3,
+   "src": "RoadandTrack",
+   "title": "Meet Rods, the Rally-Inspired Navigation App for Driving Enthusiasts",
+   "url": "https://www.roadandtrack.com/news/a74721957/rods-navigation-app-for-driving-enthusiasts/",
+   "tok": [
+    "a74721957",
+    "app",
+    "com",
+    "driving",
+    "enthusiasts",
+    "for",
+    "https",
+    "inspired",
+    "meet",
+    "navigation",
+    "news",
+    "rally",
+    "roadandtrack",
+    "rods",
+    "the",
+    "www"
+   ]
+  },
+  {
+   "idx": 4,
+   "src": "TTAC",
+   "title": "Don’t Buy a 2026 Toyota RAV4 GR Sport Before You See This!",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/dont-buy-a-2026-toyota-rav4-gr-sport-before-you-see-this-45137488?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "2026",
+    "45137488",
+    "a",
+    "all",
+    "auto",
+    "before",
+    "blog",
+    "buy",
+    "campaign",
+    "cars",
+    "com",
+    "don",
+    "dont",
+    "full",
+    "gr",
+    "https",
+    "medium",
+    "news",
+    "rav4",
+    "rss",
+    "see",
+    "source",
+    "sport",
+    "t",
+    "thetruthaboutcars",
+    "this",
+    "toyota",
+    "utm",
+    "www",
+    "you"
+   ]
+  },
+  {
+   "idx": 5,
+   "src": "InsideEVs",
+   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+   "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+   "tok": [
+    "819087",
+    "car",
+    "com",
+    "easier",
+    "even",
+    "grok",
+    "holiday",
+    "https",
+    "in",
+    "insideevs",
+    "intel",
+    "it",
+    "made",
+    "news",
+    "talk",
+    "tesla",
+    "the",
+    "to",
+    "update"
+   ]
+  },
+  {
+   "idx": 6,
+   "src": "TTAC",
+   "title": "Rivian's Now Taking Orders for the $51,990 R2 Premium",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/rivian-s-now-taking-orders-for-the-51-990-r2-premium-45137491?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "45137491",
+    "51",
+    "990",
+    "all",
+    "auto",
+    "blog",
+    "campaign",
+    "cars",
+    "com",
+    "for",
+    "full",
+    "https",
+    "medium",
+    "news",
+    "now",
+    "orders",
+    "premium",
+    "r2",
+    "rivian",
+    "rss",
+    "s",
+    "source",
+    "taking",
+    "the",
+    "thetruthaboutcars",
+    "utm",
+    "www"
+   ]
+  },
+  {
+   "idx": 7,
+   "src": "RoadandTrack",
+   "title": "10 Subaru Buyers in Japan Will Have the Chance to Buy the Closest Thing to a New STI",
+   "url": "https://www.roadandtrack.com/news/a74721906/subaru-wrx-sti-sport-r-b06r-handbuild-engine-japan/",
+   "tok": [
+    "10",
+    "a",
+    "a74721906",
+    "b06r",
+    "buy",
+    "buyers",
+    "chance",
+    "closest",
+    "com",
+    "engine",
+    "handbuild",
+    "have",
+    "https",
+    "in",
+    "japan",
+    "new",
+    "news",
+    "r",
+    "roadandtrack",
+    "sport",
+    "sti",
+    "subaru",
+    "the",
+    "thing",
+    "to",
+    "will",
+    "wrx",
+    "www"
+   ]
+  },
+  {
+   "idx": 8,
+   "src": "RoadandTrack",
+   "title": "Reigning Formula 2 Champion Alex Dunne Is Moving to IndyCar",
+   "url": "https://www.roadandtrack.com/news/a74641898/reigning-formula-2-champion-alex-dunne-indycar/",
+   "tok": [
+    "2",
+    "a74641898",
+    "alex",
+    "champion",
+    "com",
+    "dunne",
+    "formula",
+    "https",
+    "indycar",
+    "is",
+    "moving",
+    "news",
+    "reigning",
+    "roadandtrack",
+    "to",
+    "www"
+   ]
+  },
+  {
+   "idx": 9,
+   "src": "TTAC",
+   "title": "Question of the Day: What Do the Cuts By Stellantis Mean?",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/question-of-the-day-what-do-the-cuts-by-stellantis-mean-45137494?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "45137494",
+    "all",
+    "auto",
+    "blog",
+    "by",
+    "campaign",
+    "cars",
+    "com",
+    "cuts",
+    "day",
+    "do",
+    "full",
+    "https",
+    "mean",
+    "medium",
+    "news",
+    "of",
+    "question",
+    "rss",
+    "source",
+    "stellantis",
+    "the",
+    "thetruthaboutcars",
+    "utm",
+    "what",
+    "www"
+   ]
+  },
+  {
+   "idx": 10,
+   "src": "TTAC",
+   "title": "What Should a Luxury Car Be? 2003 Lincoln Town Car",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/what-should-a-luxury-car-be-2003-lincoln-town-car-45137485?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "2003",
+    "45137485",
+    "a",
+    "all",
+    "auto",
+    "be",
+    "blog",
+    "campaign",
+    "car",
+    "cars",
+    "com",
+    "full",
+    "https",
+    "lincoln",
+    "luxury",
+    "medium",
+    "news",
+    "rss",
+    "should",
+    "source",
+    "thetruthaboutcars",
+    "town",
+    "utm",
+    "what",
+    "www"
+   ]
+  },
+  {
+   "idx": 11,
+   "src": "Evo-GN",
+   "title": "Audi RS3 – pictures - www.evo.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVGxOemN4MWNiU0hveHNIamVpbExiT0x6RXd2YTBndTFCWGVXeW1JdzVzbkwwZ2dWdXZrT194M21BOXZaMDZYRFFqaGpHUFV6YmlZRDhGOU04Mzh6OWRTZVI0VXVTcTh1bXg2WGpreE1xR2VxbEE?oc=5",
+   "tok": [
+    "5",
+    "articles",
+    "audi",
+    "cbmidkfvx3lxtfbpvgxoemn4mwniu0hvehniamvpbexit0x6rxd2ytbndtfcwgvxew1jdzvzbkwwz2dwdxzrt194m21boxzamdzyrffqagphufv6ymlzrdhgou04mzh6owrtzvi0vxvtcth1bxg2wgpree1xr2vxbee",
+    "co",
+    "com",
+    "evo",
+    "google",
+    "https",
+    "news",
+    "oc",
+    "pictures",
+    "rs3",
+    "rss",
+    "uk",
+    "www"
+   ]
+  },
+  {
+   "idx": 12,
+   "src": "TTAC",
+   "title": "Faraday Future Quits Cars After Spending $4 Billion on EVs",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/faraday-future-quits-cars-after-spending-4-billion-on-evs-45137482?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "4",
+    "45137482",
+    "after",
+    "all",
+    "auto",
+    "billion",
+    "blog",
+    "campaign",
+    "cars",
+    "com",
+    "evs",
+    "faraday",
+    "full",
+    "future",
+    "https",
+    "medium",
+    "news",
+    "on",
+    "quits",
+    "rss",
+    "source",
+    "spending",
+    "thetruthaboutcars",
+    "utm",
+    "www"
+   ]
+  },
+  {
+   "idx": 13,
+   "src": "Evo-GN",
+   "title": "We've driven Porsche's new electric Boxster on road and track and its even better than we hoped - Evo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXpkam5xMUVaRHoyUkFqX1BIUHh6Z2t2WVp3RGd0a0xsRWR6Ymx6ZXk1SEh2SF9hVGdmMnp3UWFSS2NEc3pqeEhKVzk4Q1ZPWWRTYi0zVGFHT3o5YVZmSXBZOTZpWFFHOTZqbU9oRHFBQ3Q5X2t3ZUtRQWkydEdvb0I5UHJId0d5cWc5aGtCeHJsZk5tcGduMUw0MDh3MkNwaHhzT0R5S0ptb29MaXVLMzNTSlJYdw?oc=5",
+   "tok": [
+    "5",
+    "and",
+    "articles",
+    "better",
+    "boxster",
+    "cbmitgfbvv95cuxotxpkam5xmuvarhoyukfqx1biuhh6z2t2wvp3rgd0a0xsrwr6ymx6zxk1seh2sf9hvgdmmnp3uwfss2nec3pqeehkvzk4q1zpwwrtyi0zvgfht3o5yvzmsxbzotzpwffhotzqbu9orhfbq3q5x2t3zutrqwkydedvb0i5uhjid0d5cwc5agtcehjszk5tcgdumuw0mdh3mknwahhzt0r5s0ptb29maxvlmzntsljydw",
+    "com",
+    "driven",
+    "electric",
+    "even",
+    "evo",
+    "google",
+    "hoped",
+    "https",
+    "its",
+    "new",
+    "news",
+    "oc",
+    "on",
+    "porsche",
+    "road",
+    "rss",
+    "s",
+    "than",
+    "track",
+    "ve",
+    "we"
+   ]
+  },
+  {
+   "idx": 14,
+   "src": "TopGear",
+   "title": "Another one?! The electric Mercedes GLC has been beaten with AMG’s 671bhp stick - Top Gear",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTcyeVRjdnJtaHVSX2ZJckxoMWpiU2hvYk1DMlBMN0twR3MyWjdla012M3BDVHJfbVRtTVd0SmRLY2VpdEQyZlBOUy1rMWl5d3MxNThkM05DRTlRV1NNcUUzcUdmN3k0VVA1eHlmVEdLMFVlbXFlakJpQnA2WFdYYTBqMHQ1LXpQSVVoUXZXaHNjZzNuU09zc09TUUY0NW9OS253Z3hjSmFtODZXbnc?oc=5",
+   "tok": [
+    "5",
+    "671bhp",
+    "amg",
+    "another",
+    "articles",
+    "beaten",
+    "been",
+    "cbmirgfbvv95cuxottcyevrjdnjtahvsx2zjckxomwpiu2hvyk1dmlbmn0twr3mywjdla012m3bdvhjfbvrttvd0smrly2vpdeqyzlbouy1rmwl5d3mxnthkm05drtlrv1nncuuzcudmn3k0vva1ehlmvedlmfvlbxflakjpqna2wfdyytbqmhq1lxpqsvvouxzxahnjzznuu09zc09tuuy0nw9os253z3hjsmftodzxbnc",
+    "com",
+    "electric",
+    "gear",
+    "glc",
+    "google",
+    "has",
+    "https",
+    "mercedes",
+    "news",
+    "oc",
+    "one",
+    "rss",
+    "s",
+    "stick",
+    "the",
+    "top",
+    "with"
+   ]
+  },
+  {
+   "idx": 15,
+   "src": "MotorTrend",
+   "title": "After Years of Big Promises, Faraday Future Is Putting Its Car Business on the Block - MotorTrend",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzYya0J1ZVl6RWNFN3RfeE04UXdVSm96T1VKSndDX3pjSlFEajRhcndHZXlTd3c4S0dxQ3VPendqUEdZTHpjNy12Z284SG91SDdxajVyMGVCT2ZfZlp6WmpOdnlYZmRONlQ4WFhfbEQxdTh0amhDVWtPLTRIUncxZm91aw?oc=5",
+   "tok": [
+    "5",
+    "after",
+    "articles",
+    "big",
+    "block",
+    "business",
+    "car",
+    "cbmigwfbvv95cuxnyzyya0j1zvl6rwnfn3rfee04uxdvsm96t1vksnddx3pjslfeajrhcndhzxltd3c4s0dxq3vpendquedzthpjny12z284sg91sddxajvymgvct2zfzlp6wmpodnlyzmronlq4wfhfbeqxdth0amhdvwtpltriuncxzm91aw",
+    "com",
+    "faraday",
+    "future",
+    "google",
+    "https",
+    "is",
+    "its",
+    "motortrend",
+    "news",
+    "oc",
+    "of",
+    "on",
+    "promises",
+    "putting",
+    "rss",
+    "the",
+    "years"
+   ]
+  },
+  {
+   "idx": 16,
+   "src": "TopGear",
+   "title": "Sacrilege or saviour? Jaguar has given the old E-Type a new ‘Handling Kit’ - Top Gear",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1hOZFFsMkxzSDIwNTFsOTBrMWtxUG4zZjdvaW54LVlRX1lwNmVkYlc5aHVlUmxQVEhCMW9lQ0FnNW01ZDNsUVJ0X3lfVm9zTmVsMmltaTUyc2xtNUE2QVdPcnphUlNhTWptNGtPNVR2MGpiaWNhaGlwdXlsQ1F4Rk4wM3lKQU5IcUZaZHpJTy03U0dPdHBvRVhrX3BxRHNUT0F4OFdybGM1UQ?oc=5",
+   "tok": [
+    "5",
+    "a",
+    "articles",
+    "cbmiqgfbvv95cuxnb1hozffsmkxzsdiwntfsotbrmwtxug4zzjdvaw54lvlrx1lwnmvkylc5ahvlumxqvehcmw9lq0fnnw01zdnsuvj0x3lfvm9ztmvsmmltatuyc2xtnue2qvdpcnphulnhtwptngtpnvr2mgpiawnhaglwdxlsq1f4rk4wm3lkqu5icuzazhpjty03u0dpdhbvrvhrx3bxrhnut0f4ofdybgm1uq",
+    "com",
+    "e",
+    "gear",
+    "given",
+    "google",
+    "handling",
+    "has",
+    "https",
+    "jaguar",
+    "kit",
+    "new",
+    "news",
+    "oc",
+    "old",
+    "or",
+    "rss",
+    "sacrilege",
+    "saviour",
+    "the",
+    "top",
+    "type"
+   ]
+  },
+  {
+   "idx": 17,
+   "src": "TTAC",
+   "title": "Building a Dream Spec S2000 — An Amazing Transformation",
+   "url": "https://www.thetruthaboutcars.com/cars/news-blog/building-a-dream-spec-s2000-an-amazing-transformation-45137479?utm_medium=auto&utm_source=rss&utm_campaign=all_full",
+   "tok": [
+    "45137479",
+    "a",
+    "all",
+    "amazing",
+    "an",
+    "auto",
+    "blog",
+    "building",
+    "campaign",
+    "cars",
+    "com",
+    "dream",
+    "full",
+    "https",
+    "medium",
+    "news",
+    "rss",
+    "s2000",
+    "source",
+    "spec",
+    "thetruthaboutcars",
+    "transformation",
+    "utm",
+    "www"
+   ]
+  },
+  {
+   "idx": 18,
+   "src": "MotorTrend",
+   "title": "Stellantis to Pause Production at All 9 North American Plants - MotorTrend",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFFBaHZMclR1RERjenk2OUNIWkk0bTNsYnljT0hYeTBocFVJaVQ0eEZOQ1JIVU5xNHR6RHZUSnFrN2VaR0pSMjdpNUlUOFRBWlFKeUNKN2dKR1BNS0pGSzlGTHZReUdTWGpfbWk5Y0hBbmxFNHlhMXdvdTdqaklhMjd0ZTlNQ1hVc3lsdmFzUEs?oc=5",
+   "tok": [
+    "5",
+    "9",
+    "all",
+    "american",
+    "articles",
+    "at",
+    "cbmikafbvv95cuxonffbahzmclr1rerjenk2ouniwkk0btnsynljt0hyetbocfvjavq0eezoq1jivu5xnhr6rhzusnfrn2var0psmjdpnuluofrbwlfkeunkn2dkr1bns0pgszlgthzreudtwgpfbwk5y0hbbmxfnhlhmxdvdtdqaklhmjd0ztlnq1hvc3lsdmfzues",
+    "com",
+    "google",
+    "https",
+    "motortrend",
+    "news",
+    "north",
+    "oc",
+    "pause",
+    "plants",
+    "production",
+    "rss",
+    "stellantis",
+    "to"
+   ]
+  },
+  {
+   "idx": 19,
+   "src": "TopGear",
+   "title": "The adorable new Microverdi is the only (tiny) SUV you really need - Top Gear",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHltU2JxSWpZNWFkekxVbnhTNjY2WU05a0U4QVNodnppNEp5emktbjdrb3ktejBPX0Vjc21VNTk4SkhKTnkwdUFEYU9UcWJtUnhIVW1LS2ZVQ0VPc0FPam5yanpJZ2FYQXZQeHpURGJTSWNpc3JpQ2Y1SzBWZmlxVWlhb0NabGJZcE4zVlRDWEFBcGlKd0hBVHZFcw?oc=5",
+   "tok": [
+    "5",
+    "adorable",
+    "articles",
+    "cbmimwfbvv95cuxpchltu2jxswpznwfkekxvbnhtnjy2wu05a0u4qvnodnppnep5emktbjdrb3ktejbpx0vjc21vntk4skhktnkwdufeyu9ucwjtunhivw1ls2zvq0vpc0fpam5yanpjz2fyqxzqehpurgjtswnpc3jpq2y1szbwzmlxvwlhb0nabgjzce4zvlrdwefbcglkd0hbvhzfcw",
+    "com",
+    "gear",
+    "google",
+    "https",
+    "is",
+    "microverdi",
+    "need",
+    "new",
+    "news",
+    "oc",
+    "only",
+    "really",
+    "rss",
+    "suv",
+    "the",
+    "tiny",
+    "top",
+    "you"
+   ]
+  },
+  {
+   "idx": 20,
+   "src": "Evo-GN",
+   "title": "Peugeot E-208 GTi v Alpine A290: Why I’d take a lease and a £3k Renault Sport instead - Evo",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWUtZQUdxM2hGbGNwQ3hEejJ1UG8xRW1FVHRoV2ZVUFo5QWNtdHFlSG51cUU4OG5qcmZLMXJFbHNsWlgydkZXRlhsdG8wYTRPLTlSdDl1Tk4tcGFTSWprNmZ4eVVMVnl2N2I3ZWFjRmt5VlNENGVNRUlEdmo0OV9TMXZBYWtrcWMwaFFHaW1RZ2NJX3VxcGxOTHhoR050MUZpTENCVS1ac0RXM05YTmRzeVdQY2xEMTg?oc=5",
+   "tok": [
+    "208",
+    "3k",
+    "5",
+    "a",
+    "a290",
+    "alpine",
+    "and",
+    "articles",
+    "cbmitwfbvv95cuxnwutzqudxm2hgbgnwq3heejj1ug8xrw1fvhrov2zvufo5qwntdhflsg51cuu4og5qcmzlmxjfbhnswlgydkzxrlhsdg8wytrpltlsddl1tk4tcgftswprnmz4evvmvnl2n2i3zwfjrmt5vlnengvnruledmo0ov9tmxzbywtrcwmwaffhaw1rz2njx3vxcgxothhor050muzptencvs1ac0rxm05ytmrzevdqy2xemtg",
+    "com",
+    "d",
+    "e",
+    "evo",
+    "google",
+    "gti",
+    "https",
+    "i",
+    "instead",
+    "lease",
+    "news",
+    "oc",
+    "peugeot",
+    "renault",
+    "rss",
+    "sport",
+    "take",
+    "v",
+    "why"
+   ]
+  }
+ ],
+ "brand_hits": {
+  "Ferrari": [],
+  "Porsche": [
+   13
+  ],
+  "Lamborghini": [],
+  "McLaren": [],
+  "Bugatti": [],
+  "BMW": [],
+  "Mercedes": [
+   14
+  ],
+  "Audi": [
+   11
+  ],
+  "Nissan": [],
+  "Toyota": [
+   4
+  ],
+  "Honda": [],
+  "Mazda": [],
+  "Ford": [],
+  "Chevrolet": [],
+  "Dodge": [],
+  "Aston Martin": [],
+  "Koenigsegg": [],
+  "Tesla": [
+   2,
+   5
+  ],
+  "Range Rover": [],
+  "KTM": []
+ },
+ "yt_probes": {
+  "Tesla Model 3": [
+   "200",
+   1000000
+  ]
+ },
+ "rows": [
+  {
+   "brand": "Tesla",
+   "model": "Model 3",
+   "total": 66.3,
+   "trend_raw": 61,
+   "trend_pts": 21.3,
+   "yt": 1000000,
+   "yt_src": "live-probe",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "911",
+   "total": 49.7,
+   "trend_raw": 42,
+   "trend_pts": 14.7,
+   "yt": 1000000,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/911/911.md",
+     "bytes": 1786,
+     "nodes": 4
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "720S",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 686990,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mclaren/mclaren-720s.md",
+     "bytes": 3347,
+     "nodes": 5
+    }
+   ],
+   "gen": {
+    "nodes": 5,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "570S",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 227446,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "600LT",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 162477,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Veyron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 756942,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-veyron.md",
+     "bytes": 497,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 965094,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-chiron.md",
+     "bytes": 497,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Divo",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 459037,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Model S",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Roadster",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Huracan",
+   "total": 42.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Aventador",
+   "total": 42.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Gallardo",
+   "total": 42.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 740382,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/lamborghini/gallardo/gallardo.md",
+     "bytes": 401,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Murcielago",
+   "total": 42.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 983466,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Diablo",
+   "total": 42.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 870117,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/lamborghini/diablo/diablo.md",
+     "bytes": 403,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "Boxster",
+   "total": 42.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 557606,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [
+    13
+   ],
+   "news_pts": 7,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/boxster/boxster.md",
+     "bytes": 436,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "M3",
+   "total": 38.1,
+   "trend_raw": 29,
+   "trend_pts": 10.1,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "GR Supra",
+   "total": 37.5,
+   "trend_raw": 27,
+   "trend_pts": 9.4,
+   "yt": 600351,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/toyota/gr_supra/gr_supra.md",
+     "bytes": 390,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "Supra",
+   "total": 37.1,
+   "trend_raw": 26,
+   "trend_pts": 9.1,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/toyota/gr_supra/gr_supra.md",
+     "bytes": 390,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "AMG GT",
+   "total": 35.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "C63 AMG",
+   "total": 35.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 840282,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "E63 AMG",
+   "total": 35.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "SLS AMG",
+   "total": 35.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 539577,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "458 Italia",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 656526,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-458-italia.md",
+     "bytes": 506,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "488 GTB",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "F40",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-f40.md",
+     "bytes": 510,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "LaFerrari",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-laferrari.md",
+     "bytes": 509,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "812 Superfast",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 583422,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-812-superfast.md",
+     "bytes": 525,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "718 Cayman",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 283596,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "Panamera",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 736608,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/panamera/panamera.md",
+     "bytes": 1644,
+     "nodes": 4
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "Taycan",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 682991,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/taycan/taycan.md",
+     "bytes": 422,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "R8",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "TT",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "today",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 20,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "RS6",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 964340,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "3",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 16,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/mx-30/mx-30.md",
+     "bytes": 439,
+     "nodes": 0
+    },
+    {
+     "path": "wiki/series/mazda/mazda3/mazda3.md",
+     "bytes": 390,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "6",
+   "total": 35.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 9,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/mazda6/mazda6.md",
+     "bytes": 385,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "M4",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "M5",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "M8",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "i8",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "GT-R R35",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 849901,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "Skyline GT-R",
+   "total": 28.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 1000000,
+   "yt_src": "prior",
+   "yt_pts": 25,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "675LT",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "P1",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "F1",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "MP4-12C",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "Senna",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "Speedtail",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "McLaren",
+   "model": "Artura",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Tourbillon",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Centodieci",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-centodieci.md",
+     "bytes": 522,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Bolide",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DB11",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DBS",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/aston-martin/aston-martin-dbs.md",
+     "bytes": 2219,
+     "nodes": 3
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Vantage",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/aston-martin/aston-martin-vantage.md",
+     "bytes": 509,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Valkyrie",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DB9",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "One-77",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 1,
+   "gap_src": "LIVE",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Jesko",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Regera",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Agera",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC850",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Gemera",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC8S",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 2,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Model X",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Model Y",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Cybertruck",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Tesla",
+   "model": "Plaid",
+   "total": 20.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 1,
+   "gap_src": "cache",
+   "blue": 20,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "AMG One",
+   "total": 17.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [
+    14
+   ],
+   "news_pts": 7,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Countach",
+   "total": 17.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/lamborghini/countach/countach.md",
+     "bytes": 416,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Miura",
+   "total": 17.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Urus",
+   "total": 17.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/lamborghini/urus/urus.md",
+     "bytes": 403,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Lamborghini",
+   "model": "Revuelto",
+   "total": 17.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "RS3",
+   "total": 17.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [
+    11
+   ],
+   "news_pts": 7,
+   "prod_news_hits": 1,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "AMG A45",
+   "total": 10.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mercedes",
+   "model": "G-Wagon",
+   "total": 10.0,
+   "trend_raw": 20,
+   "trend_pts": 7.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 34,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "296 GTB",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-296-gtb.md",
+     "bytes": 517,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "SF90 Stradale",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-sf90-stradale.md",
+     "bytes": 515,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "Roma",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/ferrari/ferrari-roma.md",
+     "bytes": 493,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ferrari",
+   "model": "Portofino",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "918 Spyder",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/918_spyder/918_spyder.md",
+     "bytes": 389,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "Carrera GT",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/porsche/carrera_gt/carrera_gt.md",
+     "bytes": 399,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Porsche",
+   "model": "959",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 6,
+   "gap_src": "LIVE",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "RS7",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Audi",
+   "model": "e-tron GT",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 10,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "MX-5 Miata",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/mx-5_miata/mx-5_miata.md",
+     "bytes": 443,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "RX-7",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/rx-7/rx-7.md",
+     "bytes": 1623,
+     "nodes": 4
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "RX-8",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/rx-8/rx-8.md",
+     "bytes": 375,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Mazda",
+   "model": "MX-5",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/mazda/mx-5_miata/mx-5_miata.md",
+     "bytes": 443,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Range Rover",
+   "model": "Sport",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 3,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Range Rover",
+   "model": "Velar",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Range Rover",
+   "model": "Evoque",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Range Rover",
+   "model": "Defender",
+   "total": 10.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 8,
+   "gap_src": "cache",
+   "blue": 10,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "Z4",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "8 Series",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "BMW",
+   "model": "M2",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 2,
+   "gap": 29,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "GT-R R34",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "GT-R R33",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "GT-R R32",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "Fairlady Z",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/nissan/fairlady_z/fairlady_z.md",
+     "bytes": 448,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "Silvia",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/nissan/silvia/silvia.md",
+     "bytes": 384,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Nissan",
+   "model": "370Z",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 25,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/nissan/370z/370z.md",
+     "bytes": 1010,
+     "nodes": 2
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "86",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/toyota/gr86/gr86.md",
+     "bytes": 374,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "AE86",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "Land Cruiser",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/toyota/land_cruiser/land_cruiser.md",
+     "bytes": 391,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "Hilux",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/toyota/hilux/hilux.md",
+     "bytes": 393,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Toyota",
+   "model": "Celica",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 48,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Honda",
+   "model": "NSX",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 30,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/honda/nsx/nsx.md",
+     "bytes": 1516,
+     "nodes": 4
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Honda",
+   "model": "Civic Type R",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 30,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/honda/civic_type_r/civic_type_r.md",
+     "bytes": 388,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Honda",
+   "model": "S2000",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 1,
+   "gap": 30,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/honda/s2000/s2000.md",
+     "bytes": 1617,
+     "nodes": 4
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Honda",
+   "model": "S660",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 30,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Honda",
+   "model": "Integra Type R",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 30,
+   "gap_src": "LIVE",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ford",
+   "model": "Mustang",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 55,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ford",
+   "model": "GT",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 4,
+   "gap": 55,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ford",
+   "model": "F-150",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 55,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ford",
+   "model": "Focus RS",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 55,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Ford",
+   "model": "Fiesta ST",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 55,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Corvette",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 31,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/chevrolet/corvette/corvette.md",
+     "bytes": 1336,
+     "nodes": 3
+    },
+    {
+     "path": "wiki/series/chevrolet/corvette_c8/corvette_c8.md",
+     "bytes": 411,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Camaro",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 31,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/chevrolet/camaro/camaro.md",
+     "bytes": 356,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "C8",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 31,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [
+    {
+     "path": "wiki/series/chevrolet/corvette_c8/corvette_c8.md",
+     "bytes": 411,
+     "nodes": 0
+    }
+   ],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "ZR1",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 31,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Stingray",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 31,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Dodge",
+   "model": "Viper",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 26,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Dodge",
+   "model": "Challenger",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 26,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Dodge",
+   "model": "Charger",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 26,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Dodge",
+   "model": "Demon",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 26,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "Dodge",
+   "model": "Hellcat",
+   "total": 3.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": 26,
+   "gap_src": "cache",
+   "blue": 3,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 0,
+    "file": ""
+   }
+  },
+  {
+   "brand": "KTM",
+   "model": "X-Bow",
+   "total": 0.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "yt": 0,
+   "yt_src": "none",
+   "yt_pts": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "prod_news_hits": 0,
+   "gap": null,
+   "gap_src": "UNKNOWN",
+   "blue": 0,
+   "recency": 0,
+   "pages": [],
+   "gen": {
+    "nodes": 11,
+    "file": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 3 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:02] LLM returned 17/20 translations — using glossary fallback
+[00:02] [DEBUG] raw LLM response (621 chars): '2027 Ram 1500 Rumble Bee Foose Edition 係一部有貨斗嘅低趴車\n芬蘭批准特斯拉FSD 只要唔叫呢個名就得\n林寶堅尼 Temerario Spyder 可能下星期亮相！\nBrampton嘅Charger讓路俾Roshel嘅MRAP\n兩部幾乎一模一樣嘅法拉利同一日賣出 其中一部賣貴760萬美金\n擁有福特 Roush Sport Truck 歷史嘅一部分 呢部1990年 F-150 概念車\n邊部新車最令你興奮？\n睇2027平治 CLA350 EV 內籠相\n睇2027平治 CLA350 EV 外觀相\n測試：2027平治 CLA350 EV 目標遠大 幾乎達標\n日產想你放棄你部 RAV4 想到願意俾錢你咁做\n賣17,000美金 呢部 Meyers Manx SR2 係咪超正嘅貓？\n小約翰·F·甘迺迪嘅最後一部車 1994年紳寶900轎跑 即將拍賣\nLucid 低於'
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 102 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-12 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-12
+============================================================
+📰 news_to_website.py v3 — 2026-11-12
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] 2027 Ram 1500 Rumble Bee Foose Edition Is a Lowrider with a Truck Bed
+       slug: 2027-ram-1500-rumble-bee-foose-edition-is-a-lowrider-with-a-truck-bed | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (421 words < 800 min) — skipping
+  [ 2] Finland Allows Tesla FSD, So Long As It's Not Called That
+       slug: finland-allows-tesla-fsd-so-long-as-its-not-called-that | tags: Tesla
+       [body] ✓ 25 paragraphs fetched
+       [body] 995 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2313443/finland-tesla-fsd-approval/... → https://www.jalopnik.com/2313443/finland-tesla-fsd-approval/
+  [download] ✓ finland-allows-tesla-fsd-so-long-as-its-not-called-that-1.jpg (329KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/finland-allows-tesla-fsd-so-long-as-its-not...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-12-finland-allows-tesla-fsd-so-long-as-its-not-called-that.md
+  [ 3] Lamborghini Temerario Spyder likely to be unveiled next week!
+       slug: lamborghini-temerario-spyder-likely-to-be-unveiled-next-week | tags: Lamborghini, Spy Shots
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (205 words < 800 min) — skipping
+  [ 4] Brampton's Chargers Give Way to Roshel's MRAPs
+       slug: bramptons-chargers-give-way-to-roshels-mraps | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (512 words < 800 min) — skipping
+  [ 5] Two Nearly Identical Ferraris Sold On The Same Day. One Fetched $7.6 M
+       slug: two-nearly-identical-ferraris-sold-on-the-same-day-one-fetched-76-mill | tags: Ferrari
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] Own A Piece Of Ford Roush Sport Truck History With This 1990 F-150 Con
+       slug: own-a-piece-of-ford-roush-sport-truck-history-with-this-1990-f-150-con | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (456 words < 800 min) — skipping
+  [ 7] What New Car Excites You The Most?
+       slug: what-new-car-excites-you-the-most | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (398 words < 800 min) — skipping
+  [ 8] View Interior Photos of the 2027 Mercedes-Benz CLA350 EV
+       slug: view-interior-photos-of-the-2027-mercedes-benz-cla350-ev | tags: Mercedes, Electric
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (174 words < 800 min) — skipping
+  [ 9] View Exterior Photos of the 2027 Mercedes-Benz CLA350 EV
+       slug: view-exterior-photos-of-the-2027-mercedes-benz-cla350-ev | tags: Mercedes, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (205 words < 800 min) — skipping
+  [10] Tested: 2027 Mercedes-Benz CLA350 EV Aims High and Nearly Hits the Mar
+       slug: tested-2027-mercedes-benz-cla350-ev-aims-high-and-nearly-hits-the-mark | tags: Mercedes, Electric
+       [body] ✓ 23 paragraphs fetched
+       [body] 1598 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/reviews/a74334140/2027-mercedes... → https://www.caranddriver.com/reviews/a74334140/2027-mercedes-benz-cla350-4matic-ev-test/
+  [download] ✓ tested-2027-mercedes-benz-cla350-ev-aims-high-and-nearly-hits-the-mark-1.jpg (1131KB) via og:image
+  [download] ✓ tested-2027-mercedes-benz-cla350-ev-aims-high-and-nearly-hits-the-mark-2.jpg (1131KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-12-tested-2027-mercedes-benz-cla350-ev-aims-high-and-nearly-hits-the-mark.md
+  [11] Nissan Wants You To Ditch Your RAV4 So Badly It'll Pay You To Do It
+       slug: nissan-wants-you-to-ditch-your-rav4-so-badly-itll-pay-you-to-do-it | tags: Nissan
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (401 words < 800 min) — skipping
+  [12] At $17,000, Is This Meyers Manx SR2 A Super Cool Cat?
+       slug: at-17000-is-this-meyers-manx-sr2-a-super-cool-cat | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [body] 1062 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2312493/meyers-manx-sr2-for-sale-17... → https://www.jalopnik.com/2312493/meyers-manx-sr2-for-sale-17000/
+  [download] ✓ at-17000-is-this-meyers-manx-sr2-a-super-cool-cat-1.jpg (242KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-17000-is-this-meyers-manx-sr2-a-super-co...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-12-at-17000-is-this-meyers-manx-sr2-a-super-cool-cat.md
+
+  ℹ 9 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-12 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-12
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

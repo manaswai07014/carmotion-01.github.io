@@ -1,0 +1,249 @@
+[
+ {
+  "candidate": "tesla Model S",
+  "file_read": "wiki/series/tesla/tesla-models.md",
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "tesla Plaid",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "tesla Model 3",
+  "file_read": "wiki/series/tesla/tesla-models.md",
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bmw M3",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "porsche 911",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin DB11",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin DB9",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin DBS",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin One-77",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin Valkyrie",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "aston martin Vantage",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Bolide",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Centodieci",
+  "file_read": "wiki/series/bugatti/bugatti-centodieci.md",
+  "production": [
+   "1998",
+   "present"
+  ],
+  "engine": "4.0L turbo",
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Chiron",
+  "file_read": "wiki/series/bugatti/bugatti-chiron.md",
+  "production": null,
+  "engine": "4.0L",
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Divo",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Tourbillon",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "bugatti Veyron",
+  "file_read": "wiki/series/bugatti/bugatti-veyron.md",
+  "production": null,
+  "engine": "4.0L",
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "mclaren 720S",
+  "file_read": "wiki/series/mclaren/mclaren-720s.md",
+  "production": null,
+  "engine": "4.0L",
+  "hp_overview": null,
+  "node_count": 5,
+  "nodes_sample": [
+   "('2017–2023', '?', '? hp', '4.0L twin-turbo', 'Generation 720S Spider')",
+   "('2017–2023', '?', '? hp', '4.0L twin-turbo', 'Generation 720S MSO')",
+   "('2017–2023', '?', '? hp', '4.0L twin-turbo', 'Generation 720S Le')"
+  ]
+ },
+ {
+  "candidate": "mclaren 570S",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "mclaren 600LT",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "mercedes AMG GT",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "ferrari 458 Italia",
+  "file_read": "wiki/series/ferrari/ferrari-458-italia.md",
+  "production": [
+   "2011",
+   "2015"
+  ],
+  "engine": "4.0L",
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "ferrari 488 GTB",
+  "file_read": "wiki/series/ferrari/ferrari-308-gtb.md",
+  "production": [
+   "1973",
+   "1994"
+  ],
+  "engine": "3.0L turbo",
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "lamborghini Huracan",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "lamborghini Aventador",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "lamborghini Gallardo",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "hp_overview": null,
+  "node_count": 0,
+  "nodes_sample": []
+ }
+]

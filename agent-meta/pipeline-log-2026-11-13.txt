@@ -1,0 +1,195 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] LLM returned 15/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (551 chars): 'Cupra嘅Terramar VZ5會用RS3嗰副傳奇五汽缸引擎\n1967年福特Ranchero放售，里數顯示3,100英里，換咗351 V8引擎，鮮紅色 ready to go\nMGS6係一部好嘅電動SUV，但係唔夠突出 | 評測\n車行賣假牌冇車契嘅車畀47個受害者，經銷商被判監\nCybertruck獲得緩刑：生產會持續到2027年夏季尾\nAcura Integra Type S：吉原大介走上街頭！\nKTM發表新款X-Bow Side-by-Side，用330匹奧迪引擎\n鈴木將佢嘅Kei Van變成終極單人露營車\n用Upside喺假期公路旅行期間賺汽油回贈\n奧迪Nuvolari超過三分一嘅產量會喺美國賣\n一間特斯拉改裝店想攞授權生產Cybertruck\n睇2025年公羊1500 Big Horn嘅外觀照片\n我哋嘅長期公羊1500教識我哋愛上Hurricanes\n睇2025年公羊1500 '
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-13 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-13
+============================================================
+📰 news_to_website.py v3 — 2026-11-13
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 18 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Cupra's Terramar VZ5 Is Getting The RS3's Epic Five-Cylinder
+       slug: cupras-terramar-vz5-is-getting-the-rs3s-epic-five-cylinder | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (481 words < 800 min) — skipping
+  [ 2] 1967 Ford Ranchero For Sale With 3,100 Miles Shown Is 351 V8 Swapped, 
+       slug: 1967-ford-ranchero-for-sale-with-3100-miles-shown-is-351-v8-swapped-br | tags: Ford
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (354 words < 800 min) — skipping
+       [Q3] title cleaned: 'The MGS6 Is A Great Electric SUV, But It Doesn't Stand ' → 'The MGS6 Is A Great Electric SUV, But It Doesn't Stand '
+  [ 3] The MGS6 Is A Great Electric SUV, But It Doesn't Stand Out
+       slug: the-mgs6-is-a-great-electric-suv-but-it-doesnt-stand-out | tags: Electric
+       [body] ✓ 19 paragraphs fetched
+       [body] 1442 words (≥800 ✓)
+  [decoder] https://www.carscoops.com/2314357/2026-mgs6-review/... → https://www.carscoops.com/2314357/2026-mgs6-review/
+  [download] ✓ the-mgs6-is-a-great-electric-suv-but-it-doesnt-stand-out-1.jpg (468KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-mgs6-is-a-great-electric-suv-but-it-do...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-13-the-mgs6-is-a-great-electric-suv-but-it-doesnt-stand-out.md
+  [ 4] Dealer Gets Prison After Selling Cars With Fake Plates And No Titles T
+       slug: dealer-gets-prison-after-selling-cars-with-fake-plates-and-no-titles-t | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (661 words < 800 min) — skipping
+  [ 5] Cybertruck Gets a Reprieve: Production Runs to End Of Summer 2027
+       slug: cybertruck-gets-a-reprieve-production-runs-to-end-of-summer-2027 | tags: Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (563 words < 800 min) — skipping
+  [ 6] Acura Integra Type S: Dai Yoshihara Takes to the Streets!
+       slug: acura-integra-type-s-dai-yoshihara-takes-to-the-streets | tags: Acura
+       [body] ✓ 59 paragraphs fetched
+       [body] 1733 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/acura-integ... → https://www.thetruthaboutcars.com/cars/news-blog/acura-integra-type-s-dai-yoshihara-takes-to-the-streets-45137044?utm_me
+  [download] ✓ acura-integra-type-s-dai-yoshihara-takes-to-the-streets-1.jpg (105KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x229 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/11/16381/acura-integra-ty...)
+  [download] ✓ acura-integra-type-s-dai-yoshihara-takes-to-the-streets-2.jpg (41KB) via picture
+  [download] ✓ acura-integra-type-s-dai-yoshihara-takes-to-the-streets-3.jpg (47KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/06/04081/is-the-2026-cadi...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/05/09521/fun-2026-mazda-m...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/28/08421/the-only-trim-to...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/22/08311/how-far-will-a-c...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/14/14481/2027-volkswagen-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/13/00221/fun-2026-mazda-m...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/09/15041/a-close-look-at-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/16071/opinion-mitsubis...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/18/17371/inductive-roadwa...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/10131/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/30/11121/lucid-s-new-air-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/26/08301/tesla-s-bet-robo...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/14/14571/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/25/17131/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/05/14481/question-of-the-...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/08/15021/honda-s-wireless...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/09511/cadillac-s-last-...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/16/14401/2027-chevrolet-s...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/10/11271/honda-pivots-to-...)
+  [filter] skipped small image 350x220 (28KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/19/16501/the-real-reason-...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/15/14561/creating-the-per...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/15121/modular-electric...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/14331/bmw-launches-sta...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/09/10331/hyundai-s-crater...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-13-acura-integra-type-s-dai-yoshihara-takes-to-the-streets.md
+  [ 7] KTM Reveals a New X-Bow Side-by-Side with a 330-HP Audi Engine
+       slug: ktm-reveals-a-new-x-bow-side-by-side-with-a-330-hp-audi-engine | tags: Audi, Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (545 words < 800 min) — skipping
+  [ 8] Suzuki Turned Its Kei Van Into The Ultimate Solo Camper
+       slug: suzuki-turned-its-kei-van-into-the-ultimate-solo-camper | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (450 words < 800 min) — skipping
+  [ 9] Earn Cash Back on Gas During Holiday Road Trips With Upside
+       slug: earn-cash-back-on-gas-during-holiday-road-trips-with-upside | tags: Industry
+       [body] ✓ 26 paragraphs fetched
+       [SKIP] body too short (655 words < 800 min) — skipping
+  [10] Over One-Third Of Audi Nuvolari Production Will Be Sold In The U.S.
+       slug: over-one-third-of-audi-nuvolari-production-will-be-sold-in-the-us | tags: Audi
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (413 words < 800 min) — skipping
+  [11] A Tesla Aftermarket Shop Wants to Build the Cybertruck Under License
+       slug: a-tesla-aftermarket-shop-wants-to-build-the-cybertruck-under-license | tags: Tesla
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (190 words < 800 min) — skipping
+  [12] View Exterior Photos of the 2025 Ram 1500 Big Horn
+       slug: view-exterior-photos-of-the-2025-ram-1500-big-horn | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (81 words < 800 min) — skipping
+  [13] Our Long-Term Ram 1500 Taught Us to Love Hurricanes
+       slug: our-long-term-ram-1500-taught-us-to-love-hurricanes | tags: Industry
+       [body] ✓ 89 paragraphs fetched
+       [body] 4476 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/reviews/a64034818/2025-ram-1500... → https://www.caranddriver.com/reviews/a64034818/2025-ram-1500-big-horn-reliability-maintenance/
+  [download] ✓ our-long-term-ram-1500-taught-us-to-love-hurricanes-1.jpg (306KB) via og:image
+  [download] ✓ our-long-term-ram-1500-taught-us-to-love-hurricanes-2.jpg (306KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-13-our-long-term-ram-1500-taught-us-to-love-hurricanes.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-13 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-13
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

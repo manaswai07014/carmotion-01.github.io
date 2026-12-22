@@ -1,0 +1,1772 @@
+{
+ "production_trends_seen": {
+  "Ferrari": 58,
+  "Lamborghini": 57,
+  "Mercedes AMG": 57,
+  "BMW M3": 71,
+  "JDM": 47,
+  "Nissan GT-R": 40,
+  "Tesla Model 3": 31,
+  "Porsche 911": 30,
+  "GR Supra": 27
+ },
+ "production_competitor_gaps": {
+  "bugatti": 2,
+  "mclaren": 1,
+  "ferrari": 4,
+  "porsche": 4,
+  "lamborghini": 4,
+  "aston martin": 2,
+  "maserati": 1,
+  "bentley": 1,
+  "rolls-royce": 3,
+  " jaguar": 2,
+  "bmw": 18,
+  "volkswagen": 15,
+  "suzuki": 13,
+  "yamaha": 12,
+  "mazda": 6,
+  "mitsubishi": 7,
+  "audi": 8,
+  "land rover": 5,
+  "nissan": 10,
+  "toyota": 20,
+  "honda": 12,
+  "ford": 14,
+  "mercedes": 16,
+  "tesla": 8
+ },
+ "production_wiki_coverage_count": 32,
+ "production_recent_topics": [],
+ "phantom_recent_path_exists": false,
+ "production_news_items_count": 20,
+ "news_titles": [
+  {
+   "n": 1,
+   "title": "Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo**"
+  },
+  {
+   "n": 2,
+   "title": "Mazda 6e - long-term review - Top Gear**"
+  },
+  {
+   "n": 3,
+   "title": "The most hardcore Cupra Leon since the Sub8 of a decade ago comes with removable rear seats - Evo**"
+  },
+  {
+   "n": 4,
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers**"
+  },
+  {
+   "n": 5,
+   "title": "The EV market isn't getting a fair shake in America**"
+  },
+  {
+   "n": 6,
+   "title": "After efficiency and performance, Lucid’s new platform focuses on cost**"
+  },
+  {
+   "n": 7,
+   "title": "The Maserati Tridente Is a Gorgeous V-8 Concept That Might Save the Brand’s Soul - MotorTrend**"
+  },
+  {
+   "n": 8,
+   "title": "The 2027 Rivian R2 more than lives up to the hype**"
+  },
+  {
+   "n": 9,
+   "title": "December's Best Mopar Deals Before 2026 Ends**"
+  },
+  {
+   "n": 10,
+   "title": "The GMC Sierra Name: A Saw-Toothed Mountain Range**"
+  },
+  {
+   "n": 11,
+   "title": "Here's The Subaru Trailseeker EV's Actual Highway Range**"
+  },
+  {
+   "n": 12,
+   "title": "Junkyard Find: 2012 Mitsubishi i-MiEV**"
+  },
+  {
+   "n": 13,
+   "title": "Ex-Ferrari Exec Enrico Galliera Takes Over Maserati**"
+  },
+  {
+   "n": 14,
+   "title": "Nobody Can Agree On What A Robotaxi Should Look Like**"
+  },
+  {
+   "n": 15,
+   "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff**"
+  },
+  {
+   "n": 16,
+   "title": "The Thai-Spec Honda CR-V HRC TrailSport Is Cooler Than Yours**"
+  },
+  {
+   "n": 17,
+   "title": "Electrify America To Continue Expanding Network After Dieselgate Commitment Ends**"
+  },
+  {
+   "n": 18,
+   "title": "Ford Is Replacing Carbon Monoxide-Leaking Parts With The Same Faulty Components Because It Won't Have A Fix Until Next August, Telling Owners To Open Windows As They Turn To Self Tests**"
+  },
+  {
+   "n": 19,
+   "title": "Here Are the Biggest Winners and Losers in Our 2026 Testing Season**"
+  },
+  {
+   "n": 20,
+   "title": "Wawa (Not Sheetz) And 5 Other Gas Stations Ripped Customers Off With AI-Manipulated Gas Prices, Lawsuit Claims**"
+  }
+ ],
+ "live_competitor_totals": {
+  "bugatti": 2,
+  "ferrari": 6,
+  "mclaren": 1,
+  "porsche": 6,
+  "lamborghini": 6,
+  "aston martin": 1,
+  "maserati": 1,
+  "bentley": 1,
+  "rolls-royce": 3,
+  "bmw": 29,
+  "mercedes": 34,
+  "nissan": 25,
+  "toyota": 48,
+  "honda": 30
+ },
+ "cache_timestamp": "2026-12-15T09:02:22.134018",
+ "cache_brand_counts": {
+  "ferrari": 10,
+  "lamborghini": 9,
+  "porsche": 6,
+  "mclaren": 3,
+  "bugatti": 3,
+  "bmw": 30,
+  "mercedes": 42,
+  "audi": 10,
+  "nissan": 28,
+  "toyota": 54,
+  "honda": 33,
+  "ford": 55,
+  "maserati": 1,
+  "bentley": 1,
+  "rolls-royce": 3,
+  "aston martin": 2,
+  "koenigsegg": 2,
+  "tesla": 1,
+  "range rover": 2,
+  "dodge": 26,
+  "chevrolet": 31,
+  "jeep": 8,
+  "volvo": 10,
+  "scania": 6,
+  "land rover": 5,
+  "gmc": 2,
+  "hummer": 2
+ },
+ "cache_total_shorts": 907,
+ "cache_all_viewcounts_zero": true,
+ "strict_model_news_hits": {
+  "BMW|M3": [
+   "Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo**"
+  ],
+  "Mazda|6": [
+   "Mazda 6e - long-term review - Top Gear**"
+  ]
+ },
+ "candidate_pool_size": 128,
+ "wiki_series_total_md": 139,
+ "wiki_series_with_nodes": 25,
+ "wiki_series_stub_count": 114,
+ "early_warning_recent_uploads": [
+  [
+   "Pontiac Record Holders",
+   "2026-12-09"
+  ],
+  [
+   "Ford in NASCAR: All 7 Generations",
+   "2026-12-08"
+  ],
+  [
+   "The Birth of the Motorcycle: 1867–1903",
+   "2026-12-12"
+  ],
+  [
+   "The Strange Bicycle That Started It All | Bicycle Evolution",
+   "2026-12-10"
+  ]
+ ],
+ "rss_v3_source": "Google News RSS (v3: recency + velocity + diversity)",
+ "rss_v3_history_entries": {
+  "Ferrari": 8,
+  "Lamborghini": 7,
+  "Porsche 911": 8,
+  "Toyota Supra": 8,
+  "Nissan GT-R": 8,
+  "Honda NSX": 7,
+  "Mazda RX-7": 7,
+  "BMW M3": 8,
+  "Mercedes AMG": 8,
+  "Tesla Model 3": 8,
+  "GTR R35": 7,
+  "GR Supra": 7,
+  "JDM": 8,
+  "drift car": 8,
+  "electric supercar": 8,
+  "hypercar": 7
+ },
+ "rss_v3": {
+  "BMW M3": {
+   "score": 67,
+   "velocity": 2.0,
+   "sources": 46,
+   "weighted_count": 23.7,
+   "recent_articles": 32
+  },
+  "Nissan GT-R": {
+   "score": 39,
+   "velocity": 2.0,
+   "sources": 45,
+   "weighted_count": 9.7,
+   "recent_articles": 16
+  },
+  "Tesla Model 3": {
+   "score": 35,
+   "velocity": 1.46,
+   "sources": 39,
+   "weighted_count": 10.3,
+   "recent_articles": 17
+  },
+  "Porsche 911": {
+   "score": 27,
+   "velocity": 0.93,
+   "sources": 33,
+   "weighted_count": 7.8,
+   "recent_articles": 11
+  },
+  "GR Supra": {
+   "score": 27,
+   "velocity": 2.0,
+   "sources": 38,
+   "weighted_count": 3.9,
+   "recent_articles": 5
+  },
+  "Toyota Supra": {
+   "score": 26,
+   "velocity": 1.89,
+   "sources": 39,
+   "weighted_count": 3.4,
+   "recent_articles": 4
+  },
+  "hypercar": {
+   "score": 26,
+   "velocity": 0.85,
+   "sources": 44,
+   "weighted_count": 7.2,
+   "recent_articles": 11
+  },
+  "Mercedes AMG": {
+   "score": 22,
+   "velocity": 0.51,
+   "sources": 42,
+   "weighted_count": 5.5,
+   "recent_articles": 10
+  },
+  "JDM": {
+   "score": 21,
+   "velocity": 1.44,
+   "sources": 45,
+   "weighted_count": 1.3,
+   "recent_articles": 2
+  },
+  "Ferrari": {
+   "score": 20,
+   "velocity": 0.52,
+   "sources": 53,
+   "weighted_count": 0.5,
+   "recent_articles": 1
+  },
+  "Lamborghini": {
+   "score": 20,
+   "velocity": 0.35,
+   "sources": 48,
+   "weighted_count": 0.5,
+   "recent_articles": 1
+  },
+  "Honda NSX": {
+   "score": 20,
+   "velocity": 0.78,
+   "sources": 40,
+   "weighted_count": 1.0,
+   "recent_articles": 2
+  },
+  "Mazda RX-7": {
+   "score": 20,
+   "velocity": 0.83,
+   "sources": 37,
+   "weighted_count": 0.5,
+   "recent_articles": 1
+  },
+  "GTR R35": {
+   "score": 20,
+   "velocity": 0.57,
+   "sources": 38,
+   "weighted_count": 0.8,
+   "recent_articles": 1
+  },
+  "electric supercar": {
+   "score": 20,
+   "velocity": 0.5,
+   "sources": 59,
+   "weighted_count": 0.5,
+   "recent_articles": 1
+  },
+  "drift car": {
+   "score": 0,
+   "velocity": 1.0,
+   "sources": 61,
+   "weighted_count": 0.0,
+   "recent_articles": 0
+  }
+ },
+ "yt_probe_count": 128,
+ "yt_429_count": 47,
+ "yt_non200": [
+  {
+   "query": "Bugatti Tourbillon evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW M3 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW M4 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW M8 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW i8 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW Z4 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "BMW 8 Series evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Mercedes C63 AMG evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Mercedes E63 AMG evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Audi RS6 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Nissan GT-R R35 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Toyota Supra evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Toyota AE86 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Toyota Hilux evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Toyota Celica evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Honda Civic Type R evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Honda S660 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Mazda RX-7 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Mazda MX-5 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "query": "Ford F-150 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ ],
+ "yt_map": {
+  "Ferrari 458 Italia evolution": {
+   "query": "Ferrari 458 Italia evolution",
+   "status": 200,
+   "total": 534566
+  },
+  "Ferrari 488 GTB evolution": {
+   "query": "Ferrari 488 GTB evolution",
+   "status": 200,
+   "total": 904792
+  },
+  "Ferrari F40 evolution": {
+   "query": "Ferrari F40 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Ferrari LaFerrari evolution": {
+   "query": "Ferrari LaFerrari evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Ferrari 812 Superfast evolution": {
+   "query": "Ferrari 812 Superfast evolution",
+   "status": 200,
+   "total": 527283
+  },
+  "Ferrari 296 GTB evolution": {
+   "query": "Ferrari 296 GTB evolution",
+   "status": 200,
+   "total": 557497
+  },
+  "Ferrari SF90 Stradale evolution": {
+   "query": "Ferrari SF90 Stradale evolution",
+   "status": 200,
+   "total": 525521
+  },
+  "Ferrari Roma evolution": {
+   "query": "Ferrari Roma evolution",
+   "status": 200,
+   "total": 948415
+  },
+  "Ferrari Portofino evolution": {
+   "query": "Ferrari Portofino evolution",
+   "status": 200,
+   "total": 309732
+  },
+  "Porsche 911 evolution": {
+   "query": "Porsche 911 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Porsche 718 Cayman evolution": {
+   "query": "Porsche 718 Cayman evolution",
+   "status": 200,
+   "total": 288531
+  },
+  "Porsche Boxster evolution": {
+   "query": "Porsche Boxster evolution",
+   "status": 200,
+   "total": 548126
+  },
+  "Porsche Panamera evolution": {
+   "query": "Porsche Panamera evolution",
+   "status": 200,
+   "total": 731623
+  },
+  "Porsche Taycan evolution": {
+   "query": "Porsche Taycan evolution",
+   "status": 200,
+   "total": 686280
+  },
+  "Porsche 918 Spyder evolution": {
+   "query": "Porsche 918 Spyder evolution",
+   "status": 200,
+   "total": 754950
+  },
+  "Porsche Carrera GT evolution": {
+   "query": "Porsche Carrera GT evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Porsche 959 evolution": {
+   "query": "Porsche 959 evolution",
+   "status": 200,
+   "total": 196323
+  },
+  "Lamborghini Huracan evolution": {
+   "query": "Lamborghini Huracan evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Lamborghini Aventador evolution": {
+   "query": "Lamborghini Aventador evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Lamborghini Gallardo evolution": {
+   "query": "Lamborghini Gallardo evolution",
+   "status": 200,
+   "total": 687595
+  },
+  "Lamborghini Murcielago evolution": {
+   "query": "Lamborghini Murcielago evolution",
+   "status": 200,
+   "total": 988031
+  },
+  "Lamborghini Diablo evolution": {
+   "query": "Lamborghini Diablo evolution",
+   "status": 200,
+   "total": 853844
+  },
+  "Lamborghini Countach evolution": {
+   "query": "Lamborghini Countach evolution",
+   "status": 200,
+   "total": 618531
+  },
+  "Lamborghini Miura evolution": {
+   "query": "Lamborghini Miura evolution",
+   "status": 200,
+   "total": 591068
+  },
+  "Lamborghini Urus evolution": {
+   "query": "Lamborghini Urus evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Lamborghini Revuelto evolution": {
+   "query": "Lamborghini Revuelto evolution",
+   "status": 200,
+   "total": 983449
+  },
+  "McLaren 720S evolution": {
+   "query": "McLaren 720S evolution",
+   "status": 200,
+   "total": 688778
+  },
+  "McLaren 570S evolution": {
+   "query": "McLaren 570S evolution",
+   "status": 200,
+   "total": 189904
+  },
+  "McLaren 600LT evolution": {
+   "query": "McLaren 600LT evolution",
+   "status": 200,
+   "total": 148015
+  },
+  "McLaren 675LT evolution": {
+   "query": "McLaren 675LT evolution",
+   "status": 200,
+   "total": 21281
+  },
+  "McLaren P1 evolution": {
+   "query": "McLaren P1 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "McLaren F1 evolution": {
+   "query": "McLaren F1 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "McLaren MP4-12C evolution": {
+   "query": "McLaren MP4-12C evolution",
+   "status": 200,
+   "total": 409136
+  },
+  "McLaren Senna evolution": {
+   "query": "McLaren Senna evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "McLaren Speedtail evolution": {
+   "query": "McLaren Speedtail evolution",
+   "status": 200,
+   "total": 155986
+  },
+  "McLaren Artura evolution": {
+   "query": "McLaren Artura evolution",
+   "status": 200,
+   "total": 110583
+  },
+  "Bugatti Veyron evolution": {
+   "query": "Bugatti Veyron evolution",
+   "status": 200,
+   "total": 997112
+  },
+  "Bugatti Chiron evolution": {
+   "query": "Bugatti Chiron evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Bugatti Divo evolution": {
+   "query": "Bugatti Divo evolution",
+   "status": 200,
+   "total": 556168
+  },
+  "Bugatti Tourbillon evolution": {
+   "query": "Bugatti Tourbillon evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Bugatti Centodieci evolution": {
+   "query": "Bugatti Centodieci evolution",
+   "status": 200,
+   "total": 165806
+  },
+  "Bugatti Bolide evolution": {
+   "query": "Bugatti Bolide evolution",
+   "status": 200,
+   "total": 719685
+  },
+  "BMW M3 evolution": {
+   "query": "BMW M3 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW M4 evolution": {
+   "query": "BMW M4 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW M5 evolution": {
+   "query": "BMW M5 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "BMW M8 evolution": {
+   "query": "BMW M8 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW i8 evolution": {
+   "query": "BMW i8 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW Z4 evolution": {
+   "query": "BMW Z4 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW 8 Series evolution": {
+   "query": "BMW 8 Series evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "BMW M2 evolution": {
+   "query": "BMW M2 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mercedes AMG GT evolution": {
+   "query": "Mercedes AMG GT evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mercedes AMG A45 evolution": {
+   "query": "Mercedes AMG A45 evolution",
+   "status": 200,
+   "total": 293816
+  },
+  "Mercedes C63 AMG evolution": {
+   "query": "Mercedes C63 AMG evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Mercedes E63 AMG evolution": {
+   "query": "Mercedes E63 AMG evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Mercedes SLS AMG evolution": {
+   "query": "Mercedes SLS AMG evolution",
+   "status": 200,
+   "total": 261503
+  },
+  "Mercedes G-Wagon evolution": {
+   "query": "Mercedes G-Wagon evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mercedes AMG One evolution": {
+   "query": "Mercedes AMG One evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Audi R8 evolution": {
+   "query": "Audi R8 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Audi TT evolution": {
+   "query": "Audi TT evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Audi RS6 evolution": {
+   "query": "Audi RS6 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Audi RS7 evolution": {
+   "query": "Audi RS7 evolution",
+   "status": 200,
+   "total": 491048
+  },
+  "Audi RS3 evolution": {
+   "query": "Audi RS3 evolution",
+   "status": 200,
+   "total": 998835
+  },
+  "Audi e-tron GT evolution": {
+   "query": "Audi e-tron GT evolution",
+   "status": 200,
+   "total": 746967
+  },
+  "Nissan GT-R R35 evolution": {
+   "query": "Nissan GT-R R35 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Nissan GT-R R34 evolution": {
+   "query": "Nissan GT-R R34 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Nissan GT-R R33 evolution": {
+   "query": "Nissan GT-R R33 evolution",
+   "status": 200,
+   "total": 678265
+  },
+  "Nissan GT-R R32 evolution": {
+   "query": "Nissan GT-R R32 evolution",
+   "status": 200,
+   "total": 805029
+  },
+  "Nissan Skyline GT-R evolution": {
+   "query": "Nissan Skyline GT-R evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Nissan Fairlady Z evolution": {
+   "query": "Nissan Fairlady Z evolution",
+   "status": 200,
+   "total": 358140
+  },
+  "Nissan Silvia evolution": {
+   "query": "Nissan Silvia evolution",
+   "status": 200,
+   "total": 802712
+  },
+  "Nissan 370Z evolution": {
+   "query": "Nissan 370Z evolution",
+   "status": 200,
+   "total": 610928
+  },
+  "Toyota Supra evolution": {
+   "query": "Toyota Supra evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Toyota GR Supra evolution": {
+   "query": "Toyota GR Supra evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Toyota 86 evolution": {
+   "query": "Toyota 86 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Toyota AE86 evolution": {
+   "query": "Toyota AE86 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Toyota Land Cruiser evolution": {
+   "query": "Toyota Land Cruiser evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Toyota Hilux evolution": {
+   "query": "Toyota Hilux evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Toyota Celica evolution": {
+   "query": "Toyota Celica evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Honda NSX evolution": {
+   "query": "Honda NSX evolution",
+   "status": 200,
+   "total": 943531
+  },
+  "Honda Civic Type R evolution": {
+   "query": "Honda Civic Type R evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Honda S2000 evolution": {
+   "query": "Honda S2000 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Honda S660 evolution": {
+   "query": "Honda S660 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Honda Integra Type R evolution": {
+   "query": "Honda Integra Type R evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mazda MX-5 Miata evolution": {
+   "query": "Mazda MX-5 Miata evolution",
+   "status": 200,
+   "total": 701664
+  },
+  "Mazda RX-7 evolution": {
+   "query": "Mazda RX-7 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Mazda RX-8 evolution": {
+   "query": "Mazda RX-8 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mazda 3 evolution": {
+   "query": "Mazda 3 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mazda 6 evolution": {
+   "query": "Mazda 6 evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Mazda MX-5 evolution": {
+   "query": "Mazda MX-5 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Ford Mustang evolution": {
+   "query": "Ford Mustang evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Ford GT evolution": {
+   "query": "Ford GT evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Ford F-150 evolution": {
+   "query": "Ford F-150 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Ford Focus RS evolution": {
+   "query": "Ford Focus RS evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Ford Fiesta ST evolution": {
+   "query": "Ford Fiesta ST evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Chevrolet Corvette evolution": {
+   "query": "Chevrolet Corvette evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Chevrolet Camaro evolution": {
+   "query": "Chevrolet Camaro evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Chevrolet C8 evolution": {
+   "query": "Chevrolet C8 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Chevrolet ZR1 evolution": {
+   "query": "Chevrolet ZR1 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Chevrolet Stingray evolution": {
+   "query": "Chevrolet Stingray evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Dodge Viper evolution": {
+   "query": "Dodge Viper evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Dodge Challenger evolution": {
+   "query": "Dodge Challenger evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Dodge Charger evolution": {
+   "query": "Dodge Charger evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Dodge Demon evolution": {
+   "query": "Dodge Demon evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Dodge Hellcat evolution": {
+   "query": "Dodge Hellcat evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Aston Martin DB11 evolution": {
+   "query": "Aston Martin DB11 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Aston Martin DBS evolution": {
+   "query": "Aston Martin DBS evolution",
+   "status": 200,
+   "total": 179297
+  },
+  "Aston Martin Vantage evolution": {
+   "query": "Aston Martin Vantage evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Aston Martin Valkyrie evolution": {
+   "query": "Aston Martin Valkyrie evolution",
+   "status": 200,
+   "total": 540960
+  },
+  "Aston Martin DB9 evolution": {
+   "query": "Aston Martin DB9 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Aston Martin One-77 evolution": {
+   "query": "Aston Martin One-77 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Koenigsegg Jesko evolution": {
+   "query": "Koenigsegg Jesko evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Koenigsegg Regera evolution": {
+   "query": "Koenigsegg Regera evolution",
+   "status": 200,
+   "total": 564698
+  },
+  "Koenigsegg Agera evolution": {
+   "query": "Koenigsegg Agera evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Koenigsegg CC850 evolution": {
+   "query": "Koenigsegg CC850 evolution",
+   "status": 200,
+   "total": 32954
+  },
+  "Koenigsegg Gemera evolution": {
+   "query": "Koenigsegg Gemera evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Koenigsegg CC8S evolution": {
+   "query": "Koenigsegg CC8S evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Model S evolution": {
+   "query": "Tesla Model S evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Model 3 evolution": {
+   "query": "Tesla Model 3 evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Model X evolution": {
+   "query": "Tesla Model X evolution",
+   "status": 200,
+   "total": 1000000
+  },
+  "Tesla Model Y evolution": {
+   "query": "Tesla Model Y evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Roadster evolution": {
+   "query": "Tesla Roadster evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Cybertruck evolution": {
+   "query": "Tesla Cybertruck evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Tesla Plaid evolution": {
+   "query": "Tesla Plaid evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Range Rover Sport evolution": {
+   "query": "Range Rover Sport evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Range Rover Velar evolution": {
+   "query": "Range Rover Velar evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Range Rover Evoque evolution": {
+   "query": "Range Rover Evoque evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Range Rover Defender evolution": {
+   "query": "Range Rover Defender evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "KTM X-Bow evolution": {
+   "query": "KTM X-Bow evolution",
+   "status": 429,
+   "total": null,
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ },
+ "corrected_top12": [
+  {
+   "brand": "Aston Martin",
+   "model": "DBS",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 179297,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Valkyrie",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 540960,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Bolide",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 719685,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Centodieci",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 165806,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 1000000,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Divo",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 556168,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Veyron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 997112,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC850",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 32954,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "cache",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Regera",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 564698,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "cache",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "McLaren",
+   "model": "570S",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 189904,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "McLaren",
+   "model": "600LT",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 148015,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "McLaren",
+   "model": "675LT",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 21281,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  }
+ ],
+ "corrected_top8": [
+  {
+   "brand": "Aston Martin",
+   "model": "DBS",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 179297,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Valkyrie",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 540960,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Bolide",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 719685,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Centodieci",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 165806,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 1000000,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Divo",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 556168,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Veyron",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 997112,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "LIVE",
+   "recency": 0,
+   "rec_title": null
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC850",
+   "total": 45.0,
+   "trend_raw": 0,
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "yt_total": 32954,
+   "yt_status": 200,
+   "news_count": 0,
+   "news_pts": 0,
+   "blue_total": 20,
+   "blue_src": "cache",
+   "recency": 0,
+   "rec_title": null
+  }
+ ],
+ "corrected_top8_readiness": [
+  {
+   "brand": "Aston Martin",
+   "model": "DBS",
+   "rglob_pages": [
+    {
+     "path": "wiki/series/aston_martin/dbs_superleggera/dbs_superleggera.md",
+     "bytes": 431,
+     "nodes": 0,
+     "hp_fields": 1,
+     "generator_flat": false
+    },
+    {
+     "path": "wiki/series/aston-martin/aston-martin-dbs.md",
+     "bytes": 2219,
+     "nodes": 6,
+     "hp_fields": 0,
+     "generator_flat": true
+    }
+   ],
+   "generator": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Valkyrie",
+   "rglob_pages": [
+    {
+     "path": "wiki/series/aston_martin/valkyrie/valkyrie.md",
+     "bytes": 413,
+     "nodes": 0,
+     "hp_fields": 1,
+     "generator_flat": false
+    }
+   ],
+   "generator": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Bolide",
+   "rglob_pages": [],
+   "generator": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Centodieci",
+   "rglob_pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-centodieci.md",
+     "bytes": 522,
+     "nodes": 0,
+     "hp_fields": 0,
+     "generator_flat": true
+    }
+   ],
+   "generator": {
+    "file_read": "wiki/series/bugatti/bugatti-centodieci.md",
+    "nodes": 0,
+    "production": [
+     "1998",
+     "present"
+    ],
+    "engine": "4.0L turbo",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "rglob_pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-chiron.md",
+     "bytes": 497,
+     "nodes": 0,
+     "hp_fields": 0,
+     "generator_flat": true
+    }
+   ],
+   "generator": {
+    "file_read": "wiki/series/bugatti/bugatti-chiron.md",
+    "nodes": 0,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Divo",
+   "rglob_pages": [],
+   "generator": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Veyron",
+   "rglob_pages": [
+    {
+     "path": "wiki/series/bugatti/bugatti-veyron.md",
+     "bytes": 497,
+     "nodes": 0,
+     "hp_fields": 0,
+     "generator_flat": true
+    }
+   ],
+   "generator": {
+    "file_read": "wiki/series/bugatti/bugatti-veyron.md",
+    "nodes": 0,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC850",
+   "rglob_pages": [],
+   "generator": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  }
+ ],
+ "generator_ready_pool": [
+  {
+   "brand": "McLaren",
+   "model": "720S",
+   "file_read": "wiki/series/mclaren/mclaren-720s.md",
+   "nodes": 5,
+   "production": null,
+   "engine": "4.0L",
+   "hp_source": null,
+   "error": null
+  },
+  {
+   "brand": "KTM",
+   "model": "X-Bow",
+   "file_read": "wiki/series/ktm/xbow-series.md",
+   "nodes": 11,
+   "production": [
+    "2008",
+    "present"
+   ],
+   "engine": "Audi 2.0L Turbo I4 / 2.5L Turbo I5",
+   "hp_source": null,
+   "error": null
+  }
+ ],
+ "generator_ready_pool_size": 2,
+ "brand_exists": {
+  "Lamborghini": true,
+  "Ferrari": true,
+  "Porsche": true,
+  "McLaren": true,
+  "BMW": true,
+  "Mercedes": true,
+  "Dodge": false,
+  "Rivian": false,
+  "Ford": true,
+  "Toyota": true,
+  "Honda": true,
+  "Nissan": true,
+  "Audi": true,
+  "Tesla": true,
+  "Maserati": true,
+  "Bentley": true,
+  "Aston Martin": true
+ },
+ "wiki_generations_total_md": 72,
+ "wiki_generations_with_nodes": 3,
+ "wiki_generations_node_files": [
+  "mclaren-p1-p12-p12-supercar.md",
+  "mclaren-p1-p12-p1-gt.md",
+  "mclaren-p1-p12-f1-gt.md"
+ ],
+ "wiki_generations_brand_folders": [
+  "chevrolet",
+  "honda",
+  "mazda",
+  "mercedes-amg",
+  "nissan",
+  "porsche",
+  "subaru"
+ ],
+ "structurally_invisible_from_brief": [
+  "cupra",
+  "cupra leon",
+  "gmc sierra",
+  "lucid",
+  "maserati tridente",
+  "mercedes-amg c53",
+  "mitsubishi i-miev",
+  "rivian",
+  "rivian r2",
+  "subaru trailseeker"
+ ],
+ "theme_counts": {
+  "truck": 47,
+  "motorcycle": 23,
+  "armored": 21,
+  "tank": 21,
+  "military": 10,
+  "jeep": 8,
+  "scania": 6,
+  "land rover": 5,
+  "mack": 4,
+  "volvo truck": 3,
+  "gmc": 2,
+  "hummer": 2
+ },
+ "theme_samples": {
+  "truck": [
+   "the truck from the “hit the road dude” meme",
+   "every motortrend truck of the year winner (usa, 1978–2026)",
+   "the evolution of u.s. mail trucks",
+   "normal trucks with final boss versions"
+  ],
+  "motorcycle": [
+   "wwii military motorcycles: 8 legends",
+   "fastest production motorcycles (1894–2026)",
+   "police motorcycles: 8 legends",
+   "british motorcycle evolution (1903–2026) | uk icons timeline"
+  ],
+  "armored": [
+   "wwii armored cars: 8 legends",
+   "armored ambulances: 8 battlefield lifesavers",
+   "armored bulldozers: 7 monsters",
+   "armored engineer vehicles: 7 monsters"
+  ],
+  "tank": [
+   "mexico’s cartel tanks: los monstruos",
+   "firefighting tanks: built to enter hell",
+   "mexico’s cartel tanks",
+   "french tank evolution (1916–2024)"
+  ],
+  "military": [
+   "wwii military motorcycles: 8 legends",
+   "desert raiders: 8 military legends",
+   "volkswagen military vehicles timeline (1940–2012)",
+   "military drones evolution (1917–2025)"
+  ],
+  "jeep": [
+   "building a wwii jeep piece by piece | willys mb",
+   "jeep cj evolution (1941–1985)",
+   "jeep cj/wrangler evolution (1941-2025)",
+   "jeep pickup: animated history (1947-2025)"
+  ],
+  "scania": [
+   "scania vs volvo trucks",
+   "scania long-nose (t-cab/torpedo) evolution (1963–2025)",
+   "scania flagship cabover evolution (1963–2025)",
+   "scania trucks evolution (1902-2025)"
+  ],
+  "land rover": [
+   "land rover discovery evolution (1989–2024)",
+   "land rover evolution (1948-1986)",
+   "land rover series/defender transformation #landroverseries #landroverdefender #transformation",
+   "land rover evolution #landrover #car #carhistory #britishcars #shorts"
+  ]
+ },
+ "wiki_military_brand_folders_present": [
+  "chevrolet",
+  "mercedes-amg",
+  "nissan",
+  "subaru"
+ ]
+}

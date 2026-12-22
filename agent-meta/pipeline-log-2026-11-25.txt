@@ -1,0 +1,143 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:01] LLM returned 18/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (602 chars): '福特拒絕透露 Fathom 嘅電池容量，所以我計咗數 - MotorTrend\nWaymo 已經停咗佢嘅無人駕駛車上高速公路，原因如下\n特斯拉 3 萬美元 Cybercab 每月要畀 299 美元附加費\n寶馬 iX3 50 xDrive M Sport——長期測試 - Top Gear\n下一代福斯 Golf R 可能有兩種增壓方式\n呢啲先係你希望出現喺《GTA 6》入面嘅真車\n一部電動車一晚試圖泊車 868 次，片段笑死人\n美國國防部想福特同通用汽車生產無人機\n黑色星期五最佳 10 款電動車優惠，部分減價 25,000 美元\n親身試駕：2028 保時捷 718 Boxster 電動版原型車像中置引擎跑車咁擺尾\n查看 2028 保時捷 718 Boxster 電動版原型車相片\n保時捷 718 Boxster 電動版成功營造出跑車感覺\n睇晒保時捷 718 Boxster 電動版原型車每個角度\n'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-25 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-25
+============================================================
+📰 news_to_website.py v3 — 2026-11-25
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • ford-wont-tell-us-the-fathoms-battery-size-so-i-did-the-math — Ford Won’t Tell Us the Fathom’s Battery Size, So I Did the M
+     • bmw-ix3-50-xdrive-m-sport-long-term-review — BMW iX3 50 xDrive M Sport - long-term review - Top Gear
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] Waymo has stopped its robotaxis from driving on the freeway—here’s why
+       slug: waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Tesla’s $30,000 Cybercab comes with a $299 monthly catch
+       slug: teslas-30000-cybercab-comes-with-a-299-monthly-catch | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] The Next VW Golf R Could Have Two Types Of Boost
+       slug: the-next-vw-golf-r-could-have-two-types-of-boost | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] These Are The Real Cars You Wish Were In 'Grand Theft Auto 6'
+       slug: these-are-the-real-cars-you-wish-were-in-grand-theft-auto-6 | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [body] 958 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2325855/one-real-car-you-wish-you-c... → https://www.jalopnik.com/2325855/one-real-car-you-wish-you-could-drive-gta-6-reader-answers/
+  [download] ✓ these-are-the-real-cars-you-wish-were-in-grand-theft-auto-6-1.jpg (390KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-real-cars-you-wish-were-in-gr...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-25-these-are-the-real-cars-you-wish-were-in-grand-theft-auto-6.md
+  [ 7] An Empty EV Tried To Park Itself 868 Times In One Night. The Video Is 
+       slug: an-empty-ev-tried-to-park-itself-868-times-in-one-night-the-video-is-h | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Department Of Defense Wants Ford And GM To Make Drones
+       slug: department-of-defense-wants-ford-and-gm-to-make-drones | tags: Ford
+       [body] ✓ 23 paragraphs fetched
+       [body] 1224 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2326569/department-defense-wants-fo... → https://www.jalopnik.com/2326569/department-defense-wants-ford-gm-drones/
+  [download] ✓ department-of-defense-wants-ford-and-gm-to-make-drones-1.jpg (496KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/department-of-defense-wants-ford-and-gm-to-...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-25-department-of-defense-wants-ford-and-gm-to-make-drones.md
+  [ 9] These Are The Top 10 Black Friday EV Deals. Some Are $25,000 Off
+       slug: these-are-the-top-10-black-friday-ev-deals-some-are-25000-off | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] Driven: 2028 Porsche 718 Boxster EV Prototype Wags Its Tail Like a Mid
+       slug: driven-2028-porsche-718-boxster-ev-prototype-wags-its-tail-like-a-mid- | tags: Porsche, Electric, Spy Shots
+       [body] ✓ 15 paragraphs fetched
+       [body] 1042 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/reviews/a74493752/2028-porsche-... → https://www.caranddriver.com/reviews/a74493752/2028-porsche-718-boxster-ev-prototype-drive/
+  [download] ✓ driven-2028-porsche-718-boxster-ev-prototype-wags-its-tail-like-a-mid--1.jpg (705KB) via og:image
+  [download] ✓ driven-2028-porsche-718-boxster-ev-prototype-wags-its-tail-like-a-mid--2.jpg (705KB) via twitter:image
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-25-driven-2028-porsche-718-boxster-ev-prototype-wags-its-tail-like-a-mid-.md
+
+  ℹ 5 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-25 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 4 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-25
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

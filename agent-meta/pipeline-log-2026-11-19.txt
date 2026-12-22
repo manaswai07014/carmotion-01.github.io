@@ -1,0 +1,174 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 2 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:01] LLM returned 19/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (630 chars): '通用汽車據報正準備更換行政總裁瑪麗·巴拉\n加州汽車管理局表示，Waymo已被禁止在加州高速公路營運自動駕駛車輛\n特斯拉向私人買家開放Cybercab訂購，售價由29,990美元起\n如果係Stellantis委任行政總裁，讀者話想作出的首批改變會係咩\n價值6,000萬美元嘅美軍軍用飛機都敵唔過手持斧頭嘅愛爾蘭人\n寶馬召回i5及i7電動車，原因是軟件錯誤可能導致觸電\n加州實施禁令後，Waymo完全放棄使用高速公路\n呢部通用EV1經過 painstaking 修復後仍然可以行\n你第一次駕車嘅故事係咩？\n特斯拉3萬美元Cybercab仲有每月299美元附加費\n2027年富士Forester Wilderness混能版係成功嘅混搭\n查看2027年富士Forester Wilderness混能版車廂相片\n查看2027年富士Forester Wilderness混能版車身相片\n2027年富士Forest'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 99 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-19 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-19
+============================================================
+📰 news_to_website.py v3 — 2026-11-19
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] General Motors Is Reportedly Preparing to Replace CEO Mary Barra
+       slug: general-motors-is-reportedly-preparing-to-replace-ceo-mary-barra | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (568 words < 800 min) — skipping
+  [ 2] Waymo Has Been Banned From Operating Autonomous Vehicles on California
+       slug: waymo-has-been-banned-from-operating-autonomous-vehicles-on-california | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (120 words < 800 min) — skipping
+  [ 3] Tesla Opens Cybercab Orders To Private Buyers, With Prices Starting At
+       slug: tesla-opens-cybercab-orders-to-private-buyers-with-prices-starting-at- | tags: Tesla
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (467 words < 800 min) — skipping
+  [ 4] These Are The First Changes Our Readers Would Make If Stellantis Made 
+       slug: these-are-the-first-changes-our-readers-would-make-if-stellantis-made- | tags: Industry
+       [body] ✓ 28 paragraphs fetched
+       [body] 1333 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2318689/changes-our-readers-would-m... → https://www.jalopnik.com/2318689/changes-our-readers-would-make-if-stellantis-ceo/
+  [download] ✓ these-are-the-first-changes-our-readers-would-make-if-stellantis-made--1.jpg (333KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-first-changes-our-readers-wou...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-19-these-are-the-first-changes-our-readers-would-make-if-stellantis-made-.md
+  [ 5] $60 Million U.S. Military Plane No Match For Axe-Wielding Irishman
+       slug: 60-million-us-military-plane-no-match-for-axe-wielding-irishman | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (744 words < 800 min) — skipping
+  [ 6] BMW Is Recalling i5 and i7 EVs Over Software Error That Could Lead to 
+       slug: bmw-is-recalling-i5-and-i7-evs-over-software-error-that-could-lead-to- | tags: BMW, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (158 words < 800 min) — skipping
+  [ 7] Waymo Abandons Highways Entirely After California Ban
+       slug: waymo-abandons-highways-entirely-after-california-ban | tags: Industry
+       [body] ✓ 23 paragraphs fetched
+       [body] 814 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2320479/waymo-abandons-highways-aft... → https://www.jalopnik.com/2320479/waymo-abandons-highways-after-califonia-ban/
+  [download] ✓ waymo-abandons-highways-entirely-after-california-ban-1.jpg (272KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/waymo-abandons-highways-entirely-after-cali...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-19-waymo-abandons-highways-entirely-after-california-ban.md
+  [ 8] This GM EV1 Lives After A Painstaking Restoration
+       slug: this-gm-ev1-lives-after-a-painstaking-restoration | tags: Electric, Classic
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] What's The Story Of The First Time You Ever Drove A Car?
+       slug: whats-the-story-of-the-first-time-you-ever-drove-a-car | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (409 words < 800 min) — skipping
+  [10] Tesla’s $30,000 Cybercab comes with a $299 monthly catch
+       slug: teslas-30000-cybercab-comes-with-a-299-monthly-catch | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] 2027 Subaru Forester Wilderness Hybrid Is a Successful Mash-Up
+       slug: 2027-subaru-forester-wilderness-hybrid-is-a-successful-mash-up | tags: Subaru
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (169 words < 800 min) — skipping
+  [12] View Interior Photos of the 2027 Subaru Forester Wilderness Hybrid
+       slug: view-interior-photos-of-the-2027-subaru-forester-wilderness-hybrid | tags: Subaru
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (169 words < 800 min) — skipping
+  [13] View Exterior Photos of the 2027 Subaru Forester Wilderness Hybrid
+       slug: view-exterior-photos-of-the-2027-subaru-forester-wilderness-hybrid | tags: Subaru
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (199 words < 800 min) — skipping
+  [14] 2027 Subaru Forester Wilderness Hybrid Is The Happy Wanderer
+       slug: 2027-subaru-forester-wilderness-hybrid-is-the-happy-wanderer | tags: Subaru
+       [body] ✓ 17 paragraphs fetched
+       [body] 1513 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2319904/2027-subaru-forester-wilder... → https://www.jalopnik.com/2319904/2027-subaru-forester-wilderness-hybrid-first-drive-review/
+  [download] ✓ 2027-subaru-forester-wilderness-hybrid-is-the-happy-wanderer-1.jpg (624KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/2027-subaru-forester-wilderness-hybrid-is-t...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-19-2027-subaru-forester-wilderness-hybrid-is-the-happy-wanderer.md
+
+  ℹ 11 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-19 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 3 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-19
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

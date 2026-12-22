@@ -1,0 +1,152 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 106 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-20 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-20
+============================================================
+📰 news_to_website.py v3 — 2026-09-20
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • reviving-our-supra-2jz-powered-bmw-e46-m3 — Reviving Our Supra 2JZ-Powered BMW E46 M3
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] Hyundai's Steering Wheel Wants To Smell Your Breath
+       slug: hyundais-steering-wheel-wants-to-smell-your-breath | tags: Hyundai
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (594 words < 800 min) — skipping
+  [ 3] Question of the Day: Should GM Be Lauded for Changing Course on Apple 
+       slug: question-of-the-day-should-gm-be-lauded-for-changing-course-on-apple-c | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (658 words < 800 min) — skipping
+  [ 4] The world’s best racing driver is about to race 100 karts at once
+       slug: the-worlds-best-racing-driver-is-about-to-race-100-karts-at-once | tags: Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Tested: The 2026 Porsche Panamera GTS Still Has a Point' → 'Tested: The 2026 Porsche Panamera GTS Still Has a Point'
+  [ 5] Tested: The 2026 Porsche Panamera GTS Still Has a Point
+       slug: tested-the-2026-porsche-panamera-gts-still-has-a-point | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (419 words < 800 min) — skipping
+       [Q3] title cleaned: 'Confirmed! McLaren's SUV is coming, but more supercars ' → 'Confirmed! McLaren's SUV is coming, but more supercars '
+  [ 6] Confirmed! McLaren's SUV is coming, but more supercars are too
+       slug: confirmed-mclarens-suv-is-coming-but-more-supercars-are-too | tags: McLaren
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (719 words < 800 min) — skipping
+       [Q3] title cleaned: 'Porsche is offering a wireless charging pad for its new' → 'Porsche is offering a wireless charging pad for its new'
+  [ 7] Porsche is offering a wireless charging pad for its new Cayenne Electr
+       slug: porsche-is-offering-a-wireless-charging-pad-for-its-new-cayenne-electr | tags: Porsche, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (314 words < 800 min) — skipping
+       [Q3] title cleaned: 'BMW M5 Competition F90 – pictures - evo.co.uk' → 'BMW M5 Competition F90'
+  [ 8] BMW M5 Competition F90
+       slug: bmw-m5-competition-f90 | tags: BMW
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (172 words < 800 min) — skipping
+  [ 9] Demand for EV chargers is outstripping supply, says ChargePoint report
+       slug: demand-for-ev-chargers-is-outstripping-supply-says-chargepoint-report | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'GM's New Truck Tech Is Surprisingly Thoughtful in the 2' → 'GM's New Truck Tech Is Surprisingly Thoughtful in the 2'
+  [10] GM's New Truck Tech Is Surprisingly Thoughtful in the 2027 Chevrolet S
+       slug: gms-new-truck-tech-is-surprisingly-thoughtful-in-the-2027-chevrolet-si | tags: Chevrolet, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (432 words < 800 min) — skipping
+  [11] GM gives its most important trucks a new UI—and includes CarPlay
+       slug: gm-gives-its-most-important-trucks-a-new-uiand-includes-carplay | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Volvo’s new long-range plug-in hybrid XC60 can do 124 m' → 'Volvo’s new long-range plug-in hybrid XC60 can do 124 m'
+  [12] Volvo’s new long-range plug-in hybrid XC60 can do 124 miles on e-power
+       slug: volvos-new-long-range-plug-in-hybrid-xc60-can-do-124-miles-on-e-power- | tags: Volvo
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (311 words < 800 min) — skipping
+  [13] Volvo increases the batteries for 2028 XC60 and XC90 plug-in refresh
+       slug: volvo-increases-the-batteries-for-2028-xc60-and-xc90-plug-in-refresh | tags: Volvo
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Alfa Romeo Junior Ibrida - long-term review - Top Gear' → 'Alfa Romeo Junior Ibrida - long-term review'
+  [15] Alfa Romeo Junior Ibrida - long-term review
+       slug: alfa-romeo-junior-ibrida-long-term-review | tags: Alfa Romeo, Electric, Reviews
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (580 words < 800 min) — skipping
+  [16] Deep Dive: GM’s New 6.6-Liter Small Block V-8 Has the Power, Promises 
+       slug: deep-dive-gms-new-66-liter-small-block-v-8-has-the-power-promises-the- | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (222 words < 800 min) — skipping
+  [17] Volvo Bets Its 99-Year History on 13 New Cars by 2030
+       slug: volvo-bets-its-99-year-history-on-13-new-cars-by-2030 | tags: Volvo
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (485 words < 800 min) — skipping
+  [18] GM Hypes New Small Block V8s
+       slug: gm-hypes-new-small-block-v8s | tags: Industry
+       [body] ✓ 30 paragraphs fetched
+       [body] 1597 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/gm-hypes-new-small-bl... → https://www.thetruthaboutcars.com/cars/gm-hypes-new-small-block-v8s-45136441?utm_medium=auto&utm_source=rss&utm_campaign
+  [download] ✓ gm-hypes-new-small-block-v8s-1.jpg (109KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (28KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/17/14492/gm-hypes-new-sma...)
+  [download] ✓ gm-hypes-new-small-block-v8s-2.jpg (54KB) via picture
+  [download] ✓ gm-hypes-new-small-block-v8s-3.jpg (62KB) via picture
+  [filter] skipped small image 414x276 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/17/14491/gm-hypes-new-sma...)
+  [download] ✓ gm-hypes-new-small-block-v8s-4.jpg (39KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-20-gm-hypes-new-small-block-v8s.md
+  [19] You’d Never Expect Land Rover’s Luxe New Defender To Pull Off Military
+       slug: youd-never-expect-land-rovers-luxe-new-defender-to-pull-off-military-s | tags: Land Rover, Electric
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (499 words < 800 min) — skipping
+  [20] 2026 Hyundai Ioniq 5: Here's what we still like, here's what annoys us
+       slug: 2026-hyundai-ioniq-5-heres-what-we-still-like-heres-what-annoys-us | tags: Hyundai
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-20 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 4 posts
+[OG] done. 1 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-20
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

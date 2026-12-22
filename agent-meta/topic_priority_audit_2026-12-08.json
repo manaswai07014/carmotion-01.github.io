@@ -1,0 +1,1435 @@
+{
+  "D1_prod_trend_dict_mixed": {
+    "Lamborghini": 27,
+    "Ferrari": 64,
+    "JDM": 52,
+    "Mercedes AMG": 46,
+    "Porsche 911": 40,
+    "hypercar": 35,
+    "Nissan GT-R": 29,
+    "Toyota Supra": 27,
+    "Tesla Model 3": 27
+  },
+  "D1_true_rss_v3": {
+    "hypercar": 35,
+    "Nissan GT-R": 29,
+    "Lamborghini": 27,
+    "Toyota Supra": 27,
+    "Tesla Model 3": 27,
+    "GR Supra": 27,
+    "Porsche 911": 25,
+    "BMW M3": 23,
+    "Mercedes AMG": 23,
+    "drift car": 22,
+    "Ferrari": 20,
+    "Honda NSX": 20
+  },
+  "D1_pytrends_main_table": {
+    "Lamborghini": 65,
+    "Ferrari": 64,
+    "JDM": 52,
+    "Mercedes AMG": 46,
+    "Porsche 911": 40,
+    "BMW M3": 37,
+    "Tesla Model 3": 17,
+    "Toyota Supra": 15,
+    "hypercar": 15,
+    "GTR R35": 12,
+    "drift car": 8,
+    "GR Supra": 4,
+    "Honda NSX": 2,
+    "Nissan GT-R": 0,
+    "Mazda RX-7": 0,
+    "electric supercar": 0
+  },
+  "D2_news_item_count": 20,
+  "D3_live_competitor": {
+    "bugatti": 2,
+    "ferrari": 6,
+    "mclaren": 1,
+    "porsche": 6,
+    "lamborghini": 6,
+    "aston martin": 1,
+    "maserati": 1,
+    "bentley": 1,
+    "rolls-royce": 3,
+    "bmw": 29,
+    "mercedes": 34,
+    "nissan": 25,
+    "toyota": 48,
+    "honda": 30
+  },
+  "D3_cache_timestamp": "2026-12-08T09:05:38.847631",
+  "D3_cache_brand_counts": {
+    "toyota": 54,
+    "ford": 54,
+    "mercedes": 42,
+    "honda": 33,
+    "chevrolet": 31,
+    "bmw": 30,
+    "nissan": 28,
+    "dodge": 26,
+    "volkswagen": 16,
+    "mitsubishi": 11,
+    "ferrari": 10,
+    "audi": 10,
+    "volvo": 10,
+    "renault": 10,
+    "peugeot": 9,
+    "lamborghini": 9,
+    "suzuki": 9,
+    "yamaha": 9,
+    "subaru": 8,
+    "mazda": 8,
+    "jeep": 7,
+    "porsche": 6,
+    "scania": 6,
+    "cadillac": 6,
+    "land rover": 5,
+    "buick": 5,
+    "mack": 4,
+    "bugatti": 3,
+    "mclaren": 3,
+    "rolls-royce": 3,
+    "alfa romeo": 3,
+    "lada": 2,
+    "koenigsegg": 2,
+    "gmc": 2,
+    "aston martin": 2,
+    "range rover": 2,
+    "hummer": 2,
+    "tesla": 1,
+    "skoda": 1,
+    "maserati": 1,
+    "lincoln": 1,
+    "bentley": 1
+  },
+  "D4_wiki_flat_glob_series": 32,
+  "D4_wiki_rglob_files": 139,
+  "D5_early_warning_titles": [
+    "Chevrolet in NASCAR: All 7 Generations (2026-12-07)",
+    "Dodge Is Back: 7 Generations of NASCAR (2026-12-06)",
+    "Iconic Cars vs Their OFFICIAL Concepts (2026-12-05)",
+    "Fast & Furious: All of Dom’s Chargers (2026-12-03)"
+  ],
+  "D_yt_probe_status_codes": {
+    "200": 53
+  },
+  "D_yt_probe_count": 53,
+  "D6_pool_size_full": 121,
+  "D6_pool_size_production": 42,
+  "D6_models_lost_by_prod_dedup": [
+    "Aston Martin DB11",
+    "Aston Martin DB9",
+    "Aston Martin DBS",
+    "Aston Martin One-77",
+    "Aston Martin Valkyrie",
+    "Aston Martin Vantage",
+    "Audi RS3",
+    "Audi RS7",
+    "Audi e-tron GT",
+    "BMW 8 Series",
+    "BMW M2",
+    "BMW M8",
+    "BMW Z4",
+    "BMW i8",
+    "Bugatti Bolide",
+    "Bugatti Centodieci",
+    "Bugatti Tourbillon",
+    "Chevrolet C8",
+    "Chevrolet Camaro",
+    "Chevrolet Corvette",
+    "Chevrolet Stingray",
+    "Chevrolet ZR1",
+    "Dodge Challenger",
+    "Dodge Charger",
+    "Dodge Demon",
+    "Dodge Hellcat",
+    "Dodge Viper",
+    "Ferrari 296 GTB",
+    "Ferrari Portofino",
+    "Ferrari Roma",
+    "Ferrari SF90 Stradale",
+    "Ford F-150",
+    "Ford Fiesta ST",
+    "Ford Focus RS",
+    "Ford GT",
+    "Ford Mustang",
+    "Honda Civic Type R",
+    "Honda Integra Type R",
+    "Honda NSX",
+    "Honda S2000",
+    "Honda S660",
+    "Koenigsegg Agera",
+    "Koenigsegg CC850",
+    "Koenigsegg CC8S",
+    "Koenigsegg Gemera",
+    "Koenigsegg Jesko",
+    "Koenigsegg Regera",
+    "Lamborghini Countach",
+    "Lamborghini Miura",
+    "Lamborghini Revuelto",
+    "Lamborghini Urus",
+    "McLaren 675LT",
+    "McLaren Artura",
+    "McLaren F1",
+    "McLaren MP4-12C",
+    "McLaren P1",
+    "McLaren Senna",
+    "McLaren Speedtail",
+    "Mercedes AMG A45",
+    "Mercedes AMG One",
+    "Mercedes G-Wagon",
+    "Nissan 370Z",
+    "Nissan Fairlady Z",
+    "Nissan GT-R R32",
+    "Nissan GT-R R33",
+    "Nissan GT-R R34",
+    "Nissan Silvia",
+    "Porsche 918 Spyder",
+    "Porsche 959",
+    "Porsche Carrera GT",
+    "Range Rover Defender",
+    "Range Rover Evoque",
+    "Range Rover Sport",
+    "Range Rover Velar",
+    "Tesla Cybertruck",
+    "Tesla Model 3",
+    "Tesla Model X",
+    "Tesla Model Y",
+    "Tesla Plaid",
+    "Toyota Celica",
+    "Toyota Hilux"
+  ],
+  "corrected_top_12": [
+    {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "total": 54.5,
+      "trend": 9.4,
+      "trend_src": "Tesla Model 3",
+      "trend_kind": "rss3-model",
+      "yt": 25,
+      "yt_total": 1000000,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "cache",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Centodieci",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 172338,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 2,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": "wiki/series/bugatti/bugatti-centodieci.md",
+      "wiki_bytes": 522,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Chiron",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 1000000,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 2,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": "wiki/series/bugatti/bugatti-chiron.md",
+      "wiki_bytes": 497,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Divo",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 550949,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 2,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Tourbillon",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 610423,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 2,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Veyron",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 995290,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 2,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": "wiki/series/bugatti/bugatti-veyron.md",
+      "wiki_bytes": 497,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "McLaren",
+      "model": "570S",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 205245,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [
+        "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+        "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+      ],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "McLaren",
+      "model": "600LT",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 156304,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [
+        "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+        "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+      ],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "McLaren",
+      "model": "675LT",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 28065,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [
+        "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+        "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+      ],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "McLaren",
+      "model": "720S",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 689287,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [
+        "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+        "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+      ],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": "wiki/series/mclaren/mclaren-720s.md",
+      "wiki_bytes": 3347,
+      "wiki_nodes": 5,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "McLaren",
+      "model": "P1",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 1000000,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [
+        "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+        "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+      ],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "LIVE",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    },
+    {
+      "brand": "Tesla",
+      "model": "Cybertruck",
+      "total": 45.0,
+      "trend": 0.0,
+      "trend_src": null,
+      "trend_kind": "none",
+      "yt": 25,
+      "yt_total": 1000000,
+      "news": 0,
+      "news_hits": [],
+      "brand_news_only": [],
+      "blue": 20,
+      "blue_count": 1,
+      "blue_src": "cache",
+      "recency": 0,
+      "recency_title": null,
+      "wiki_page": null,
+      "wiki_bytes": 0,
+      "wiki_nodes": 0,
+      "wiki_hp_count": 0,
+      "wiki_ready": false
+    }
+  ],
+  "D2_model_level_news_hits_all": {
+    "Porsche Carrera GT": [
+      "Michael Schumacher Used To Own This Porsche Carrera GT, And Now You Could**"
+    ]
+  },
+  "D2_brand_level_only": {
+    "McLaren 570S": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+    ],
+    "McLaren 600LT": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+    ],
+    "McLaren 675LT": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+    ],
+    "McLaren 720S": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+    ],
+    "McLaren P1": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "McLaren launches legal action against Gordon Murray Automotive over the S1 - Top Gear**"
+    ],
+    "Lamborghini Aventador": [
+      "Lamborghini Wanted to Build the Estoque Sedan. Then the Recession Hit**",
+      "Lamborghini Passes on the Manual Revival Its Rivals Are Chasing**"
+    ],
+    "Lamborghini Diablo": [
+      "Lamborghini Wanted to Build the Estoque Sedan. Then the Recession Hit**",
+      "Lamborghini Passes on the Manual Revival Its Rivals Are Chasing**"
+    ],
+    "Lamborghini Gallardo": [
+      "Lamborghini Wanted to Build the Estoque Sedan. Then the Recession Hit**",
+      "Lamborghini Passes on the Manual Revival Its Rivals Are Chasing**"
+    ],
+    "Lamborghini Huracan": [
+      "Lamborghini Wanted to Build the Estoque Sedan. Then the Recession Hit**",
+      "Lamborghini Passes on the Manual Revival Its Rivals Are Chasing**"
+    ],
+    "Lamborghini Murcielago": [
+      "Lamborghini Wanted to Build the Estoque Sedan. Then the Recession Hit**",
+      "Lamborghini Passes on the Manual Revival Its Rivals Are Chasing**"
+    ],
+    "Porsche 911": [
+      "Michael Schumacher Used To Own This Porsche Carrera GT, And Now You Could**"
+    ],
+    "Ferrari 458 Italia": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "Beverly Hills Cops Just Got A Ferrari Purosangue**"
+    ],
+    "Ferrari 488 GTB": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "Beverly Hills Cops Just Got A Ferrari Purosangue**"
+    ],
+    "Ferrari 812 Superfast": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "Beverly Hills Cops Just Got A Ferrari Purosangue**"
+    ],
+    "Ferrari F40": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "Beverly Hills Cops Just Got A Ferrari Purosangue**"
+    ],
+    "Ferrari LaFerrari": [
+      "McLaren’s next Ferrari-fighting supercar is getting an engine downgrade, sort of - Evo**",
+      "Beverly Hills Cops Just Got A Ferrari Purosangue**"
+    ]
+  },
+  "D7_generator_probe_pool": [
+    {
+      "model": "Tesla Model 3",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Centodieci",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Chiron",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Divo",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Tourbillon",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Veyron",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren 570S",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren 600LT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren 675LT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren 720S",
+      "reachable": true,
+      "nodes": 5,
+      "nodes_with_hp": 0,
+      "sample": [
+        "('2017–2023', '?', '? hp', '4.0L twin-turbo', 'Generation 720S Spider')",
+        "('2017–2023', '?', '? hp', '4.0L twin-turbo', 'Generation 720S MSO')"
+      ]
+    },
+    {
+      "model": "McLaren P1",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Cybertruck",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Model S",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Model X",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Model Y",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Plaid",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Tesla Roadster",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Aventador",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Diablo",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Gallardo",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Huracan",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Murcielago",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche 911",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari 458 Italia",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari 488 GTB",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari 812 Superfast",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari F40",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari LaFerrari",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche Carrera GT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan GT-R R34",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan GT-R R35",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan Skyline GT-R",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota GR Supra",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota Supra",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW M3",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes AMG GT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes C63 AMG",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes E63 AMG",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes SLS AMG",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi R8",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi RS6",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi TT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Honda NSX",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche 718 Cayman",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche 918 Spyder",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche Boxster",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche Panamera",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche Taycan",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW M4",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW M5",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota 86",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota AE86",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota Land Cruiser",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin DB11",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin DB9",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin DBS",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin One-77",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin Valkyrie",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Aston Martin Vantage",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Bugatti Bolide",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg Agera",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg CC850",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg CC8S",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg Gemera",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg Jesko",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Koenigsegg Regera",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren Artura",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren F1",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren MP4-12C",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren Senna",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "McLaren Speedtail",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Range Rover Defender",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Range Rover Evoque",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Range Rover Sport",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Range Rover Velar",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Countach",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Miura",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Revuelto",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Lamborghini Urus",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari 296 GTB",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari Portofino",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari Roma",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ferrari SF90 Stradale",
+      "reachable": true,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan GT-R R32",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan GT-R R33",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes AMG A45",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes AMG One",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi RS3",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi RS7",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Audi e-tron GT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Porsche 959",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW 8 Series",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW M2",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW M8",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW Z4",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "BMW i8",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ford F-150",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ford Fiesta ST",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ford Focus RS",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ford GT",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Ford Mustang",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Honda Civic Type R",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Honda Integra Type R",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Honda S2000",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Honda S660",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Mercedes G-Wagon",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan 370Z",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan Fairlady Z",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Nissan Silvia",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota Celica",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Toyota Hilux",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Chevrolet C8",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Chevrolet Camaro",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Chevrolet Corvette",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Chevrolet Stingray",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Chevrolet ZR1",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Dodge Challenger",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Dodge Charger",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Dodge Demon",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Dodge Hellcat",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    },
+    {
+      "model": "Dodge Viper",
+      "reachable": false,
+      "nodes": 0,
+      "nodes_with_hp": 0,
+      "sample": []
+    }
+  ],
+  "D7_script_ready_usable_hp": [],
+  "D7_script_ready_nodes_only": [
+    "McLaren 720S"
+  ],
+  "brand_exists": {
+    "Bugatti": true,
+    "Lamborghini": true,
+    "McLaren": true,
+    "Tesla": true
+  },
+  "D5_phantom_recency_path_exists": false,
+  "D4_wiki_node_census": {
+    "with_nodes": 25,
+    "stubs": 114,
+    "total": 139
+  }
+}

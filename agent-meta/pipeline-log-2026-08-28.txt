@@ -1,0 +1,126 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: empty feed (no articles)
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: empty feed (no articles)
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 87 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-28 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-28
+============================================================
+📰 news_to_website.py v3 — 2026-08-28
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Before Mercedes-Maybach, Wilhelm Maybach Helped Build The First Gas-Po
+       slug: before-mercedes-maybach-wilhelm-maybach-helped-build-the-first-gas-pow | tags: Mercedes
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (540 words < 800 min) — skipping
+       [Q3] title cleaned: 'This £300k V8-engined brute could be peak Aston Martin ' → 'This £300k V8-engined brute could be peak Aston Martin'
+  [ 2] This £300k V8-engined brute could be peak Aston Martin
+       slug: this-300k-v8-engined-brute-could-be-peak-aston-martin | tags: Aston Martin
+       [body] ✓ 16 paragraphs fetched
+       [body] 954 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjhPZUd... → https://www.evo.co.uk/aston-martin/v8-vantage/203894/aston-martin-v8-vantage-1977-1989-review-britains-supercar-baiting
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--APKONX22--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--UY_AwBlb--/f_auto,t_content-image-full-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-28-this-300k-v8-engined-brute-could-be-peak-aston-martin.md
+  [ 3] Lots Of Great Cars Sold For Under $10,000 At Monterey Car Week 2026
+       slug: lots-of-great-cars-sold-for-under-10000-at-monterey-car-week-2026 | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [body] 1287 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2245101/cars-sold-for-under-10000-d... → https://www.jalopnik.com/2245101/cars-sold-for-under-10000-dollars-monterey-car-week-2026/
+  [download] ✓ lots-of-great-cars-sold-for-under-10000-at-monterey-car-week-2026-1.jpg (325KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/cars-sold-for-under-10000-dollars-monterey-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-28-lots-of-great-cars-sold-for-under-10000-at-monterey-car-week-2026.md
+  [ 4] Honda Is Still Committed to Manuals, Despite Civic Si Pause
+       slug: honda-is-still-committed-to-manuals-despite-civic-si-pause | tags: Honda
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (355 words < 800 min) — skipping
+  [ 5] Toto Wolff Admits Mercedes Is Losing Out in F1’s Development Race
+       slug: toto-wolff-admits-mercedes-is-losing-out-in-f1s-development-race | tags: Mercedes, Electric, Motorsport
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (226 words < 800 min) — skipping
+  [ 6] Tesla Raises the Base Price of the Cybertruck by $5000
+       slug: tesla-raises-the-base-price-of-the-cybertruck-by-5000 | tags: Tesla
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+  [ 7] 7-Eleven Is, Surprisingly, Coming to ‘Forza Horizon 6’
+       slug: 7-eleven-is-surprisingly-coming-to-forza-horizon-6 | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (260 words < 800 min) — skipping
+  [ 8] 2027 BMW M2
+       slug: 2027-bmw-m2 | tags: BMW
+       [body] ✓ 28 paragraphs fetched
+       [body] 1185 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/bmw/m2-2027... → https://www.caranddriver.com/bmw/m2-2027
+  [download] ✓ 2027-bmw-m2-1.jpg (82KB) via og:image
+  [download] ✓ 2027-bmw-m2-2.jpg (82KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-28-2027-bmw-m2.md
+
+  ℹ 5 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-28 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-28
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

@@ -1,0 +1,138 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 105 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-11 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-11
+============================================================
+📰 news_to_website.py v3 — 2026-10-11
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'BMW adds fiery M Performance M60 versions of iX3 and ne' → 'BMW adds fiery M Performance M60 versions of iX3 and ne'
+  [ 1] BMW adds fiery M Performance M60 versions of iX3 and new iX4 coupe SUV
+       slug: bmw-adds-fiery-m-performance-m60-versions-of-ix3-and-new-ix4-coupe-suv | tags: BMW
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (622 words < 800 min) — skipping
+  [ 2] Jaguar's $160K Type 01 Finally Goes on Sale In 2027
+       slug: jaguars-160k-type-01-finally-goes-on-sale-in-2027 | tags: Jaguar
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (638 words < 800 min) — skipping
+  [ 3] Jaguar Type 01 debuts; now, no one remembers the electric Ferrari
+       slug: jaguar-type-01-debuts-now-no-one-remembers-the-electric-ferrari | tags: Ferrari, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] AI/ML is becoming a performance factor in motorsport
+       slug: aiml-is-becoming-a-performance-factor-in-motorsport | tags: Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Porsche wants to beat Ferrari and is building a superca' → 'Porsche wants to beat Ferrari and is building a superca'
+  [ 5] Porsche wants to beat Ferrari and is building a supercar for the job
+       slug: porsche-wants-to-beat-ferrari-and-is-building-a-supercar-for-the-job | tags: Ferrari
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (509 words < 800 min) — skipping
+       [Q3] title cleaned: 'Porsche Outlines Its Turnaround Plan: Mid-Engine Sports' → 'Porsche Outlines Its Turnaround Plan: Mid-Engine Sports'
+  [ 6] Porsche Outlines Its Turnaround Plan: Mid-Engine Sports Cars, Huge SUV
+       slug: porsche-outlines-its-turnaround-plan-mid-engine-sports-cars-huge-suvs- | tags: Porsche
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (508 words < 800 min) — skipping
+       [Q3] title cleaned: 'Riding Shotgun in Porsche's All-New Electric Boxster Pr' → 'Riding Shotgun in Porsche's All-New Electric Boxster Pr'
+  [ 7] Riding Shotgun in Porsche's All-New Electric Boxster Proved Reassuring
+       slug: riding-shotgun-in-porsches-all-new-electric-boxster-proved-reassuringl | tags: Porsche, Electric
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (482 words < 800 min) — skipping
+       [Q3] title cleaned: 'New Jaguar Type 01 official reveal - pictures - www.evo' → 'New Jaguar Type 01 official reveal'
+  [ 8] New Jaguar Type 01 official reveal
+       slug: new-jaguar-type-01-official-reveal | tags: Jaguar, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (37 words < 800 min) — skipping
+       [Q3] title cleaned: '2027 Jaguar Type 01 First Look: It’s Finally Here, and ' → '2027 Jaguar Type 01 First Look: It’s Finally Here, and '
+  [ 9] 2027 Jaguar Type 01 First Look: It’s Finally Here, and the 1,016-HP El
+       slug: 2027-jaguar-type-01-first-look-its-finally-here-and-the-1016-hp-electr | tags: Jaguar, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (700 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Untamed is an off-road ready Mini Countryman, with ' → 'The Untamed is an off-road ready Mini Countryman, with '
+  [11] The Untamed is an off-road ready Mini Countryman, with a catch
+       slug: the-untamed-is-an-off-road-ready-mini-countryman-with-a-catch | tags: Mini
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (621 words < 800 min) — skipping
+  [12] All-electric camping gets a solar upgrade: The 2027 Pebble Flow
+       slug: all-electric-camping-gets-a-solar-upgrade-the-2027-pebble-flow | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'evo magazine issue 351 – pictures - www.evo.co.uk' → 'evo magazine issue 351'
+  [13] evo magazine issue 351
+       slug: evo-magazine-issue-351 | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (39 words < 800 min) — skipping
+       [Q3] title cleaned: 'The 2027 Honda Civic Gets a New Sport-L Trim, Mild Pric' → 'The 2027 Honda Civic Gets a New Sport-L Trim, Mild Pric'
+  [14] The 2027 Honda Civic Gets a New Sport-L Trim, Mild Price Hike, and the
+       slug: the-2027-honda-civic-gets-a-new-sport-l-trim-mild-price-hike-and-the-p | tags: Honda
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (384 words < 800 min) — skipping
+  [15] Feds get ready to rewrite car headlight rules
+       slug: feds-get-ready-to-rewrite-car-headlight-rules | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] Honda's Wireless Charging Road Hits 150 kW, Tests in 2027
+       slug: hondas-wireless-charging-road-hits-150-kw-tests-in-2027 | tags: Honda
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (679 words < 800 min) — skipping
+  [17] Question of the Day: What Kind of Vehicle Are You Buying?
+       slug: question-of-the-day-what-kind-of-vehicle-are-you-buying | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (639 words < 800 min) — skipping
+       [Q3] title cleaned: 'evo magazine issue 351 November 2026 – on sale now - Ev' → 'evo magazine issue 351 November 2026 – on sale now'
+  [18] evo magazine issue 351 November 2026 – on sale now
+       slug: evo-magazine-issue-351-november-2026-on-sale-now | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (419 words < 800 min) — skipping
+  [19] Rivian Turned an R1S Into a Ghostbusters Ecto-1—Sirens, Radar Dish, an
+       slug: rivian-turned-an-r1s-into-a-ghostbusters-ecto-1sirens-radar-dish-and-a | tags: Rivian
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (401 words < 800 min) — skipping
+
+  ℹ 18 article(s) skipped (body < 800 words)
+
+✓ Done. 0 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-11 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 4 posts
+[OG] done. 0 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-11
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 0
+  LLM disabled: False

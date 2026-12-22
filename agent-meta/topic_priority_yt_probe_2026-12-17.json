@@ -1,0 +1,52 @@
+[
+  {
+    "query": "Tesla Model 3 evolution",
+    "http": 200,
+    "total": 1000000
+  },
+  {
+    "query": "Tesla Model X evolution",
+    "http": 200,
+    "total": 1000000
+  },
+  {
+    "query": "Tesla Model Y evolution",
+    "http": 200,
+    "total": 1000000
+  },
+  {
+    "query": "Tesla Plaid evolution",
+    "http": 200,
+    "total": 953292
+  },
+  {
+    "query": "Aston Martin DBS evolution",
+    "http": 200,
+    "total": 186997
+  },
+  {
+    "query": "Aston Martin Valkyrie evolution",
+    "http": 200,
+    "total": 541471
+  },
+  {
+    "query": "Aston Martin DB11 evolution",
+    "http": 200,
+    "total": 63147
+  },
+  {
+    "query": "Aston Martin DB9 evolution",
+    "http": 200,
+    "total": 88964
+  },
+  {
+    "query": "Mercedes AMG GT evolution",
+    "http": 200,
+    "total": 1000000
+  },
+  {
+    "query": "Mercedes C63 AMG evolution",
+    "http": 200,
+    "total": 796954
+  }
+]

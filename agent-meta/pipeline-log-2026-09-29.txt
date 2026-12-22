@@ -1,0 +1,218 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 7 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-29 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-29
+============================================================
+📰 news_to_website.py v3 — 2026-09-29
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • this-is-proof-that-the-humble-hatchback-can-outperform-a-dedicated-spo — This is proof that the humble hatchback can outperform a ded
+  ✓ 3 fresh articles queued
+
+Processing up to 15 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Bentley Torcal – pictures - evo.co.uk' → 'Bentley Torcal'
+  [ 1] Bentley Torcal
+       slug: bentley-torcal | tags: Bentley
+       [body] ✓ 2 paragraphs fetched
+       [SKIP] body too short (28 words < 800 min) — skipping
+  [ 2] Here's the Torcal, the first fully electric Bentley
+       slug: heres-the-torcal-the-first-fully-electric-bentley | tags: Bentley, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] After multiple deaths and injuries, NHTSA is investigating comma.ai
+       slug: after-multiple-deaths-and-injuries-nhtsa-is-investigating-commaai | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '"Just a wicked car in every sense": an Italian roadtrip' → '"Just a wicked car in every sense": an Italian roadtrip'
+  [ 5] "Just a wicked car in every sense": an Italian roadtrip in the Brabus 
+       slug: just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod | tags: Electric
+       [body] ✓ 24 paragraphs fetched
+       [body] 1672 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnFzcy1... → https://www.topgear.com/car-news/big-reads/just-a-wicked-car-every-sense-italian-roadtrip-brabus-bodo
+  [download] ✓ just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod-1.jpg (447KB) via img
+  [download] ✓ just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod-2.jpg (1201KB) via img
+  [download] ✓ just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod-3.jpg (1608KB) via img
+  [download] ✓ just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod-4.jpg (1106KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-29-just-a-wicked-car-in-every-sense-an-italian-roadtrip-in-the-brabus-bod.md
+       [Q3] title cleaned: 'Remember Rolls-Royce’s Project Nightingale? Here’s what' → 'Remember Rolls-Royce’s Project Nightingale? Here’s what'
+  [ 6] Remember Rolls-Royce’s Project Nightingale? Here’s what it looks like 
+       slug: remember-rolls-royces-project-nightingale-heres-what-it-looks-like-in- | tags: Rolls-Royce
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (402 words < 800 min) — skipping
+  [ 7] Protests for Germany’s car industry as job losses loom
+       slug: protests-for-germanys-car-industry-as-job-losses-loom | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The Renault 5 now gets more range for the same money - ' → 'The Renault 5 now gets more range for the same money'
+  [ 8] The Renault 5 now gets more range for the same money
+       slug: the-renault-5-now-gets-more-range-for-the-same-money | tags: Renault
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (291 words < 800 min) — skipping
+  [12] Question of the Day? What Do GM and Ford Need to Do to Stem Predicted 
+       slug: question-of-the-day-what-do-gm-and-ford-need-to-do-to-stem-predicted-l | tags: Ford
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (503 words < 800 min) — skipping
+  [13] Formula 1 looks at 3.0 L V8 turbos and smaller hybrids for 2030
+       slug: formula-1-looks-at-30-l-v8-turbos-and-smaller-hybrids-for-2030 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'GM Supersizes the 2027 Duramax, Snatching Ford’s Diesel' → 'GM Supersizes the 2027 Duramax, Snatching Ford’s Diesel'
+  [14] GM Supersizes the 2027 Duramax, Snatching Ford’s Diesel Bragging Right
+       slug: gm-supersizes-the-2027-duramax-snatching-fords-diesel-bragging-rights | tags: Ford
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (603 words < 800 min) — skipping
+       [Q3] title cleaned: '2026 Porsche 911 Turbo S Cabriolet First Test: It Makes' → '2026 Porsche 911 Turbo S Cabriolet First Test: It Makes'
+  [16] 2026 Porsche 911 Turbo S Cabriolet First Test: It Makes the Rational S
+       slug: 2026-porsche-911-turbo-s-cabriolet-first-test-it-makes-the-rational-su | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (425 words < 800 min) — skipping
+       [Q3] title cleaned: 'Well, that didn't work: here are 23 car tech dead ends ' → 'Well, that didn't work: here are 23 car tech dead ends'
+  [17] Well, that didn't work: here are 23 car tech dead ends
+       slug: well-that-didnt-work-here-are-23-car-tech-dead-ends | tags: Industry
+       [body] ✓ 28 paragraphs fetched
+       [body] 2750 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMijAFBVV95cUxObnI4UVF... → https://www.topgear.com/car-news/tech/well-didnt-work-here-are-23-car-tech-dead-ends
+  [download] ✓ well-that-didnt-work-here-are-23-car-tech-dead-ends-1.jpg (105KB) via og:image
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/10%20-%2...)
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/1%20-%20Joystick%20steering....)
+  [filter] skipped small image 424x239 (26KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/2%20-%20tiller_0.jpg?w=424&a...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/3%20-%20seatbelts_0.jpg?w=42...)
+  [filter] skipped small image 424x238 (45KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/4%20-%20record%20player_0.jp...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/5%20-%20Gesture%20controls.j...)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/6%20-%20Car%20phones_0.jpg?w...)
+  [filter] skipped small image 424x239 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/7%20-%20Night-vision%20_0.jp...)
+  [filter] skipped small image 424x239 (36KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/8%20-%20Aventador_0.jpg?w=42...)
+  [filter] skipped small image 424x238 (37KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/9%20-%20Clutchless%20manual%...)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/10%20-%20Sequential%20twin%2...)
+  [filter] skipped small image 424x238 (46KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/11%20-%20Air-cooled%20engine...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/12%20-%20VC-Turbo%20engine_0...)
+  [filter] skipped small image 424x239 (32KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/2-Porsche-911-review-2024_1....)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/14%20-%20Citroen%20C3%20Plur...)
+  [filter] skipped small image 424x239 (33KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/15%20-%20Mercedes%20G63%206x...)
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/16%20-%20Hydropneumatic%20su...)
+  [filter] skipped small image 424x238 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/17%20-%20Airless%20tyres.jpg...)
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/18%20-%20steam_0.jpg?w=424&a...)
+  [filter] skipped small image 424x239 (34KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/19%20-%20Tata%20OneCAT_0.jpg...)
+  [filter] skipped small image 424x239 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/20%20-%20Chrysler%20Turbine%...)
+  [filter] skipped small image 424x238 (25KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/21%20-%20Nuclear%20power_0.j...)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/22%20-%20Amphibious%20cars.j...)
+  [filter] skipped small image 424x239 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/23%20-%20Flying%20cars.jpg?w...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/24%20-%20Mazda%20MX-30.jpg?w...)
+  [filter] skipped small image 424x239 (27KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/25%20-%20Hydrogen%20cars%20....)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/26%20-%20Supercapacitor%20hy...)
+  [filter] skipped small image 424x238 (37KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/09/27%20-%20Yoke.jpg?w=424&amp;...)
+  [filter] skipped small image 405x227 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/Clio_Ren...)
+  [filter] skipped small image 405x228 (34KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/4%20The_...)
+  [filter] skipped small image 405x228 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/TopGear%...)
+  [filter] skipped small image 405x228 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/09/651ad395...)
+  [filter] skipped small image 405x228 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/Jeep%20C...)
+  [filter] skipped small image 405x228 (33KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-29-well-that-didnt-work-here-are-23-car-tech-dead-ends.md
+       [Q3] title cleaned: 'Hyundai Ioniq 6 N - long-term review 2026 - Top Gear' → 'Hyundai Ioniq 6 N - long-term review 2026'
+  [18] Hyundai Ioniq 6 N - long-term review 2026
+       slug: hyundai-ioniq-6-n-long-term-review-2026 | tags: Hyundai, Electric, Reviews
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (683 words < 800 min) — skipping
+  [19] The Only 5 V12 (Or W12) SUVs Ever Sold New In America
+       slug: the-only-5-v12-or-w12-suvs-ever-sold-new-in-america | tags: Electric
+       [body] ✓ 21 paragraphs fetched
+       [body] 1446 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2268052/only-v12-w12-suvs-ever-sold... → https://www.jalopnik.com/2268052/only-v12-w12-suvs-ever-sold-north-america/
+  [download] ✓ the-only-5-v12-or-w12-suvs-ever-sold-new-in-america-1.jpg (316KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-only-5-v12-or-w12-suvs-ever-sold-new-in...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-29-the-only-5-v12-or-w12-suvs-ever-sold-new-in-america.md
+
+  ℹ 11 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-29 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-29
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

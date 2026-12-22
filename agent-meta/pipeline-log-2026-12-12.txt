@@ -1,0 +1,211 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 4 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:00] Translated 20 titles via llm_client (NVIDIA primary)
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 106 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-12 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-12
+============================================================
+📰 news_to_website.py v3 — 2026-12-12
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • mazda-updates-cx-50-hybrid-lowers-price-on-turbo-models — Mazda Updates CX-50 Hybrid, Lowers Price on Turbo Models
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] I Abandoned My R34 GT-R for Four Years — Here’s What Happened
+       slug: i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened | tags: Industry
+       [body] ✓ 28 paragraphs fetched
+       [body] 1045 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/i-abandoned... → https://www.thetruthaboutcars.com/cars/news-blog/i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened-45137386?utm
+  [download] ✓ i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened-1.jpg (138KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x231 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/09/10282/i-abandoned-my-r...)
+  [download] ✓ i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened-2.jpg (55KB) via picture
+  [download] ✓ i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened-3.jpg (63KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/09/09562/tesla-model-s-pl...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/07/10362/fun-fast-family-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/03/10192/worthy-of-the-na...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/10101/1982-delorean-dm...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15221/a-week-with-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/27/11451/honda-civic-hatc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/24/09471/electric-is-here...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/02/14191/trump-snubs-usmc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/18/09561/10-ways-to-make-...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/25/19331/how-did-volvo-ge...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/15251/jlr-cuts-4-000-j...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/13162/question-of-the-...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/26/07071/the-future-of-mo...)
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/12/16272/junkyard-find-20...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/23/09501/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/04/13591/report-audi-coul...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/24/15412/yes-you-can-swap...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/11/12372/junkyard-find-19...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/30/15121/bmw-nazca-the-v1...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/07/18401/2027-dodge-duran...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/18/17581/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/17/09581/why-he-bought-a-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/11/11401/ntsb-nhtsa-inves...)
+  [filter] skipped small image 350x220 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/09/10272/ev-range-explain...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8820 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-12-i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened.md
+  [ 3] Shelby's 2027 Super Snake Packs 850 HP, Starts at $192,885
+       slug: shelbys-2027-super-snake-packs-850-hp-starts-at-192885 | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (511 words < 1000 min) — skipping
+  [ 4] I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But S
+       slug: i-tried-rivians-answer-to-tesla-full-self-driving-its-smooth-but-still | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'Mercedes-AMG C53 gets supercar power and fake gears but' → 'Mercedes-AMG C53 gets supercar power and fake gears but'
+  [ 5] Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW
+       slug: mercedes-amg-c53-gets-supercar-power-and-fake-gears-but-its-not-a-bmw- | tags: BMW
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (712 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Revealed: BMW’s secret, one-off E39 M5 Touring project ' → 'Revealed: BMW’s secret, one-off E39 M5 Touring project'
+  [ 6] Revealed: BMW’s secret, one-off E39 M5 Touring project
+       slug: revealed-bmws-secret-one-off-e39-m5-touring-project | tags: BMW, Electric
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (484 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Our Best Look Yet at the Lucid Cosmos SUV Before Its De' → 'Our Best Look Yet at the Lucid Cosmos SUV Before Its De'
+  [ 7] Our Best Look Yet at the Lucid Cosmos SUV Before Its Debut Next Year
+       slug: our-best-look-yet-at-the-lucid-cosmos-suv-before-its-debut-next-year | tags: Lucid
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (858 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Fake gearshifts, fake 6cyl noise: meet the 671bhp elect' → 'Fake gearshifts, fake 6cyl noise: meet the 671bhp elect'
+  [ 8] Fake gearshifts, fake 6cyl noise: meet the 671bhp electric Mercedes-AM
+       slug: fake-gearshifts-fake-6cyl-noise-meet-the-671bhp-electric-mercedes-amg- | tags: Mercedes, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (707 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Does Subaru’s rugged new estate finally bring its old s' → 'Does Subaru’s rugged new estate finally bring its old s'
+  [ 9] Does Subaru’s rugged new estate finally bring its old school charm bac
+       slug: does-subarus-rugged-new-estate-finally-bring-its-old-school-charm-back | tags: Subaru
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (856 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Hate for the Ferrari Luce Was Due to Its Color, Company' → 'Hate for the Ferrari Luce Was Due to Its Color, Company'
+  [10] Hate for the Ferrari Luce Was Due to Its Color, Company CEO Says
+       slug: hate-for-the-ferrari-luce-was-due-to-its-color-company-ceo-says | tags: Ferrari
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (340 words < 1000 min) — skipping
+  [11] Car prices to tick up as AI data centers gobble up chips needed by aut
+       slug: car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-aut | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'The AMG Hammer is making a comeback as an 800bhp, 200mp' → 'The AMG Hammer is making a comeback as an 800bhp, 200mp'
+  [12] The AMG Hammer is making a comeback as an 800bhp, 200mph saloon... and
+       slug: the-amg-hammer-is-making-a-comeback-as-an-800bhp-200mph-saloon-and-wag | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (630 words < 1000 min) — skipping
+  [13] The EV market isn't getting a fair shake in America
+       slug: the-ev-market-isnt-getting-a-fair-shake-in-america | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [14] After efficiency and performance, Lucid’s new platform focuses on cost
+       slug: after-efficiency-and-performance-lucids-new-platform-focuses-on-cost | tags: Lucid
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [15] The Rolls-Royce Cullinan Is Turning Into The Ultimate Electric SUV
+       slug: the-rolls-royce-cullinan-is-turning-into-the-ultimate-electric-suv | tags: Rolls-Royce, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (621 words < 1000 min) — skipping
+  [16] Uber Is Putting EV Charging Features Right In Its Driver App
+       slug: uber-is-putting-ev-charging-features-right-in-its-driver-app | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [17] Whether Or Not You Believe Harmful Climate Change Is Real, Automakers 
+       slug: whether-or-not-you-believe-harmful-climate-change-is-real-automakers-a | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (442 words < 1000 min) — skipping
+  [18] Next-Gen Maserati Levante Is Doing Its Best To Make Us Forget The Old 
+       slug: next-gen-maserati-levante-is-doing-its-best-to-make-us-forget-the-old- | tags: Maserati, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (516 words < 1000 min) — skipping
+  [19] U.S. House Unanimously Supports Bill that Bans Chinese Cars; Senate Su
+       slug: us-house-unanimously-supports-bill-that-bans-chinese-cars-senate-suppo | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (627 words < 1000 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 1000 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-12 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-12 00:02 HKT
+   post : i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened
+   url  : https://carmotion-daily.pages.dev/news/2026/12/12/i-abandoned-my-r34-gt-r-for-four-years-heres-what-happened/
+   sha  : 5c6a0662
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 5c6a0662 (deployment 5a060bcb queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment build/failure
+❌ CF Pages deployment did not succeed: build/failure
+⚠️ Step 4/4: Verify live site serves today's post (+ self-heal deploy) exited with code 1
+
+============================================================
+📋 Pipeline Summary — 2026-12-12
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ❌ STALE
+  LLM rephrased: 1
+  LLM fallback: 0
+  LLM disabled: False

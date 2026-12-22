@@ -1,0 +1,146 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:00] MiniMax translation failed: HTTP Error 429: Too Many Requests
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 107 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-15 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-15
+============================================================
+📰 news_to_website.py v3 — 2026-08-15
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 24 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Flock Tried To Turn Uber and Lyft Drivers Into Roaming Surveillance As
+       slug: flock-tried-to-turn-uber-and-lyft-drivers-into-roaming-surveillance-as | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (589 words < 800 min) — skipping
+       [Q3] title cleaned: 'Singer has partnered up with Louis Vuitton for two very' → 'Singer has partnered up with Louis Vuitton for two very'
+  [ 2] Singer has partnered up with Louis Vuitton for two very special one-of
+       slug: singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [body] 945 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMioAFBVV95cUxQTG96N3g... → https://www.topgear.com/car-news/retro/singer-has-partnered-louis-vuitton-two-very-special-one-cars
+  [download] ✓ singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of-1.jpg (177KB) via og:image
+  [download] ✓ singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of-2.jpg (1138KB) via img
+  [download] ✓ singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of-3.jpg (3930KB) via img
+  [download] ✓ singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of-4.jpg (921KB) via img
+  [LLM] call failed: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': '已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)'}, 'request_id': '06ce6eb7422519c63aaf311376b7043f'} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-15-singer-has-partnered-up-with-louis-vuitton-for-two-very-special-one-of.md
+  [ 3] Two hydrogen-burning engines powered this car to a new land speed reco
+       slug: two-hydrogen-burning-engines-powered-this-car-to-a-new-land-speed-reco | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Formula E finds a new home on Disney+, ESPN+
+       slug: formula-e-finds-a-new-home-on-disney-espn | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Porsche Shouldn't Ignore China's 1,140-HP Denza Z9GT, a' → 'Porsche Shouldn't Ignore China's 1,140-HP Denza Z9GT, a'
+  [ 5] Porsche Shouldn't Ignore China's 1,140-HP Denza Z9GT, and Neither Shou
+       slug: porsche-shouldnt-ignore-chinas-1140-hp-denza-z9gt-and-neither-should-y | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (695 words < 800 min) — skipping
+  [ 6] Opinion: Mitsubishi Pajero/Montero Will Be Make Or Break
+       slug: opinion-mitsubishi-pajeromontero-will-be-make-or-break | tags: Industry
+       [body] ✓ 36 paragraphs fetched
+       [body] 1765 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/opinion-mit... → https://www.thetruthaboutcars.com/cars/news-blog/opinion-mitsubishi-pajero-montero-will-be-make-or-break-45136051?utm_me
+  [download] ✓ opinion-mitsubishi-pajeromontero-will-be-make-or-break-1.jpg (78KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/16071/opinion-mitsubis...)
+  [download] ✓ opinion-mitsubishi-pajeromontero-will-be-make-or-break-2.jpg (25KB) via picture
+  [download] ✓ opinion-mitsubishi-pajeromontero-will-be-make-or-break-3.jpg (30KB) via picture
+  [filter] skipped small image 414x276 (44KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/16121/opinion-mitsubis...)
+  [download] ✓ opinion-mitsubishi-pajeromontero-will-be-make-or-break-4.jpg (104KB) via picture
+  [LLM] call failed: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': '已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)'}, 'request_id': '06ce6ec8a4524a86bcf1d2da09e6e6b6'} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-15-opinion-mitsubishi-pajeromontero-will-be-make-or-break.md
+       [Q3] title cleaned: 'Kumho Wants to Take on Michelin and Bridgestone. This N' → 'Kumho Wants to Take on Michelin and Bridgestone. This N'
+  [ 7] Kumho Wants to Take on Michelin and Bridgestone. This New Tire Makes a
+       slug: kumho-wants-to-take-on-michelin-and-bridgestone-this-new-tire-makes-a- | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (576 words < 800 min) — skipping
+       [Q3] title cleaned: 'Chrysler Turns a Pair of Pacifica Minivans Into MILFs* ' → 'Chrysler Turns a Pair of Pacifica Minivans Into MILFs*'
+  [ 8] Chrysler Turns a Pair of Pacifica Minivans Into MILFs*
+       slug: chrysler-turns-a-pair-of-pacifica-minivans-into-milfs | tags: Mini
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (451 words < 800 min) — skipping
+  [ 9] Used EV buying guide: The $30,000 edition
+       slug: used-ev-buying-guide-the-30000-edition | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] Will "Curated By Cadillac" Make Cadillac Great Again?
+       slug: will-curated-by-cadillac-make-cadillac-great-again | tags: Cadillac
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (545 words < 800 min) — skipping
+  [11] Question of the Day: Who Wants a Four-Door Mustang?
+       slug: question-of-the-day-who-wants-a-four-door-mustang | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (400 words < 800 min) — skipping
+  [12] Ford Reportedly Plans $25,000 Entry Level Crossover Similar To The Esc
+       slug: ford-reportedly-plans-25000-entry-level-crossover-similar-to-the-escap | tags: Ford, Electric
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (562 words < 800 min) — skipping
+  [13] Volkswagen Rolls out New-Look 2027 Atlas Cross Sport
+       slug: volkswagen-rolls-out-new-look-2027-atlas-cross-sport | tags: Volkswagen
+       [body] ✓ 18 paragraphs fetched
+       [body] 801 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/volkswagen-... → https://www.thetruthaboutcars.com/cars/news-blog/volkswagen-rolls-out-new-look-2027-atlas-cross-sport-45136039?utm_mediu
+  [download] ✓ volkswagen-rolls-out-new-look-2027-atlas-cross-sport-1.jpg (177KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x256 (27KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/09511/volkswagen-rolls...)
+  [download] ✓ volkswagen-rolls-out-new-look-2027-atlas-cross-sport-2.jpg (63KB) via picture
+  [download] ✓ volkswagen-rolls-out-new-look-2027-atlas-cross-sport-3.jpg (74KB) via picture
+  [filter] skipped small image 414x271 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/09521/volkswagen-rolls...)
+  [download] ✓ volkswagen-rolls-out-new-look-2027-atlas-cross-sport-4.jpg (60KB) via picture
+  [LLM] call failed: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': '已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)'}, 'request_id': '06ce6ed5f44ead13f0de4772373cb390'} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-15-volkswagen-rolls-out-new-look-2027-atlas-cross-sport.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-15 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-15
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

@@ -1,0 +1,147 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 106 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-13 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-13
+============================================================
+📰 news_to_website.py v3 — 2026-08-13
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 28 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Kia Prices New EV3 Nearly $10,000 Less Than The Niro EV
+       slug: kia-prices-new-ev3-nearly-10000-less-than-the-niro-ev | tags: Kia, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] HRC Restored This Sebring Winner and Will Help You Get It on Track
+       slug: hrc-restored-this-sebring-winner-and-will-help-you-get-it-on-track | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (676 words < 800 min) — skipping
+  [ 3] 2027 Ferrari Amalfi Spider price in Australia announced
+       slug: 2027-ferrari-amalfi-spider-price-in-australia-announced | tags: Ferrari
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (221 words < 800 min) — skipping
+  [ 4] 655 hp one-off Cadillac Celestiq Night Test public debut at The Quail
+       slug: 655-hp-one-off-cadillac-celestiq-night-test-public-debut-at-the-quail | tags: Cadillac
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (160 words < 800 min) — skipping
+  [ 5] Cadillac F1 Boss Lowdon Out, Replaced by Marcin Budkoswki
+       slug: cadillac-f1-boss-lowdon-out-replaced-by-marcin-budkoswki | tags: Cadillac, Motorsport
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (403 words < 800 min) — skipping
+  [ 6] Canadian Union Pushes GM To Build The Truck Canada Actually Prefers
+       slug: canadian-union-pushes-gm-to-build-the-truck-canada-actually-prefers | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 7] View Interior Photos of the 2027 Chrysler Pacifica
+       slug: view-interior-photos-of-the-2027-chrysler-pacifica | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (90 words < 800 min) — skipping
+  [ 8] View Exterior Photos of the 2027 Chrysler Pacifica
+       slug: view-exterior-photos-of-the-2027-chrysler-pacifica | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (99 words < 800 min) — skipping
+  [ 9] Tested: 2027 Chrysler Pacifica Still Has a Few Clever Tricks
+       slug: tested-2027-chrysler-pacifica-still-has-a-few-clever-tricks | tags: Electric
+       [body] ✓ 25 paragraphs fetched
+       [body] 1392 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/reviews/a73378596/2027-chrysler... → https://www.caranddriver.com/reviews/a73378596/2027-chrysler-pacifica-test/
+  [download] ✓ tested-2027-chrysler-pacifica-still-has-a-few-clever-tricks-1.jpg (721KB) via og:image
+  [download] ✓ tested-2027-chrysler-pacifica-still-has-a-few-clever-tricks-2.jpg (721KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-13-tested-2027-chrysler-pacifica-still-has-a-few-clever-tricks.md
+  [10] These Are Your Biggest Driving Pet Peeves
+       slug: these-are-your-biggest-driving-pet-peeves | tags: Electric
+       [body] ✓ 23 paragraphs fetched
+       [body] 956 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2235255/biggest-driving-pet-peeves-... → https://www.jalopnik.com/2235255/biggest-driving-pet-peeves-reader-answers/
+  [download] ✓ these-are-your-biggest-driving-pet-peeves-1.jpg (340KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/i...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/i...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/f...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/f...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/i...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/i...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/d...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/d...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/c...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/c...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/g...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/g...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/k...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-your-biggest-driving-pet-peeves/k...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-13-these-are-your-biggest-driving-pet-peeves.md
+  [11] China's Gnarly Sales Slide Just Hit The 10-Month Mark
+       slug: chinas-gnarly-sales-slide-just-hit-the-10-month-mark | tags: Industry
+       [body] ✓ 42 paragraphs fetched
+       [body] 1832 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2235368/china-sales-slide-hit-10-mo... → https://www.jalopnik.com/2235368/china-sales-slide-hit-10-month-mark/
+  [download] ✓ chinas-gnarly-sales-slide-just-hit-the-10-month-mark-1.jpg (576KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinas-gnarly-sales-slide-just-hit-the-10-m...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-13-chinas-gnarly-sales-slide-just-hit-the-10-month-mark.md
+
+  ℹ 8 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-13 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-13
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

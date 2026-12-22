@@ -1,55 +1,63 @@
-# Auto-Wiki Ingestion Report
+# Auto-Wiki Ingestion Report — 2026-12-21 10:01 HKT（星期一）
 
-**Run date:** 2026-08-09 10:08 HKT
-**Script:** `scripts/auto_wiki_ingestion.py` (bare run, `--save` dropped)
-**Status:** ✅ Exit 1 — Idle (no eligible brands, all in cooldown)
+## 1. 執行狀態
+
+- Script：`scripts/auto_wiki_ingestion.py`
+- 實際指令：`.venv/bin/python3 scripts/auto_wiki_ingestion.py`
+- 已按 doctrine 移除 cron prompt 嘅無效 `--save`（argparse 只支援 `--dry-run` / `--brand` / `--limit`，帶 `--save` 會 exit 2 靜默失敗）
+- Script exit code：**1**（script 自身 idle `sys.exit(1)`，非 crash）
+- Stdout 原文：**「⚠️  No eligible brands (all exist or in cooldown). Run with --brand <name> to force.」**
+- Run timestamp：**2026-12-21 10:01 HKT**
+- Deliver mode：實讀 `cron/jobs.json` → **deliver: origin**（Context B；system 自動投遞，冇自行發 Telegram）
+- `wiki/log-ingestion.md`：本 run 只追加 LIVE header + Started，**無 completion line**
+- `agent-meta/ingestion-report.md`：idle path 唔寫 report（mtime 停喺 2026-12-20 10:03）→ 由 cron operator 手寫補回（本檔）
+
+## 2. State Snapshot（2026-12-21 census）
+
+- Wiki brand folders（index.md）：**22**
+- Wiki series pages：**139**
+- Wiki generation pages：**72**
+- STALE >30日 嘅 brand .md：**25 個檔案**（全 wiki brand 層老化）
+- DB：brands **4** / series **9** / generations **16**（15 published + 1 draft=Audi SQ9）
+- DB ↔ Wiki gap：DB 4 brands vs wiki 22 folders —— DB 遠滯後過 wiki（結構性，非本 run 造成）
+- 最後成功 ingestion：**2026-06-16**（Porsche，8 series / 7 generations）— 距今 **188 日**，log-ingestion.md 自此只有 idle LIVE header
+
+## 3. Priority Ranking（⚠️ BUG #5-corrupted — 附 operator 重算版）
+
+Script 印出嘅 ranking 係已知 `load_trends()` BUG #5 污染版，本日實證：
+
+- Script 話第 1 名 Porsche `trend=911` —— 實際係從「Porsche 911: 22」抽咗車名入面嘅「911」做分數，**41 倍通脹**（昨日係 19.80x）
+- 同場污染：BMW M3 37 被抽做「3」、Tesla Model 3 18 被抽做「3」、Mazda RX-7 0 被抽做「7」
+- comp/news/queue 三個 component 繼續 0.0（讀凍結 competitor-report v1 / 空目錄 data/daily-news/ / queue key mismatch），成個 scoring 仍然係裝飾品
+
+**Operator 重算版**（用 script 同一條公式：trend 真值 ÷ max(43) × 0.2，其餘 component 結構性歸零；trend 真值來自 trend-report.md 2026-12-21 07:21 pytrends LIVE）：
+
+1. Mercedes — 0.20（trend 43）
+2. Ferrari — 0.18（trend 39）
+3. BMW — 0.17（trend 37）
+4. Lamborghini — 0.16（trend 35）
+5. Porsche — 0.10（trend 22；script 版假第一名）
+6. Tesla — 0.08（trend 18）
+7. Toyota — 0.04（trend 8）
+8. Honda — 0.01（trend 2）
+9. Mazda — 0.00（trend 0；script 誤報 7）
+10. Bugatti — 0.00（無對應 keyword）
+
+⚠️ 附註：本日 trend 走咗 pytrends 分支（log：Google Trends API live, Fresh=LIVE），velocity=1.00x / src=0 係佔位值唔係真 v3 數——只有 score 係真 Google Trends interest 值。
+
+## 4. Observations
+
+1. **Permanent idle trap 持續**：全部 22 個 hardcoded brand 都有 wiki page，7 日 cooldown 永遠唔會觸發，pipeline 每日 idle、exit 1。呢個係已知設計缺口，唔係本 run 異常。
+2. **Brand 層全面 STALE**：25 個 brand .md 超 30 日冇更新；最後成功 ingestion 已經 188 日前（06-16）。
+3. **BUG #5 連續重現**：本日 stdout 再次出現 `trend=911` 污染（911 值本身仲同比尋日 22 大咗，係 911 車名數字直接入數），fix（抽 `score:\s*(\d+)` + full keyword match）仍未獲批准執行。
+4. 本 run 無資料 mutation（wiki/ DB/ triples/ 都冇寫入），log.md 已 append 一行 `[INGEST] IDLE` 審計記錄。
+
+## 5. Actionable Next Steps（等老闆揀，唔自動執行）
+
+1. `--brand <X>` 強制刷新單一品牌（注意 `ingest_brand()` 內部 page-existence check 未必真係 overwrite）
+2. 批准修 `load_trends()` BUG #5（regex 改 `score:\s*(\d+)` + full keyword match），令 priority ranking 有真實意義
+3. 批准 idle-path 自動寫 report / 調整 eligibility 邏輯（例如 STALE>30 日嘅品牌重新符合 ingestion 資格），解除 permanent idle trap
+4. 針對 25 個 STALE brand page 做一次 series-layer 人手 refresh（`wiki/series/` 先係 populated layer，139 檔）
 
 ---
-
-## 執行狀態
-
-- Script ran clean, no exceptions
-- `--save` flag detected and dropped (unsupported by argparse, would silent-fail exit 2)
-- Priority ranking computed for 10 brands; Porsche top (score=0.2)
-- All 17 hardcoded brands have existing `wiki/brands/<slug>/index.md` → `brand_exists()` returns True → 7-day cooldown never engages → permanent idle trap (known issue)
-
-## State Snapshot (Census)
-
-| Layer | Count | Notes |
-|-------|-------|-------|
-| Wiki brand folders | 22 | 20 STALE >30d (newest: 2026-05-04 Ferrari) |
-| Wiki series pages | 139 | Active maintenance layer |
-| Wiki generation pages | 72 | — |
-| DB brands | 4 | DB ↔ Wiki gap: 4 vs 22 |
-| DB series | 9 | — |
-| DB generations | 16 | 15 published + 1 draft |
-| triples.jsonl | stable (last verified 2026-08-03) | — |
-
-## Top 10 Priority Ranking (idle, no action triggered)
-
-1. Porsche — score=0.2 (trend=911)
-2. Ferrari — score=0.0 (trend=66)
-3. Mercedes — score=0.0 (trend=64)
-4. Lamborghini — score=0.0 (trend=61)
-5. Toyota — score=0.0 (trend=27)
-6. Mazda — score=0.0 (trend=7)
-7. Honda — score=0.0 (trend=4)
-8. BMW — score=0.0 (trend=3)
-9. Tesla — score=0.0 (trend=3)
-10. Bugatti — score=0.0 (trend=0)
-
-## Observations
-
-- ⚠️ **20/22 brand pages STALE >30d** — newest is Ferrari 2026-05-04 (96+ days old). auto_wiki_ingestion cannot refresh them due to permanent idle trap (no bypass for cooldown when `brand_exists()` is True).
-- ⚠️ **Single-file brand `.md` anomaly persists**: `audi.md`, `bmw.md`, `jaguar.md`, `mercedes.md` at top level (not in subfolders) — `isdir()` check skips these for triples parsing.
-- ⚠️ **Aston Martin dual folder** (`aston-martin` hyphen + `aston_martin` underscore) unresolved — awaiting boss decision on canonical color.
-- ⚠️ **Audi SQ9 draft entry** (Audi brand, no production model) still in DB — awaiting boss decision to delete or rename.
-- ℹ️ **log.md was touched 07:46 today** (sibling cron — Wiki Sync + Lint at 07:45 HKT). Skip log append this run to avoid concurrent write race (idle run = no data mutation, cosmetic only).
-
-## Actionable Next-Step Options (boss picks, do not auto-execute)
-
-1. **Force-refresh a specific brand**: `.venv/bin/python3 scripts/auto_wiki_ingestion.py --brand Porsche` — bypasses eligibility, overwrites stale page. Recommended for top-3 STALE: Porsche / Ferrari / Bugatti.
-2. **Run `sync_wiki_from_db.py`**: rebuilds all generation pages + index.md from DB (07:45 HKT cron already runs this — verify freshness tomorrow).
-3. **Consolidate Aston Martin folders**: needs boss approval on canonical color (Skyfall Silver #C0C0C0 vs Aston Martin Green #005B5B).
-4. **Audit + resolve Audi SQ9 draft**: confirm Wikipedia "no SQ9 production model" assertion, then purge or rename DB entry.
-5. **Refresh Memory Triples**: run `scripts/sync_memory_cache.py --brand <X>` after force-ingesting a brand to update `triples.jsonl`.
+*Report hand-written by cron operator（idle path deficit 補寫）。Data source：本 run stdout + live census probe + trend-report.md 2026-12-21 07:21（pytrends LIVE）。*

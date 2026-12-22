@@ -1,0 +1,169 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 107 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-30 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-30
+============================================================
+📰 news_to_website.py v3 — 2026-09-30
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 21 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • this-is-proof-that-the-humble-hatchback-can-outperform-a-dedicated-spo — This is proof that the humble hatchback can outperform a ded
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Here's the Torcal, the first fully electric Bentley
+       slug: heres-the-torcal-the-first-fully-electric-bentley | tags: Bentley, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] After multiple deaths and injuries, NHTSA is investigating comma.ai
+       slug: after-multiple-deaths-and-injuries-nhtsa-is-investigating-commaai | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Christian Horner May Be Interested in Ferrari, But Maranello Stands By
+       slug: christian-horner-may-be-interested-in-ferrari-but-maranello-stands-by- | tags: Ferrari
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (325 words < 800 min) — skipping
+  [ 5] View Photos of the Alfa Romeo 33 Stradale Perla Nera
+       slug: view-photos-of-the-alfa-romeo-33-stradale-perla-nera | tags: Alfa Romeo
+       [body] ✓ 19 paragraphs fetched
+       [SKIP] body too short (316 words < 800 min) — skipping
+  [ 6] This Special Alfa Romeo 33 Stradale Is a Stealthy Salute to Carbon Fib
+       slug: this-special-alfa-romeo-33-stradale-is-a-stealthy-salute-to-carbon-fib | tags: Alfa Romeo
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (666 words < 800 min) — skipping
+  [ 7] Ford Hopes Retro Two-Tone Paint For 2027 F-150 Will Lure More Buyers I
+       slug: ford-hopes-retro-two-tone-paint-for-2027-f-150-will-lure-more-buyers-i | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (429 words < 800 min) — skipping
+  [ 8] Brad Keselowski  No Longer Driving for Namesake NASCAR Team, May Be Le
+       slug: brad-keselowski-no-longer-driving-for-namesake-nascar-team-may-be-leav | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (253 words < 800 min) — skipping
+  [ 9] Canadian Police Are Hunting A Z06 Driver Who Hit Over 186 MPH
+       slug: canadian-police-are-hunting-a-z06-driver-who-hit-over-186-mph | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] The Mazda CX-6e Is Easy To Like, But Hard To Take On A Road Trip
+       slug: the-mazda-cx-6e-is-easy-to-like-but-hard-to-take-on-a-road-trip | tags: Mazda
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] Chip Ganassi Racing Signs IndyCar 3rd-Place Finisher Christian Lundgaa
+       slug: chip-ganassi-racing-signs-indycar-3rd-place-finisher-christian-lundgaa | tags: Motorsport
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (263 words < 800 min) — skipping
+  [12] Fake Cop Allegedly Had A Real Trooper Feeding Him Flock Data And More
+       slug: fake-cop-allegedly-had-a-real-trooper-feeding-him-flock-data-and-more | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] These Cars Have The Dumbest Names
+       slug: these-cars-have-the-dumbest-names | tags: Industry
+       [body] ✓ 29 paragraphs fetched
+       [body] 936 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2271479/what-car-has-the-dumbest-na... → https://www.jalopnik.com/2271479/what-car-has-the-dumbest-name-reader-answers/
+  [download] ✓ these-cars-have-the-dumbest-names-1.jpg (313KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/intro-179...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/intro-179...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/letter-sa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/letter-sa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/toyota-tr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/toyota-tr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/the-ls-17...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/the-ls-17...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-ecos...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-ecos...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/gran-coup...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/gran-coup...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/dodge-ave...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/dodge-ave...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-expe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-expe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/looooooon...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/looooooon...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/tesla-cyb...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/tesla-cyb...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/retro-ins...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/retro-ins...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-must...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-cars-have-the-dumbest-names/ford-must...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-30-these-cars-have-the-dumbest-names.md
+  [14] Mangoal Brings Its Discreet, Factory-Style Dash Cams to the U.S.
+       slug: mangoal-brings-its-discreet-factory-style-dash-cams-to-the-us | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (147 words < 800 min) — skipping
+  [15] Nissan Wants Hybrids To Be Its 'Primary Powertrain' In North America
+       slug: nissan-wants-hybrids-to-be-its-primary-powertrain-in-north-america | tags: Nissan
+       [body] ✓ 24 paragraphs fetched
+       [body] 1120 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2271931/nissan-hybrids-primary-powe... → https://www.jalopnik.com/2271931/nissan-hybrids-primary-powertrain-north-america/
+  [download] ✓ nissan-wants-hybrids-to-be-its-primary-powertrain-in-north-america-1.jpg (400KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissan-wants-hybrids-to-be-its-primary-powe...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-30-nissan-wants-hybrids-to-be-its-primary-powertrain-in-north-america.md
+  [16] 2028 Ram Ramcharger Is a Burly V-8-Powered SUV Worth Waiting For
+       slug: 2028-ram-ramcharger-is-a-burly-v-8-powered-suv-worth-waiting-for | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [body] 817 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/news/a73931177/2028-ram-ramchar... → https://www.caranddriver.com/news/a73931177/2028-ram-ramcharger-future-cars/
+  [download] ✓ 2028-ram-ramcharger-is-a-burly-v-8-powered-suv-worth-waiting-for-1.jpg (1057KB) via og:image
+  [download] ✓ 2028-ram-ramcharger-is-a-burly-v-8-powered-suv-worth-waiting-for-2.jpg (1057KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-30-2028-ram-ramcharger-is-a-burly-v-8-powered-suv-worth-waiting-for.md
+
+  ℹ 12 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-30 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 10 posts
+[OG] done. 4 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-30
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

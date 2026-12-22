@@ -1,0 +1,186 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-16 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-16
+============================================================
+📰 news_to_website.py v3 — 2026-09-16
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] View Photos of the 2028 Volvo XC90 Hybrid
+       slug: view-photos-of-the-2028-volvo-xc90-hybrid | tags: Volvo
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (12 words < 800 min) — skipping
+  [ 2] One-Off Rolls-Royce Phantom Hummingbird Is The First To Use Abalone Sh
+       slug: one-off-rolls-royce-phantom-hummingbird-is-the-first-to-use-abalone-sh | tags: Rolls-Royce
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] JLR-Stellantis Partnership Will Reportedly Result in a U.S.-Made Land 
+       slug: jlr-stellantis-partnership-will-reportedly-result-in-a-us-made-land-ro | tags: Land Rover
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (206 words < 800 min) — skipping
+  [ 4] Dana White Drops $1.5M on Ram's Rumble Bee, Gets a Viper-Powered SRT-1
+       slug: dana-white-drops-15m-on-rams-rumble-bee-gets-a-viper-powered-srt-10-fr | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (443 words < 800 min) — skipping
+  [ 5] Used Car Prices Climb To Pandemic Levels Once Again
+       slug: used-car-prices-climb-to-pandemic-levels-once-again | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (472 words < 800 min) — skipping
+       [Q3] title cleaned: 'This 600bhp BMW M5 costs from £30k, and it’s quicker th' → 'This 600bhp BMW M5 costs from £30k, and it’s quicker th'
+  [ 6] This 600bhp BMW M5 costs from £30k, and it’s quicker than its £100k su
+       slug: this-600bhp-bmw-m5-costs-from-30k-and-its-quicker-than-its-100k-succes | tags: BMW
+       [body] ✓ 37 paragraphs fetched
+       [body] 2805 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVpyS0F... → https://www.evo.co.uk/bmw/m5-competition/21583/bmw-m5-f90-2017-2023-review-a-600bhp-saloon-for-ps35k
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--NcJ1o7R7--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--mKA5sJGL--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--LeS1OxjW--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--4TUg1xD8--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--ez5vkQad--/f_auto,t_content-image-full-...)
+  [IMG] Wikipedia fallback: no relevant images found (searched 'BMW 600bhp BMW costs')
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-16-this-600bhp-bmw-m5-costs-from-30k-and-its-quicker-than-its-100k-succes.md
+  [ 7] 17-Year-Old Driving C7-Gen Chevy Corvette Caught Doing 123 MPH in a 55
+       slug: 17-year-old-driving-c7-gen-chevy-corvette-caught-doing-123-mph-in-a-55 | tags: Electric
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (299 words < 800 min) — skipping
+  [ 8] These Cars Are Most Likely To Reach 250,000 Miles
+       slug: these-cars-are-most-likely-to-reach-250000-miles | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] $95k Buys One Of These Official Porsche Licensed 550 Spyders, But Ther
+       slug: 95k-buys-one-of-these-official-porsche-licensed-550-spyders-but-theres | tags: Porsche, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] Land Rover And Stellantis Will Team Up To Build A Defender Pickup In T
+       slug: land-rover-and-stellantis-will-team-up-to-build-a-defender-pickup-in-t | tags: Land Rover
+       [body] ✓ 43 paragraphs fetched
+       [body] 1858 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2258971/land-rover-stellantis-team-... → https://www.jalopnik.com/2258971/land-rover-stellantis-team-up-build-defender-pickup-u-s/
+  [download] ✓ land-rover-and-stellantis-will-team-up-to-build-a-defender-pickup-in-t-1.jpg (330KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/land-rover-and-stellantis-will-team-up-to-b...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-16-land-rover-and-stellantis-will-team-up-to-build-a-defender-pickup-in-t.md
+  [11] Spyker D12 Peking-to-Paris: The Super SUV That Arrived Before the Worl
+       slug: spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world | tags: Spy Shots
+       [body] ✓ 15 paragraphs fetched
+       [body] 820 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/spyker-d12-... → https://www.thetruthaboutcars.com/cars/news-blog/spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world-
+  [download] ✓ spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world-1.jpg (75KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x231 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/15/10111/spyker-d12-pekin...)
+  [download] ✓ spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world-2.jpg (33KB) via picture
+  [download] ✓ spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world-3.jpg (37KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/14/15191/2026-genesis-g70...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/10/10261/rugged-2026-hond...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/10391/post.jpg?size=16...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/04/10131/toyo-turned-a-19...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/27/15491/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/09/15131/u-s-government-r...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/10291/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/29/14091/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/23/14401/another-c8-corve...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/09/13381/last-year-of-pro...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/13/11382/hyundai-lifts-st...)
+  [filter] skipped small image 350x220 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/20/17021/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/11/10191/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/23/15531/extreme-haulers-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/27/16042/nissan-worries-a...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/13/16052/question-of-the-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/13/14391/gas-war-we-alleg...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/11166/junkyard-find-19...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/12/15431/gm-firing-hundre...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-16-spyker-d12-peking-to-paris-the-super-suv-that-arrived-before-the-world.md
+
+  ℹ 8 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-16 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 4 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-16
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

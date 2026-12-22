@@ -1,0 +1,209 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-05 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-05
+============================================================
+📰 news_to_website.py v3 — 2026-09-05
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • mitsubishi-reveals-new-pajero-suv-in-japan — Mitsubishi Reveals New Pajero SUV In Japan
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] Why Apartment Dwellers Are Being Left Behind in the EV Transition
+       slug: why-apartment-dwellers-are-being-left-behind-in-the-ev-transition | tags: Electric
+       [body] ✓ 42 paragraphs fetched
+       [body] 1633 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/why-apartme... → https://www.thetruthaboutcars.com/cars/news-blog/why-apartment-dwellers-are-being-left-behind-in-the-ev-transition-45136
+  [download] ✓ why-apartment-dwellers-are-being-left-behind-in-the-ev-transition-1.jpg (95KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10301/post.jpg?size=41...)
+  [download] ✓ why-apartment-dwellers-are-being-left-behind-in-the-ev-transition-2.jpg (39KB) via picture
+  [download] ✓ why-apartment-dwellers-are-being-left-behind-in-the-ev-transition-3.jpg (45KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/06/09491/sporty-and-newly...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/30/09471/honda-s2000-did-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/28/09371/compact-truck-20...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/02/17/15281/why-apartment-dw...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/18/10231/tales-from-the-b...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/02/13592/used-car-of-the-...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/23/14401/another-c8-corve...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/07531/ford-unleashes-n...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/03/10581/electric-volvo-x...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/21/10201/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/10131/question-of-the-...)
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/17264/used-car-of-the-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/17/16061/infiniti-officia...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/08/17061/john-deere-payin...)
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/16/12261/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/20/17511/report-honda-con...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/08/09241/forget-autonomou...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/14201/ford-recalling-1...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/25/19171/what-happens-to-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/10/10341/bezos-backed-sla...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-05-why-apartment-dwellers-are-being-left-behind-in-the-ev-transition.md
+       [Q3] title cleaned: 'The Baby Telluride Is Here — The 2027 Kia Seltos' → 'The Baby Telluride Is Here'
+  [ 3] The Baby Telluride Is Here
+       slug: the-baby-telluride-is-here | tags: Industry
+       [body] ✓ 30 paragraphs fetched
+       [body] 901 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/the-baby-te... → https://www.thetruthaboutcars.com/cars/news-blog/the-baby-telluride-is-here-the-2027-kia-seltos-45136279?utm_medium=auto
+  [download] ✓ the-baby-telluride-is-here-1.jpg (140KB) via og:image
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/29/00201/this-tilting-ele...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x237 (28KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✓ the-baby-telluride-is-here-2.jpg (60KB) via picture
+  [download] ✓ the-baby-telluride-is-here-3.jpg (69KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/06/09491/sporty-and-newly...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/30/09471/honda-s2000-did-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/28/09371/compact-truck-20...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/22/09551/hatchbacks-2026-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/05/17531/this-t800-isnt-f...)
+  [filter] skipped small image 350x220 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/24/09501/the-1968-amc-reb...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/04/09581/electric-dreams-...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/10/08/08352/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/16/08411/toyota-recalls-5...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/05/12531/what-changed-vol...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/15/17321/bmw-cars-have-a-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/08/17071/secondhand-rav4-...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/12/13594/used-car-of-the-...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/30/12291/90cc-time-machin...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/09/09311/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/17/09581/why-he-bought-a-...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/04/15231/bmw-expands-impl...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/30/14202/used-car-of-the-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/11/09511/volkswagen-rolls...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/06/17431/vw-clarifies-sta...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/09/16203/s-see-more-photo...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-05-the-baby-telluride-is-here.md
+  [ 4] Cadillac's Last V8 Manual Sedan Has Four Months Left
+       slug: cadillacs-last-v8-manual-sedan-has-four-months-left | tags: Cadillac
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (434 words < 800 min) — skipping
+       [Q3] title cleaned: 'Donut’s Lab’s solid-state battery has hit 409Wh/kg: can' → 'Donut’s Lab’s solid-state battery has hit 409Wh/kg: can'
+  [ 5] Donut’s Lab’s solid-state battery has hit 409Wh/kg: can this tech tran
+       slug: donuts-labs-solid-state-battery-has-hit-409whkg-can-this-tech-transfor | tags: Electric
+       [body] ✓ 25 paragraphs fetched
+       [body] 1183 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFZUTHV... → https://www.topgear.com/car-news/tech/donuts-labs-solid-state-battery-has-hit-409whkg-can-tech-transform-evs
+  [download] ✓ donuts-labs-solid-state-battery-has-hit-409whkg-can-this-tech-transfor-1.jpg (169KB) via og:image
+  [download] ✓ donuts-labs-solid-state-battery-has-hit-409whkg-can-this-tech-transfor-2.jpg (194KB) via img
+  [filter] skipped small image 405x228 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/09/651ad395...)
+  [filter] skipped small image 405x228 (37KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/08/80cc3341...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/Perodua%...)
+  [filter] skipped small image 405x228 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-05-donuts-labs-solid-state-battery-has-hit-409whkg-can-this-tech-transfor.md
+
+  ℹ 1 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-05 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-05
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

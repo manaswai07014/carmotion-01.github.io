@@ -1,0 +1,145 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:00] MiniMax translation failed: HTTP Error 529: Unknown Status Code
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 104 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-17 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-17
+============================================================
+📰 news_to_website.py v3 — 2026-09-17
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] NASCAR’s Brake Failures at Gateway Were Inevitable, Remain Hard to Sol
+       slug: nascars-brake-failures-at-gateway-were-inevitable-remain-hard-to-solve | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (262 words < 800 min) — skipping
+  [ 2] McLaren Confirms New ‘Performance SUV’ As Part of $650+ Million Invest
+       slug: mclaren-confirms-new-performance-suv-as-part-of-650-million-investment | tags: McLaren
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Toyota Confirms New Hilux Variant For 2028
+       slug: toyota-confirms-new-hilux-variant-for-2028 | tags: Toyota
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Hyundai and Kia Facing More Than $1 Billion in Court Claims Over Cars 
+       slug: hyundai-and-kia-facing-more-than-1-billion-in-court-claims-over-cars-t | tags: Hyundai
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (254 words < 800 min) — skipping
+  [ 5] View Interior Photos of the 2026 Volkswagen Tiguan SEL R-Line Turbo
+       slug: view-interior-photos-of-the-2026-volkswagen-tiguan-sel-r-line-turbo | tags: Volkswagen
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (43 words < 800 min) — skipping
+  [ 6] View Exterior Photos of the 2026 Volkswagen Tiguan SEL R-Line Turbo
+       slug: view-exterior-photos-of-the-2026-volkswagen-tiguan-sel-r-line-turbo | tags: Volkswagen
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (54 words < 800 min) — skipping
+  [ 7] Our VW Tiguan SEL R-Line Turbo Combines Volkswagen Value with Luxury-L
+       slug: our-vw-tiguan-sel-r-line-turbo-combines-volkswagen-value-with-luxury-l | tags: Volkswagen
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (152 words < 800 min) — skipping
+  [ 8] Has Mercedes’ New Entry-Level C 300 Electric Just Made The C 400 Redun
+       slug: has-mercedes-new-entry-level-c-300-electric-just-made-the-c-400-redund | tags: Mercedes, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] Formula 1’s 2027 Schedule Revealed, Packs in 10 Sprint Races
+       slug: formula-1s-2027-schedule-revealed-packs-in-10-sprint-races | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (364 words < 800 min) — skipping
+  [10] GM Blinks: CarPlay Returns to the 2027 Silverado
+       slug: gm-blinks-carplay-returns-to-the-2027-silverado | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (603 words < 800 min) — skipping
+  [11] Electric Mercedes-AMG E-Class spied testing; could boast up to 900 hp
+       slug: electric-mercedes-amg-e-class-spied-testing-could-boast-up-to-900-hp | tags: Mercedes, Electric, Spy Shots
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (170 words < 800 min) — skipping
+  [12] Regulators Don't Love The Tesla Cybercab's Driverless Design
+       slug: regulators-dont-love-the-tesla-cybercabs-driverless-design | tags: Tesla
+       [body] ✓ 26 paragraphs fetched
+       [body] 1168 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2260117/regulators-dont-love-tesla-... → https://www.jalopnik.com/2260117/regulators-dont-love-tesla-cybercab/
+  [download] ✓ regulators-dont-love-the-tesla-cybercabs-driverless-design-1.jpg (420KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/regulators-dont-love-the-tesla-cybercabs-dr...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-17-regulators-dont-love-the-tesla-cybercabs-driverless-design.md
+  [13] Our Readers Would Watch 6-Hour Documentaries About These Automotive Fi
+       slug: our-readers-would-watch-6-hour-documentaries-about-these-automotive-fi | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (729 words < 800 min) — skipping
+  [14] 2027 BMW X5 will arrive in Australia soon; Prices announced
+       slug: 2027-bmw-x5-will-arrive-in-australia-soon-prices-announced | tags: BMW
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (208 words < 800 min) — skipping
+  [15] GM Caves In And Brings Back Android Auto, Apple CarPlay In 2027 Silver
+       slug: gm-caves-in-and-brings-back-android-auto-apple-carplay-in-2027-silvera | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] What's Your Favorite Car Company Slogan?
+       slug: whats-your-favorite-car-company-slogan | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (429 words < 800 min) — skipping
+  [17] NHTSA Wants Tesla To Explain What Made Cybercab Street Legal
+       slug: nhtsa-wants-tesla-to-explain-what-made-cybercab-street-legal | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [18] The Ferrari 296 GT Modificata Is a Race Car with No Finish Line in Sig
+       slug: the-ferrari-296-gt-modificata-is-a-race-car-with-no-finish-line-in-sig | tags: Ferrari
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (512 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-17 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-17
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

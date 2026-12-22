@@ -1,0 +1,178 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 9 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:02] LLM returned 19/20 translations — using glossary fallback
+[00:02] [DEBUG] raw LLM response (635 chars): '特斯拉第三季利潤跌43%\n攬勝電動車係一部我哋真係鍾意嘅電動SUV - Evo\n馬斯克話合併SpaceX同特斯拉係「好主意」\n極星嘗試量化揸高性能車係咩感覺\n參觀Slate首間陳列室 佢哋嘅25,000美元電動貨車接近投產\n萬事得6e - 長期測試2026 - Top Gear\n電動定汽油？寶馬2027年新款X5同iX5雙線發展\n呢部特別版2027年凱迪拉克Escalade-V真係值239,000美元？ - MotorTrend\n賓利新款「First Edition」Torcal配備佢哋最強勁嘅電動傳動系統 - Top Gear\n唔好講「Malaise 2.0」 GM話佢哋仍然全力投入電動車同自動駕駛\nAI令Assetto Corsa入面嘅舒麥加睇落似真實電視片段：呢個係未來？ - Top Gear\n賓利Torcal First Edition嘅每個細節\n達喀爾拉力賽將於2027年喺沙特阿'
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 95 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-26 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-26
+============================================================
+📰 news_to_website.py v3 — 2026-10-26
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • against-all-the-odds-the-range-rover-electric-is-an-ev-suv-we-actually — Against all the odds, the Range Rover Electric is an EV SUV 
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Tesla profits drop 43% in Q3
+       slug: tesla-profits-drop-43-in-q3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Merging SpaceX and Tesla would be a "good idea," Musk says
+       slug: merging-spacex-and-tesla-would-be-a-good-idea-musk-says | tags: Tesla, Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Polestar tries to quantify what it’s like to drive a performance car
+       slug: polestar-tries-to-quantify-what-its-like-to-drive-a-performance-car | tags: Polestar
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] Visiting Slate’s first showroom as its $25,000 electric truck nears pr
+       slug: visiting-slates-first-showroom-as-its-25000-electric-truck-nears-produ | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Mazda 6e - long-term review 2026 - Top Gear' → 'Mazda 6e - long-term review 2026'
+  [ 6] Mazda 6e - long-term review 2026
+       slug: mazda-6e-long-term-review-2026 | tags: Mazda, Electric, Reviews
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (652 words < 800 min) — skipping
+  [ 7] Electric or gas? BMW goes both ways with new 2027 X5 and iX5.
+       slug: electric-or-gas-bmw-goes-both-ways-with-new-2027-x5-and-ix5 | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Is This Special Edition 2027 Cadillac Escalade-V Really' → 'Is This Special Edition 2027 Cadillac Escalade-V Really'
+  [ 8] Is This Special Edition 2027 Cadillac Escalade-V Really Worth $239K?
+       slug: is-this-special-edition-2027-cadillac-escalade-v-really-worth-239k | tags: Cadillac
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (782 words < 800 min) — skipping
+       [Q3] title cleaned: 'Bentley's new 'First Edition' Torcal comes with its mos' → 'Bentley's new 'First Edition' Torcal comes with its mos'
+  [ 9] Bentley's new 'First Edition' Torcal comes with its most powerful elec
+       slug: bentleys-new-first-edition-torcal-comes-with-its-most-powerful-electri | tags: Bentley, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (311 words < 800 min) — skipping
+  [10] Forget "Malaise 2.0," GM says it's still all-in on EVs and autonomy
+       slug: forget-malaise-20-gm-says-its-still-all-in-on-evs-and-autonomy | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'AI has made Schumacher in Assetto Corsa look like real ' → 'AI has made Schumacher in Assetto Corsa look like real '
+  [11] AI has made Schumacher in Assetto Corsa look like real TV footage: is 
+       slug: ai-has-made-schumacher-in-assetto-corsa-look-like-real-tv-footage-is-t | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (569 words < 800 min) — skipping
+  [12] Every Detail Packed Into The Bentley Torcal First Edition
+       slug: every-detail-packed-into-the-bentley-torcal-first-edition | tags: Bentley, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] Dakar Rally Will Take Place Outside of Saudi Arabia in 2027 Amid the C
+       slug: dakar-rally-will-take-place-outside-of-saudi-arabia-in-2027-amid-the-c | tags: Audi
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (139 words < 800 min) — skipping
+  [14] 1981 Toyota Celica Supra on BaT: The Supra Story Starts Here
+       slug: 1981-toyota-celica-supra-on-bat-the-supra-story-starts-here | tags: Toyota
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (517 words < 800 min) — skipping
+  [15] I Leased A Kia EV6 For $137 A Month, And I Still Went EV After Incenti
+       slug: i-leased-a-kia-ev6-for-137-a-month-and-i-still-went-ev-after-incentive | tags: Kia, Electric
+       [body] ✓ 21 paragraphs fetched
+       [body] 1657 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2290715/leased-kia-ev6-137-dollars-... → https://www.jalopnik.com/2290715/leased-kia-ev6-137-dollars-per-month-still-ev-after-incentives-disappeared/
+  [download] ✓ i-leased-a-kia-ev6-for-137-a-month-and-i-still-went-ev-after-incentive-1.jpg (525KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/i-leased-a-kia-ev6-for-137-a-month-and-i-st...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-26-i-leased-a-kia-ev6-for-137-a-month-and-i-still-went-ev-after-incentive.md
+  [16] The Toyota Camry Isn't The Only AWD Sedan For Sale, Here Are 5 Alterna
+       slug: the-toyota-camry-isnt-the-only-awd-sedan-for-sale-here-are-5-alternati | tags: Toyota
+       [body] ✓ 17 paragraphs fetched
+       [body] 1279 words (≥800 ✓)
+  [decoder] https://www.carscoops.com/2294671/toyota-camry-awd-sedan-alt... → https://www.carscoops.com/2294671/toyota-camry-awd-sedan-alternatives-competitors/
+  [download] ✓ the-toyota-camry-isnt-the-only-awd-sedan-for-sale-here-are-5-alternati-1.jpg (480KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/the-toyota-camry-isnt-the-only-awd-sedan-f...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-26-the-toyota-camry-isnt-the-only-awd-sedan-for-sale-here-are-5-alternati.md
+  [17] Chinese Auto Giant Chery Wants To Crack The U.S. Market. It Thinks Det
+       slug: chinese-auto-giant-chery-wants-to-crack-the-us-market-it-thinks-detroi | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [18] How A Slick Ford Maverick Lobo Taught Me The True Meaning Of Truck Own
+       slug: how-a-slick-ford-maverick-lobo-taught-me-the-true-meaning-of-truck-own | tags: Ford
+       [body] ✓ 17 paragraphs fetched
+       [body] 1495 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2294937/ford-maverick-lobo-true-mea... → https://www.jalopnik.com/2294937/ford-maverick-lobo-true-meaning-of-truck-ownership-review/
+  [download] ✓ how-a-slick-ford-maverick-lobo-taught-me-the-true-meaning-of-truck-own-1.jpg (626KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/how-a-slick-ford-maverick-lobo-taught-me-th...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-26-how-a-slick-ford-maverick-lobo-taught-me-the-true-meaning-of-truck-own.md
+
+  ℹ 14 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-26 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 3 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-26
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

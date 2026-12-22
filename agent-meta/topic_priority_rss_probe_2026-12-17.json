@@ -1,0 +1,182 @@
+{
+  "source": "Google News RSS (v3: recency + velocity + diversity)",
+  "history_read_only": true,
+  "keywords": [
+    {
+      "keyword": "Mercedes AMG",
+      "score": 34,
+      "velocity": 1.04,
+      "sources": 52,
+      "articles": 100,
+      "recent_articles": 24,
+      "weighted_count": 13.899999999999999,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Porsche 911",
+      "score": 28,
+      "velocity": 0.94,
+      "sources": 31,
+      "articles": 100,
+      "recent_articles": 14,
+      "weighted_count": 9.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "BMW M3",
+      "score": 28,
+      "velocity": 0.81,
+      "sources": 55,
+      "articles": 92,
+      "recent_articles": 17,
+      "weighted_count": 10.9,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Tesla Model 3",
+      "score": 25,
+      "velocity": 0.88,
+      "sources": 47,
+      "articles": 100,
+      "recent_articles": 10,
+      "weighted_count": 6.699999999999999,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Lamborghini",
+      "score": 24,
+      "velocity": 2.0,
+      "sources": 45,
+      "articles": 100,
+      "recent_articles": 3,
+      "weighted_count": 2.1,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Mazda RX-7",
+      "score": 23,
+      "velocity": 1.5,
+      "sources": 37,
+      "articles": 100,
+      "recent_articles": 3,
+      "weighted_count": 2.1,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Toyota Supra",
+      "score": 22,
+      "velocity": 1.0,
+      "sources": 37,
+      "articles": 100,
+      "recent_articles": 3,
+      "weighted_count": 2.4000000000000004,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "GR Supra",
+      "score": 22,
+      "velocity": 1.13,
+      "sources": 35,
+      "articles": 100,
+      "recent_articles": 3,
+      "weighted_count": 2.4000000000000004,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "hypercar",
+      "score": 21,
+      "velocity": 0.44,
+      "sources": 38,
+      "articles": 100,
+      "recent_articles": 4,
+      "weighted_count": 2.8,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Nissan GT-R",
+      "score": 20,
+      "velocity": 0.3,
+      "sources": 44,
+      "articles": 100,
+      "recent_articles": 2,
+      "weighted_count": 1.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Ferrari",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 54,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "Honda NSX",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 41,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "GTR R35",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 37,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "JDM",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 46,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "drift car",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 67,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    },
+    {
+      "keyword": "electric supercar",
+      "score": 0,
+      "velocity": 1.0,
+      "sources": 59,
+      "articles": 100,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "status": "google_news",
+      "error": null
+    }
+  ]
+}

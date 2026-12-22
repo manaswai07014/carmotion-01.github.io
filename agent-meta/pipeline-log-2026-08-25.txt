@@ -1,0 +1,134 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 7 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 101 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-25 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-25
+============================================================
+📰 news_to_website.py v3 — 2026-08-25
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] BMW's Chinese-Market iX3 50L Just Drove 640 Miles On One Charge
+       slug: bmws-chinese-market-ix3-50l-just-drove-640-miles-on-one-charge | tags: BMW
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] The Fiat Topolino Is Disrupting The U.S. Golf Cart Market
+       slug: the-fiat-topolino-is-disrupting-the-us-golf-cart-market | tags: Fiat
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Sharing Is Caring: See How A Lucid Gravity Can Charge A Tesla Model 3
+       slug: sharing-is-caring-see-how-a-lucid-gravity-can-charge-a-tesla-model-3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Lamborghini Says It Has No Plans for a Manual Transmiss' → 'Lamborghini Says It Has No Plans for a Manual Transmiss'
+  [ 4] Lamborghini Says It Has No Plans for a Manual Transmission
+       slug: lamborghini-says-it-has-no-plans-for-a-manual-transmission | tags: Lamborghini
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (260 words < 800 min) — skipping
+       [Q3] title cleaned: 'Mercedes-AMG Doesn’t Care If You Hate Its EVs - MotorTr' → 'Mercedes-AMG Doesn’t Care If You Hate Its EVs'
+  [ 5] Mercedes-AMG Doesn’t Care If You Hate Its EVs
+       slug: mercedes-amg-doesnt-care-if-you-hate-its-evs | tags: Mercedes, Electric
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (648 words < 800 min) — skipping
+       [Q3] title cleaned: 'Crikey, the next gen Hyundai Tucson looks a bit bonkers' → 'Crikey, the next gen Hyundai Tucson looks a bit bonkers'
+  [ 6] Crikey, the next gen Hyundai Tucson looks a bit bonkers
+       slug: crikey-the-next-gen-hyundai-tucson-looks-a-bit-bonkers | tags: Hyundai
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+  [ 7] These Affordable EVs Just Got A New Lifeline: Replacement Motors Cost 
+       slug: these-affordable-evs-just-got-a-new-lifeline-replacement-motors-cost-3 | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Audi’s China-Built EVs Are Coming To Europe—And They Cost Less Than Lo
+       slug: audis-china-built-evs-are-coming-to-europeand-they-cost-less-than-loca | tags: Audi, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Ferrari's CEO told me why it didn't do a 'proper' manua' → 'Ferrari's CEO told me why it didn't do a 'proper' manua'
+  [ 9] Ferrari's CEO told me why it didn't do a 'proper' manual transmission
+       slug: ferraris-ceo-told-me-why-it-didnt-do-a-proper-manual-transmission | tags: Ferrari
+       [body] ✓ 20 paragraphs fetched
+       [body] 1683 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3c4VUF... → https://www.evo.co.uk/features/209045/ferraris-ceo-on-the-luce-and-bringing-back-the-manual
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--jSrZWU9N--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--e7bCHtVJ--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--Ww9Uelb2--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--tq8rrywG--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--0rr3_a_x--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--pSxscc59--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--0WOAsE3v--/f_auto,t_content-image-full-...)
+  [IMG] Wikipedia fallback: no relevant images found (searched 'Ferrari Ferrari CEO told')
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-25-ferraris-ceo-told-me-why-it-didnt-do-a-proper-manual-transmission.md
+       [Q3] title cleaned: 'The Brabus 1α DAB is a cool bike, and here's why - Top ' → 'The Brabus 1α DAB is a cool bike, and here's why'
+  [10] The Brabus 1α DAB is a cool bike, and here's why
+       slug: the-brabus-1α-dab-is-a-cool-bike-and-heres-why | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (140 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Jeep Cherokee Just Came Back and It’s Already About' → 'The Jeep Cherokee Just Came Back and It’s Already About'
+  [11] The Jeep Cherokee Just Came Back and It’s Already About to Be Replaced
+       slug: the-jeep-cherokee-just-came-back-and-its-already-about-to-be-replaced | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (405 words < 800 min) — skipping
+       [Q3] title cleaned: 'Special Porsche 911 GT3 commemorates 100 years of the N' → 'Special Porsche 911 GT3 commemorates 100 years of the N'
+  [12] Special Porsche 911 GT3 commemorates 100 years of the Nürburgring
+       slug: special-porsche-911-gt3-commemorates-100-years-of-the-nürburgring | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (481 words < 800 min) — skipping
+  [13] Ford hopes this Hypercar will be its next Le Mans winner
+       slug: ford-hopes-this-hypercar-will-be-its-next-le-mans-winner | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [15] Do Americans Really Want Affordable EVs? I Drove The Cheapest One To F
+       slug: do-americans-really-want-affordable-evs-i-drove-the-cheapest-one-to-fi | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] Genesis joins the giant electric SUV club with new GV90
+       slug: genesis-joins-the-giant-electric-suv-club-with-new-gv90 | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] California Approved New Efficiency Rules For Replacement Tires. Here's
+       slug: california-approved-new-efficiency-rules-for-replacement-tires-heres-w | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [18] Finally: Skoda's New Sedan Has Messaging Rear Seats
+       slug: finally-skodas-new-sedan-has-messaging-rear-seats | tags: Skoda
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [19] Waymo’s New Robotaxi Minivans Are Now Taking Paying Passengers
+       slug: waymos-new-robotaxi-minivans-are-now-taking-paying-passengers | tags: Mini
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-25 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-25
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

@@ -1,0 +1,151 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] Error fetching ArsTechnica (attempt 1/3): <urlopen error [Errno -5] No address associated with hostname>
+[00:03] LLM returned 16/20 translations — using glossary fallback
+[00:03] [DEBUG] raw LLM response (580 chars): '電動SUV靜靜咁成為更好嘅選擇，而我哋2027年度SUV就證明咗呢一點\nRivian R2係2027年度MotorTrend SUV\n新鮮出爐：Codalunga Speedster係咪Pagani嘅巔峰之作？\n蓮花Type 135超跑將配備呢副全新670匹以上雙渦輪4.0公升V8\n極星瞄準特斯拉，呢部概念車將預覽Model 3嘅對手\n呢部五萬鎊嘅寶馬睇落好普通，但佢喺多方面都係破格之作\nSlate為佢部低科技貨車賣緊一個30美元嘅「無屏幕GPS」\n我哋探索咗福特金庫，福特經典車隊嘅新家\n美國頭三款SUV即將變 hybrid 或電動\n2026年雪佛蘭Silverado EV Trail Boss完全唔合理。但我照樣愛上咗佢\n新車價格10月創下51,109美元嘅紀錄\nScout Motors：我哋冇延遲亦冇麻煩。唔好再咁講。\n今日問題：Elon係咪喺度換緊一個頭痛換另一個？\nTim Kuni'
+[00:03] Using API key for 20 titles
+[00:03] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:03] Done. Fetched 100 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-15 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-15
+============================================================
+📰 news_to_website.py v3 — 2026-11-15
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • freshly-minted-is-the-codalunga-speedster-peak-pagani — Freshly minted: is the Codalunga Speedster *peak* Pagani? - 
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Electric SUVs Have Quietly Become the Better Choice, an' → 'Electric SUVs Have Quietly Become the Better Choice, an'
+  [ 1] Electric SUVs Have Quietly Become the Better Choice, and Our 2027 SUV 
+       slug: electric-suvs-have-quietly-become-the-better-choice-and-our-2027-suv-o | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (441 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Rivian R2 Is the 2027 MotorTrend SUV of the Year - ' → 'The Rivian R2 Is the 2027 MotorTrend SUV of the Year'
+  [ 2] The Rivian R2 Is the 2027 MotorTrend SUV of the Year
+       slug: the-rivian-r2-is-the-2027-motortrend-suv-of-the-year | tags: Rivian
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (285 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Lotus Type 135 supercar will get this new 670bhp+ t' → 'The Lotus Type 135 supercar will get this new 670bhp+ t'
+  [ 4] The Lotus Type 135 supercar will get this new 670bhp+ twin-turbo 4.0-l
+       slug: the-lotus-type-135-supercar-will-get-this-new-670bhp-twin-turbo-40-lit | tags: Lotus
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (374 words < 800 min) — skipping
+       [Q3] title cleaned: 'This £50k BMW looks ordinary, but it’s groundbreaking i' → 'This £50k BMW looks ordinary, but it’s groundbreaking i'
+  [ 6] This £50k BMW looks ordinary, but it’s groundbreaking in more ways tha
+       slug: this-50k-bmw-looks-ordinary-but-its-groundbreaking-in-more-ways-than-o | tags: BMW
+       [body] ✓ 19 paragraphs fetched
+       [body] 1833 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMilwFBVV95cUxPd1RHUnZ... → https://www.evo.co.uk/bmw/i3/209241/bmw-i3-50-review-a-new-benchmark-for-the-electric-saloon
+  [download] ✓ this-50k-bmw-looks-ordinary-but-its-groundbreaking-in-more-ways-than-o-1.jpg (141KB) via og:image
+  [filter] skipped small image 375x211 (21KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10/BMW%20i3%20international%20drive%2003.jpg?w...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-15-this-50k-bmw-looks-ordinary-but-its-groundbreaking-in-more-ways-than-o.md
+  [ 7] Slate Is Selling A $30 'Screenless GPS' For Its Low-Tech Truck
+       slug: slate-is-selling-a-30-screenless-gps-for-its-low-tech-truck | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] We Explored the Ford Vault, the New Home of Ford’s Heritage Fleet
+       slug: we-explored-the-ford-vault-the-new-home-of-fords-heritage-fleet | tags: Ford
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (170 words < 800 min) — skipping
+  [ 9] America's Top 3 SUVs Are About To Be Hybrid Or Electric
+       slug: americas-top-3-suvs-are-about-to-be-hybrid-or-electric | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] The 2026 Chevy Silverado EV Trail Boss Makes No Sense. I Loved It Anyw
+       slug: the-2026-chevy-silverado-ev-trail-boss-makes-no-sense-i-loved-it-anywa | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] New Car Prices Hit a Record $51,109 in October
+       slug: new-car-prices-hit-a-record-51109-in-october | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (534 words < 800 min) — skipping
+       [Q3] title cleaned: 'Scout Motors: We Aren’t Delayed or in Trouble. Stop Say' → 'Scout Motors: We Aren’t Delayed or in Trouble. Stop Say'
+  [12] Scout Motors: We Aren’t Delayed or in Trouble. Stop Saying So.
+       slug: scout-motors-we-arent-delayed-or-in-trouble-stop-saying-so | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [body] 909 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMid0FVX3lxTE9BTUEtT0V... → https://www.motortrend.com/news/scout-motors-plant-production-update
+  [download] ✓ scout-motors-we-arent-delayed-or-in-trouble-stop-saying-so-1.jpg (378KB) via og:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-15-scout-motors-we-arent-delayed-or-in-trouble-stop-saying-so.md
+  [13] Question of the Day: Is Elon Trading One Headache for Another?
+       slug: question-of-the-day-is-elon-trading-one-headache-for-another | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (548 words < 800 min) — skipping
+  [14] Tim Kuniskis Is Now in Charge of All U.S. Sales for Stellantis
+       slug: tim-kuniskis-is-now-in-charge-of-all-us-sales-for-stellantis | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (297 words < 800 min) — skipping
+       [Q3] title cleaned: 'Gassed Out: Honda’s Redesigned 2028 CR-V Ditches Gas-On' → 'Gassed Out: Honda’s Redesigned 2028 CR-V Ditches Gas-On'
+  [15] Gassed Out: Honda’s Redesigned 2028 CR-V Ditches Gas-Only Power for an
+       slug: gassed-out-hondas-redesigned-2028-cr-v-ditches-gas-only-power-for-an-a | tags: Honda
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (475 words < 800 min) — skipping
+  [16] This Tractor Supply Mini-Excavator May Not Be The Smallest, But It Is 
+       slug: this-tractor-supply-mini-excavator-may-not-be-the-smallest-but-it-is-o | tags: Mini
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (654 words < 800 min) — skipping
+  [17] Are There Differences Between Lexus And Toyota Engines?
+       slug: are-there-differences-between-lexus-and-toyota-engines | tags: Toyota
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (468 words < 800 min) — skipping
+  [18] Here's How To Prevent Your Car Windows From Fogging Up
+       slug: heres-how-to-prevent-your-car-windows-from-fogging-up | tags: Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (625 words < 800 min) — skipping
+  [19] 1 of 9 McLaren 750S MCL38 Celebration Edition is up for auction
+       slug: 1-of-9-mclaren-750s-mcl38-celebration-edition-is-up-for-auction | tags: McLaren
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (204 words < 800 min) — skipping
+  [20] Remember The Fire-Damaged Corvette Z06? Now It Actually Runs
+       slug: remember-the-fire-damaged-corvette-z06-now-it-actually-runs | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-15 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-15
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

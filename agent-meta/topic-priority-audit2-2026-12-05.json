@@ -1,0 +1,435 @@
+{
+  "dedup_collapse": {
+    "Mercedes:amg": [
+      "AMG GT",
+      "AMG A45",
+      "AMG One"
+    ],
+    "Nissan:gt-r": [
+      "GT-R R35",
+      "GT-R R34",
+      "GT-R R33",
+      "GT-R R32"
+    ],
+    "Mazda:mx-5": [
+      "MX-5 Miata",
+      "MX-5"
+    ],
+    "Tesla:model": [
+      "Model S",
+      "Model 3",
+      "Model X",
+      "Model Y"
+    ]
+  },
+  "prod_pool_size": 41,
+  "expanded_pool_size": 85,
+  "added_by_expansion": [
+    "BMW 8 Series",
+    "BMW M2",
+    "BMW Z4",
+    "Ferrari 296 GTB",
+    "Ferrari Portofino",
+    "Ferrari Roma",
+    "Ferrari SF90 Stradale",
+    "Honda Civic Type R",
+    "Honda Integra Type R",
+    "Honda NSX",
+    "Honda S2000",
+    "Honda S660",
+    "Lamborghini Countach",
+    "Lamborghini Miura",
+    "Lamborghini Revuelto",
+    "Lamborghini Urus",
+    "Mazda 3",
+    "Mazda 6",
+    "Mazda MX-5",
+    "Mazda MX-5 Miata",
+    "Mazda RX-7",
+    "Mazda RX-8",
+    "Mercedes AMG A45",
+    "Mercedes AMG One",
+    "Mercedes G-Wagon",
+    "Nissan 370Z",
+    "Nissan Fairlady Z",
+    "Nissan GT-R R32",
+    "Nissan GT-R R33",
+    "Nissan GT-R R34",
+    "Nissan Silvia",
+    "Nissan Skyline GT-R",
+    "Porsche 918 Spyder",
+    "Porsche 959",
+    "Porsche Carrera GT",
+    "Tesla Cybertruck",
+    "Tesla Model 3",
+    "Tesla Model X",
+    "Tesla Model Y",
+    "Tesla Plaid",
+    "Toyota AE86",
+    "Toyota Celica",
+    "Toyota Hilux",
+    "Toyota Land Cruiser"
+  ],
+  "kw_brand_models": {
+    "Porsche": [
+      "Porsche 911"
+    ],
+    "Tesla": [
+      "Tesla Model 3"
+    ],
+    "Ferrari": [
+      "Ferrari"
+    ],
+    "BMW": [
+      "BMW M3"
+    ],
+    "Mercedes": [
+      "Mercedes AMG"
+    ],
+    "Honda": [
+      "Honda NSX"
+    ],
+    "Toyota": [
+      "Toyota Supra"
+    ],
+    "Lamborghini": [
+      "Lamborghini"
+    ],
+    "Mazda": [
+      "Mazda RX-7"
+    ],
+    "Nissan": [
+      "Nissan GT-R"
+    ]
+  },
+  "corrected_top14": [
+    {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "total": 56.5,
+      "trend": 33,
+      "trend_src": "model-keyword",
+      "trend_pts": 11.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": false
+    },
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "total": 54.2,
+      "trend": 55,
+      "trend_src": "model-keyword",
+      "trend_pts": 19.2,
+      "yt": 1000000,
+      "yt_src": "recovered-archive",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Chiron",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Divo",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 568848,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Veyron",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Hypercar",
+      "model": "Generic",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 16075,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": null,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "unknown-gap",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "McLaren",
+      "model": "570S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 209079,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "McLaren",
+      "model": "600LT",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 156654,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "McLaren",
+      "model": "720S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 663618,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Tesla",
+      "model": "Roadster",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 1,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Ferrari",
+      "model": "458 Italia",
+      "total": 44.8,
+      "trend": 28,
+      "trend_src": "brand-keyword",
+      "trend_pts": 9.8,
+      "yt": 558252,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Ferrari",
+      "model": "488 GTB",
+      "total": 44.8,
+      "trend": 28,
+      "trend_src": "brand-keyword",
+      "trend_pts": 9.8,
+      "yt": 915624,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "in_prod_pool": true
+    },
+    {
+      "brand": "Ferrari",
+      "model": "F40",
+      "total": 44.8,
+      "trend": 28,
+      "trend_src": "brand-keyword",
+      "trend_pts": 9.8,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "in_prod_pool": true
+    }
+  ],
+  "just_outside": [
+    {
+      "brand": "Ferrari",
+      "model": "LaFerrari",
+      "total": 44.8
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Aventador",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Diablo",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Gallardo",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Huracan",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Murcielago",
+      "total": 42.0
+    },
+    {
+      "brand": "Audi",
+      "model": "R8",
+      "total": 38.5
+    },
+    {
+      "brand": "Audi",
+      "model": "RS6",
+      "total": 38.5
+    },
+    {
+      "brand": "Audi",
+      "model": "TT",
+      "total": 38.5
+    },
+    {
+      "brand": "Mazda",
+      "model": "3",
+      "total": 38.5
+    },
+    {
+      "brand": "Mazda",
+      "model": "6",
+      "total": 38.5
+    },
+    {
+      "brand": "Porsche",
+      "model": "718 Cayman",
+      "total": 38.5
+    }
+  ]
+}

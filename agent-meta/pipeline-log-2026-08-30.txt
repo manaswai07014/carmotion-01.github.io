@@ -1,0 +1,168 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: empty feed (no articles)
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: empty feed (no articles)
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 85 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-30 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-30
+============================================================
+📰 news_to_website.py v3 — 2026-08-30
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] GM's 6.2L V8 Fix Isn't Fixing It, and NHTSA Noticed
+       slug: gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed | tags: Industry
+       [body] ✓ 19 paragraphs fetched
+       [body] 853 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/gm-s-6-2l-v8-fix-isn-... → https://www.thetruthaboutcars.com/cars/gm-s-6-2l-v8-fix-isn-t-fixing-it-and-nhtsa-noticed-45136231?utm_medium=auto&utm_s
+  [download] ✓ gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed-1.jpg (192KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x205 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/07/29/14301/lawsuits-mount-o...)
+  [download] ✓ gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed-2.jpg (61KB) via picture
+  [download] ✓ gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed-3.jpg (72KB) via picture
+  [filter] skipped small image 414x207 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/07/29/14302/lawsuits-mount-o...)
+  [download] ✓ gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed-4.jpg (61KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-30-gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed.md
+  [ 2] The Porsche 911 GT3 Touring punches above its weight class
+       slug: the-porsche-911-gt3-touring-punches-above-its-weight-class | tags: Porsche
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Hyundai preparing new petrol performance cars to join i' → 'Hyundai preparing new petrol performance cars to join i'
+  [ 3] Hyundai preparing new petrol performance cars to join its wild EVs
+       slug: hyundai-preparing-new-petrol-performance-cars-to-join-its-wild-evs | tags: Hyundai, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (442 words < 800 min) — skipping
+  [ 4] The White House Thinks Rolls-Royce Builds Car Engines in America
+       slug: the-white-house-thinks-rolls-royce-builds-car-engines-in-america | tags: Rolls-Royce
+       [body] ✓ 17 paragraphs fetched
+       [body] 845 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/the-white-h... → https://www.thetruthaboutcars.com/cars/news-blog/the-white-house-thinks-rolls-royce-builds-car-engines-in-america-451361
+  [download] ✓ the-white-house-thinks-rolls-royce-builds-car-engines-in-america-1.jpg (194KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x274 (32KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/26/10131/the-white-house-...)
+  [download] ✓ the-white-house-thinks-rolls-royce-builds-car-engines-in-america-2.jpg (74KB) via picture
+  [download] ✓ the-white-house-thinks-rolls-royce-builds-car-engines-in-america-3.jpg (87KB) via picture
+  [filter] skipped small image 414x276 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/26/10132/the-white-house-...)
+  [download] ✓ the-white-house-thinks-rolls-royce-builds-car-engines-in-america-4.jpg (39KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-30-the-white-house-thinks-rolls-royce-builds-car-engines-in-america.md
+  [ 5] Xtracycle's Swoop ASM e-bike brings an automatic transmission to cargo
+       slug: xtracycles-swoop-asm-e-bike-brings-an-automatic-transmission-to-cargo- | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Lotus buys 100 per cent of Lotus to become… Lotus - Top' → 'Lotus buys 100 per cent of Lotus to become… Lotus'
+  [ 6] Lotus buys 100 per cent of Lotus to become… Lotus
+       slug: lotus-buys-100-per-cent-of-lotus-to-become-lotus | tags: Lotus
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (371 words < 800 min) — skipping
+       [Q3] title cleaned: '‘Max vs 100’ will see Verstappen race 100 go-karters… f' → '‘Max vs 100’ will see Verstappen race 100 go-karters… f'
+  [ 7] ‘Max vs 100’ will see Verstappen race 100 go-karters… from the back of
+       slug: max-vs-100-will-see-verstappen-race-100-go-karters-from-the-back-of-th | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (327 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Lincoln Corsair Was Dead—But It’s Already Back - Mo' → 'The Lincoln Corsair Was Dead—But It’s Already Back'
+  [ 8] The Lincoln Corsair Was Dead—But It’s Already Back
+       slug: the-lincoln-corsair-was-deadbut-its-already-back | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (381 words < 800 min) — skipping
+       [Q3] title cleaned: 'Mazda’s axed the 2-litre MX-5, but its replacement gets' → 'Mazda’s axed the 2-litre MX-5, but its replacement gets'
+  [ 9] Mazda’s axed the 2-litre MX-5, but its replacement gets industrial pri
+       slug: mazdas-axed-the-2-litre-mx-5-but-its-replacement-gets-industrial-prime | tags: Mazda
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (498 words < 800 min) — skipping
+       [Q3] title cleaned: 'This mystery Ford Mustang ‘Mach 4’ could be the first e' → 'This mystery Ford Mustang ‘Mach 4’ could be the first e'
+  [10] This mystery Ford Mustang ‘Mach 4’ could be the first ever Mustang sal
+       slug: this-mystery-ford-mustang-mach-4-could-be-the-first-ever-mustang-saloo | tags: Ford, Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (408 words < 800 min) — skipping
+  [11] ‘Grand Theft Auto VI’ Trailer Shows How the Game Embraces Car Culture 
+       slug: grand-theft-auto-vi-trailer-shows-how-the-game-embraces-car-culture-be | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (702 words < 800 min) — skipping
+  [12] World's 1st Customer Koenigsegg Gemera Reportedly Vandalized, Bashed w
+       slug: worlds-1st-customer-koenigsegg-gemera-reportedly-vandalized-bashed-wit | tags: Koenigsegg
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (200 words < 800 min) — skipping
+  [13] See More Photos of The Ferrari F355 Restomod
+       slug: see-more-photos-of-the-ferrari-f355-restomod | tags: Ferrari
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (64 words < 800 min) — skipping
+  [14] The BBC’s ‘Top Gear’ Reboot Is Officially Happening
+       slug: the-bbcs-top-gear-reboot-is-officially-happening | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (248 words < 800 min) — skipping
+  [15] There Is One Way to Get a New Manual Porsche Panamera
+       slug: there-is-one-way-to-get-a-new-manual-porsche-panamera | tags: Porsche
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (552 words < 800 min) — skipping
+  [16] Tales From the Beat: Episode 145 — Dave Cantin Group VP Robin Parton P
+       slug: tales-from-the-beat-episode-145-dave-cantin-group-vp-robin-parton-pate | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (517 words < 800 min) — skipping
+  [17] Hyundai's First EREV Lands In The Santa Fe, Chasing 600 Miles
+       slug: hyundais-first-erev-lands-in-the-santa-fe-chasing-600-miles | tags: Hyundai, Electric
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (749 words < 800 min) — skipping
+  [18] How a Porsche 911 Slantnose Could Reach Series Production
+       slug: how-a-porsche-911-slantnose-could-reach-series-production | tags: Porsche
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (502 words < 800 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-30 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-30
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

@@ -1,0 +1,165 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] HTTP 429 for TopGear — retry 1/3 in 2s
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-21 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-21
+============================================================
+📰 news_to_website.py v3 — 2026-12-21
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ↳ skipped 3 duplicate(s):
+     • weve-driven-porsches-new-electric-boxster-on-road-and-track-and-its-ev — We've driven Porsche's new electric Boxster on road and trac
+     • after-years-of-big-promises-faraday-future-is-putting-its-car-business — After Years of Big Promises, Faraday Future Is Putting Its C
+     • the-british-super-gt-car-you-can-own-for-volkswagen-golf-money — The British super GT car you can own for Volkswagen Golf mon
+  ✓ 3 fresh articles queued
+
+Processing up to 14 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Sacrilege or saviour? Jaguar has given the old E-Type a' → 'Sacrilege or saviour? Jaguar has given the old E-Type a'
+  [ 3] Sacrilege or saviour? Jaguar has given the old E-Type a new ‘Handling 
+       slug: sacrilege-or-saviour-jaguar-has-given-the-old-e-type-a-new-handling-ki | tags: Jaguar
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (389 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Stellantis to Pause Production at All 9 North American ' → 'Stellantis to Pause Production at All 9 North American '
+  [ 4] Stellantis to Pause Production at All 9 North American Plants
+       slug: stellantis-to-pause-production-at-all-9-north-american-plants | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (431 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The ‘S24R’ is a 400bhp air-cooled flat-six crate engine' → 'The ‘S24R’ is a 400bhp air-cooled flat-six crate engine'
+  [ 6] The ‘S24R’ is a 400bhp air-cooled flat-six crate engine that revs to 1
+       slug: the-s24r-is-a-400bhp-air-cooled-flat-six-crate-engine-that-revs-to-110 | tags: Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (333 words < 1000 min) — skipping
+       [Q3] title cleaned: 'BYD’s first five-minute flash chargers are being rolled' → 'BYD’s first five-minute flash chargers are being rolled'
+  [ 8] BYD’s first five-minute flash chargers are being rolled out in Manches
+       slug: byds-first-five-minute-flash-chargers-are-being-rolled-out-in-manchest | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (375 words < 1000 min) — skipping
+  [ 9] Scout's Factory Will Also Build A Rugged Audi SUV
+       slug: scouts-factory-will-also-build-a-rugged-audi-suv | tags: Audi
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Ge' → 'Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Ge'
+  [11] Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Georgia Factory
+       slug: audi-is-getting-a-us-built-body-on-frame-suv-new-georgia-factory | tags: Audi
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (476 words < 1000 min) — skipping
+  [12] Caution: That typeface could be hazardous to your driving
+       slug: caution-that-typeface-could-be-hazardous-to-your-driving | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [13] Ford Sweeps IIHS Top Safety Pick+, Four Kias Miss
+       slug: ford-sweeps-iihs-top-safety-pick-four-kias-miss | tags: Ford
+       [body] ✓ 19 paragraphs fetched
+       [SKIP] body too short (650 words < 1000 min) — skipping
+  [15] Why Didn't The Fiat 124 Use The Mazda Miata's Engine?
+       slug: why-didnt-the-fiat-124-use-the-mazda-miatas-engine | tags: Mazda
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (835 words < 1000 min) — skipping
+  [16] Here's How Dealerships Move Stagnant Inventory (Aka Cars It Can't Sell
+       slug: heres-how-dealerships-move-stagnant-inventory-aka-cars-it-cant-sell | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (589 words < 1000 min) — skipping
+  [17] BumperFinder Investigates All Those Dismembered Bumpers You See On The
+       slug: bumperfinder-investigates-all-those-dismembered-bumpers-you-see-on-the | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (383 words < 1000 min) — skipping
+  [18] 6 Folding Bicycles Consumer Reports Recommends, Ranked By The Trunk Sp
+       slug: 6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa | tags: Motorsport
+       [body] ✓ 22 paragraphs fetched
+       [body] 1348 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2346090/consumer-reports-folding-bi... → https://www.jalopnik.com/2346090/consumer-reports-folding-bicycles-ranked-trunk-space/
+  [download] ✓ 6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa-1.jpg (246KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-folding-bicycles-consumer-reports-recomme...)
+  [LLM] model=z-ai/glm-5.3-flash timeout=240s
+  [LLM] thinking-off returned empty content — retrying plain (max_tokens=8000)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-21-6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa.md
+  [19] Honda Type R-inspired Casio watch launched in the US for $580
+       slug: honda-type-r-inspired-casio-watch-launched-in-the-us-for-580 | tags: Honda
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (189 words < 1000 min) — skipping
+  [20] Porsche Panamera Engine Air Filters Are Harder To Replace Than You Mig
+       slug: porsche-panamera-engine-air-filters-are-harder-to-replace-than-you-mig | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (503 words < 1000 min) — skipping
+
+  ℹ 13 article(s) skipped (body < 1000 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-21 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 1 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-21 00:04 HKT
+   post : 6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa
+   url  : https://carmotion-daily.pages.dev/news/2026/12/21/6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa/
+   sha  : 1a6d7224
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 1a6d7224 (deployment 2ab26ba4 queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/21/6-folding-bicycles-consumer-reports-recommends-ranked-by-the-trunk-spa/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-21
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 0
+  LLM fallback: 1
+  LLM disabled: False

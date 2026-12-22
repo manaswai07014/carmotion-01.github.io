@@ -1,0 +1,154 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 9 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: empty feed (no articles)
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: empty feed (no articles)
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 84 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-29 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-29
+============================================================
+📰 news_to_website.py v3 — 2026-08-29
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'This £300k V8-engined brute could be peak Aston Martin ' → 'This £300k V8-engined brute could be peak Aston Martin'
+  [ 1] This £300k V8-engined brute could be peak Aston Martin
+       slug: this-300k-v8-engined-brute-could-be-peak-aston-martin | tags: Aston Martin
+       [body] ✓ 16 paragraphs fetched
+       [body] 954 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjhPZUd... → https://www.evo.co.uk/aston-martin/v8-vantage/203894/aston-martin-v8-vantage-1977-1989-review-britains-supercar-baiting
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--APKONX22--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--UY_AwBlb--/f_auto,t_content-image-full-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-29-this-300k-v8-engined-brute-could-be-peak-aston-martin.md
+  [ 2] GM's 6.2L V8 Fix Isn't Fixing It, and NHTSA Noticed
+       slug: gms-62l-v8-fix-isnt-fixing-it-and-nhtsa-noticed | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (601 words < 800 min) — skipping
+  [ 3] The Porsche 911 GT3 Touring punches above its weight class
+       slug: the-porsche-911-gt3-touring-punches-above-its-weight-class | tags: Porsche
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Hyundai preparing new petrol performance cars to join i' → 'Hyundai preparing new petrol performance cars to join i'
+  [ 4] Hyundai preparing new petrol performance cars to join its wild EVs
+       slug: hyundai-preparing-new-petrol-performance-cars-to-join-its-wild-evs | tags: Hyundai, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (442 words < 800 min) — skipping
+  [ 5] The White House Thinks Rolls-Royce Builds Car Engines in America
+       slug: the-white-house-thinks-rolls-royce-builds-car-engines-in-america | tags: Rolls-Royce
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (673 words < 800 min) — skipping
+  [ 6] Genesis G70 Reportedly Losing Its Twin-Turbo V6 For 2027
+       slug: genesis-g70-reportedly-losing-its-twin-turbo-v6-for-2027 | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (648 words < 800 min) — skipping
+       [Q3] title cleaned: 'We Tested the 2027 Kia Seltos. It Gets a Lot Right, Jus' → 'We Tested the 2027 Kia Seltos. It Gets a Lot Right, Jus'
+  [ 7] We Tested the 2027 Kia Seltos. It Gets a Lot Right, Just Don't Be in a
+       slug: we-tested-the-2027-kia-seltos-it-gets-a-lot-right-just-dont-be-in-a-hu | tags: Kia
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (527 words < 800 min) — skipping
+  [ 8] Xtracycle's Swoop ASM e-bike brings an automatic transmission to cargo
+       slug: xtracycles-swoop-asm-e-bike-brings-an-automatic-transmission-to-cargo- | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] Swan Song of the Fox: A 1993 Ford Mustang SVT Cobra
+       slug: swan-song-of-the-fox-a-1993-ford-mustang-svt-cobra | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (399 words < 800 min) — skipping
+       [Q3] title cleaned: 'Lotus buys 100 per cent of Lotus to become… Lotus - Top' → 'Lotus buys 100 per cent of Lotus to become… Lotus'
+  [10] Lotus buys 100 per cent of Lotus to become… Lotus
+       slug: lotus-buys-100-per-cent-of-lotus-to-become-lotus | tags: Lotus
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (371 words < 800 min) — skipping
+       [Q3] title cleaned: '‘Max vs 100’ will see Verstappen race 100 go-karters… f' → '‘Max vs 100’ will see Verstappen race 100 go-karters… f'
+  [11] ‘Max vs 100’ will see Verstappen race 100 go-karters… from the back of
+       slug: max-vs-100-will-see-verstappen-race-100-go-karters-from-the-back-of-th | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (327 words < 800 min) — skipping
+  [12] Opinion: The Pickup Segment Has Been Overregulated For Years
+       slug: opinion-the-pickup-segment-has-been-overregulated-for-years | tags: Industry
+       [body] ✓ 41 paragraphs fetched
+       [body] 2619 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/opinion-the... → https://www.thetruthaboutcars.com/cars/news-blog/opinion-the-pickup-segment-has-been-overregulated-for-years-45136213?ut
+  [download] ✓ opinion-the-pickup-segment-has-been-overregulated-for-years-1.jpg (103KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/14201/opinion-the-pick...)
+  [download] ✓ opinion-the-pickup-segment-has-been-overregulated-for-years-2.jpg (45KB) via picture
+  [download] ✓ opinion-the-pickup-segment-has-been-overregulated-for-years-3.jpg (52KB) via picture
+  [filter] skipped small image 414x286 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/14181/opinion-the-pick...)
+  [download] ✓ opinion-the-pickup-segment-has-been-overregulated-for-years-4.jpg (51KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-29-opinion-the-pickup-segment-has-been-overregulated-for-years.md
+  [13] No Deal: U.S. Won't Budge on Truck Tariffs
+       slug: no-deal-us-wont-budge-on-truck-tariffs | tags: Industry
+       [body] ✓ 77 paragraphs fetched
+       [body] 3184 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/no-deal-u-s... → https://www.thetruthaboutcars.com/cars/news-blog/no-deal-u-s-won-t-budge-on-truck-tariffs-45136210?utm_medium=auto&utm_s
+  [download] ✓ no-deal-us-wont-budge-on-truck-tariffs-1.jpg (174KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x253 (32KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/16011/no-deal-u-s-won-...)
+  [download] ✓ no-deal-us-wont-budge-on-truck-tariffs-2.jpg (68KB) via picture
+  [download] ✓ no-deal-us-wont-budge-on-truck-tariffs-3.jpg (79KB) via picture
+  [filter] skipped small image 414x240 (33KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/16021/no-deal-u-s-won-...)
+  [download] ✓ no-deal-us-wont-budge-on-truck-tariffs-4.jpg (77KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-29-no-deal-us-wont-budge-on-truck-tariffs.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-29 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-29
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

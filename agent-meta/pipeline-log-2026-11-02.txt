@@ -1,0 +1,177 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:01] LLM returned 18/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (637 chars): "佳迪拉克 Escalade IQ 評測：巨大電池、超長續航、巨型SUV\n美國最佳汽車：歡迎嚟到 TopGear.com 美國汽車大獎 2027 - Top Gear\n瑪莎拉蒂全新電動車大幅減價 慳埋可以買成架 Alpine A110 - Evo\nDS Automobiles No 8 - 長期評測 - Top Gear\n愛快羅密歐 Valhalla Spider 開篷都仲可以飆到 217 英里 - MotorTrend\n福特用三萬蚊美金嘅 Fathom 簡化你部電動車做家用電池\n全新寶馬 3 系評測 – 強勁 M350 顯示寶馬依然可以好出色 - Evo\n豐田為 SEMA 改裝 Crown Signia SUV 炮製咗部惡辣旅行車 - Top Gear\nPlymouth Barracuda 同 'Cuda 有咩分別？\n更新版小米 SU7 Ultra 喺紐布靈賽道現身 配全新空氣動力套件\n呢"
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 96 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-02 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-02
+============================================================
+📰 news_to_website.py v3 — 2026-11-02
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Cadillac Escalade IQ review: Huge battery, huge range, huge SUV
+       slug: cadillac-escalade-iq-review-huge-battery-huge-range-huge-suv | tags: Cadillac, Electric, Reviews
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The best cars in America: welcome to TopGear.com’s US C' → 'The best cars in America: welcome to TopGear.com’s US C'
+  [ 2] The best cars in America: welcome to TopGear.com’s US Car Awards 2027
+       slug: the-best-cars-in-america-welcome-to-topgearcoms-us-car-awards-2027 | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (698 words < 800 min) — skipping
+       [Q3] title cleaned: 'Maserati’s massive new electric car price cut could buy' → 'Maserati’s massive new electric car price cut could buy'
+  [ 3] Maserati’s massive new electric car price cut could buy you a whole Al
+       slug: maseratis-massive-new-electric-car-price-cut-could-buy-you-a-whole-alp | tags: Maserati, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (410 words < 800 min) — skipping
+       [Q3] title cleaned: 'DS Automobiles No 8 - long-term review - Top Gear' → 'DS Automobiles No 8 - long-term review'
+  [ 4] DS Automobiles No 8 - long-term review
+       slug: ds-automobiles-no-8-long-term-review | tags: Electric, Reviews
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (623 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W' → 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W'
+  [ 5] The Aston Martin Valhalla Spider Can Still Do 217 MPH With Its Top Off
+       slug: the-aston-martin-valhalla-spider-can-still-do-217-mph-with-its-top-off | tags: Aston Martin
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+  [ 6] Ford simplifies using your EV as a home battery with the $30K Fathom
+       slug: ford-simplifies-using-your-ev-as-a-home-battery-with-the-30k-fathom | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Toyota slams its Crown Signia SUV for SEMA, creates a w' → 'Toyota slams its Crown Signia SUV for SEMA, creates a w'
+  [ 8] Toyota slams its Crown Signia SUV for SEMA, creates a wicked wagon
+       slug: toyota-slams-its-crown-signia-suv-for-sema-creates-a-wicked-wagon | tags: Toyota
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (237 words < 800 min) — skipping
+  [ 9] What's The Difference Between A Plymouth Barracuda And A 'Cuda?
+       slug: whats-the-difference-between-a-plymouth-barracuda-and-a-cuda | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (647 words < 800 min) — skipping
+  [10] Updated Xiaomi SU7 Ultra spotted at Nürburgring with new aero package
+       slug: updated-xiaomi-su7-ultra-spotted-at-nürburgring-with-new-aero-package | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (184 words < 800 min) — skipping
+  [11] This Microfiber Towel Mistake Could Ruin Your Ceramic Coating
+       slug: this-microfiber-towel-mistake-could-ruin-your-ceramic-coating | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (470 words < 800 min) — skipping
+  [12] What Is Your Dream Engine Swap?
+       slug: what-is-your-dream-engine-swap | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (672 words < 800 min) — skipping
+  [13] Bad Flock Info Leads Police To Tow Wrong Car, Then Towing Company Tota
+       slug: bad-flock-info-leads-police-to-tow-wrong-car-then-towing-company-total | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (794 words < 800 min) — skipping
+  [14] A Cracked Oil Pan Destroyed This $10,000 Porsche 911 Engine: Video
+       slug: a-cracked-oil-pan-destroyed-this-10000-porsche-911-engine-video | tags: Porsche
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [15] 11 Of The Most Powerful Pony Cars Ever To Leave The Factory
+       slug: 11-of-the-most-powerful-pony-cars-ever-to-leave-the-factory | tags: Electric
+       [body] ✓ 40 paragraphs fetched
+       [body] 2938 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2302137/most-powerful-pony-cars-to-... → https://www.jalopnik.com/2302137/most-powerful-pony-cars-to-leave-factory/
+  [download] ✓ 11-of-the-most-powerful-pony-cars-ever-to-leave-the-factory-1.jpg (431KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/11-of-the-most-powerful-pony-cars-ever-to-l...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-02-11-of-the-most-powerful-pony-cars-ever-to-leave-the-factory.md
+  [16] Why Almost No Rental Car Company Will Let You Drive This Road In Alask
+       slug: why-almost-no-rental-car-company-will-let-you-drive-this-road-in-alask | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (726 words < 800 min) — skipping
+  [17] How Much Would It Cost To Buy A New Corvette In 2007 Vs. 2027?
+       slug: how-much-would-it-cost-to-buy-a-new-corvette-in-2007-vs-2027 | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (598 words < 800 min) — skipping
+  [18] Ferrari’s brand value rises 14% to $17.7 billion in 2026
+       slug: ferraris-brand-value-rises-14-to-177-billion-in-2026 | tags: Ferrari
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (183 words < 800 min) — skipping
+  [19] Why It's Hard To Pin Down What Kinds Of Cars Actually Qualify As 'Exot
+       slug: why-its-hard-to-pin-down-what-kinds-of-cars-actually-qualify-as-exotic | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [body] 881 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2297220/hard-to-define-what-cars-ar... → https://www.jalopnik.com/2297220/hard-to-define-what-cars-are-exotics/
+  [download] ✓ why-its-hard-to-pin-down-what-kinds-of-cars-actually-qualify-as-exotic-1.jpg (635KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/why-its-hard-to-pin-down-what-kinds-of-cars...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-02-why-its-hard-to-pin-down-what-kinds-of-cars-actually-qualify-as-exotic.md
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-02 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-02
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

@@ -1,0 +1,161 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 96 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-24 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-24
+============================================================
+📰 news_to_website.py v3 — 2026-10-24
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Tesla profits drop 43% in Q3
+       slug: tesla-profits-drop-43-in-q3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Classic car phrases explained: here's how to understand' → 'Classic car phrases explained: here's how to understand'
+  [ 2] Classic car phrases explained: here's how to understand the baffling w
+       slug: classic-car-phrases-explained-heres-how-to-understand-the-baffling-wor | tags: Classic
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (225 words < 800 min) — skipping
+       [Q3] title cleaned: 'Against all the odds, the Range Rover Electric is an EV' → 'Against all the odds, the Range Rover Electric is an EV'
+  [ 3] Against all the odds, the Range Rover Electric is an EV SUV we actuall
+       slug: against-all-the-odds-the-range-rover-electric-is-an-ev-suv-we-actually | tags: Electric
+       [body] ✓ 18 paragraphs fetched
+       [body] 1498 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmJfdnB... → https://www.evo.co.uk/reviews/209209/range-rover-electri-review-why-wed-have-the-ev550-over-a-v8
+  [download] ✓ against-all-the-odds-the-range-rover-electric-is-an-ev-suv-we-actually-1.jpg (162KB) via og:image
+  [filter] skipped small image 375x211 (22KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Range%20Rover%20Electric%20review...)
+  [filter] skipped small image 375x211 (21KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Range%20Rover%20Electric%20review...)
+  [filter] skipped small image 375x211 (20KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Range%20Rover%20Electric%20review...)
+  [filter] skipped small image 375x211 (26KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Range%20Rover%20Electric%20review...)
+  [filter] skipped small image 375x211 (21KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Range%20Rover%20Electric%20review...)
+  [filter] skipped small image 321x181 (17KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2025/01%20Jan/evo%20Fast%20Fleet%20BMW%20M2%20G87-1...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/09%20September/Best%20electric%20cars%20Sep%20...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-24-against-all-the-odds-the-range-rover-electric-is-an-ev-suv-we-actually.md
+       [Q3] title cleaned: 'Land Rover Range Rover Electric Review 2026 - Top Gear' → 'Land Rover Range Rover Electric Review 2026'
+  [ 4] Land Rover Range Rover Electric Review 2026
+       slug: land-rover-range-rover-electric-review-2026 | tags: Land Rover, Electric, Reviews
+       [body] ✓ 25 paragraphs fetched
+       [body] 1183 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb0Q4Q2M... → https://www.topgear.com/car-reviews/land-rover/range-rover-electric
+  [download] ✓ land-rover-range-rover-electric-review-2026-1.jpg (102KB) via og:image
+  [download] ✓ land-rover-range-rover-electric-review-2026-2.jpg (1259KB) via img
+  [download] ✓ land-rover-range-rover-electric-review-2026-3.jpg (1002KB) via img
+  [download] ✓ land-rover-range-rover-electric-review-2026-4.jpg (2513KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-24-land-rover-range-rover-electric-review-2026.md
+  [ 5] Merging SpaceX and Tesla would be a "good idea," Musk says
+       slug: merging-spacex-and-tesla-would-be-a-good-idea-musk-says | tags: Tesla, Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Subaru Shares Details of Its New In-House EV Platform -' → 'Subaru Shares Details of Its New In-House EV Platform'
+  [ 6] Subaru Shares Details of Its New In-House EV Platform
+       slug: subaru-shares-details-of-its-new-in-house-ev-platform | tags: Subaru, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (359 words < 800 min) — skipping
+  [ 7] Polestar tries to quantify what it’s like to drive a performance car
+       slug: polestar-tries-to-quantify-what-its-like-to-drive-a-performance-car | tags: Polestar
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Visiting Slate’s first showroom as its $25,000 electric truck nears pr
+       slug: visiting-slates-first-showroom-as-its-25000-electric-truck-nears-produ | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Mazda 6e - long-term review 2026 - Top Gear' → 'Mazda 6e - long-term review 2026'
+  [ 9] Mazda 6e - long-term review 2026
+       slug: mazda-6e-long-term-review-2026 | tags: Mazda, Electric, Reviews
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (652 words < 800 min) — skipping
+  [10] Next-Gen BMW X7 Spied Looking Big And Blocky In Electric iX7 And V8-Po
+       slug: next-gen-bmw-x7-spied-looking-big-and-blocky-in-electric-ix7-and-v8-po | tags: BMW, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (647 words < 800 min) — skipping
+  [11] 2027 Subaru Outback Gets New Base Trim That's $2,000 Cheaper And Still
+       slug: 2027-subaru-outback-gets-new-base-trim-thats-2000-cheaper-and-still-in | tags: Subaru
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (634 words < 800 min) — skipping
+  [12] Could Europe's Future In Space Be Without America?
+       slug: could-europes-future-in-space-be-without-america | tags: Motorsport
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (721 words < 800 min) — skipping
+       [Q3] title cleaned: 'Honda’s Race-Bred HRC Parts Are Finally Here for Civic ' → 'Honda’s Race-Bred HRC Parts Are Finally Here for Civic '
+  [13] Honda’s Race-Bred HRC Parts Are Finally Here for Civic Type R, Integra
+       slug: hondas-race-bred-hrc-parts-are-finally-here-for-civic-type-r-integra-p | tags: Honda
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (506 words < 800 min) — skipping
+  [14] HRC Performance Parts for Hondas and Acuras Go on Sale Next March
+       slug: hrc-performance-parts-for-hondas-and-acuras-go-on-sale-next-march | tags: Honda
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (682 words < 800 min) — skipping
+  [15] ‘Propulsion-Agnostic’: GM Wants To Bring Tesla-Style Software Features
+       slug: propulsion-agnostic-gm-wants-to-bring-tesla-style-software-features-to | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] Porsche Expands ‘Do Not Drive’  Recall for Top 911, 718 Models over Wh
+       slug: porsche-expands-do-not-drive-recall-for-top-911-718-models-over-wheels | tags: Porsche
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (380 words < 800 min) — skipping
+  [17] China's Chery Considers Partnering With A US Automaker, Does Detroit H
+       slug: chinas-chery-considers-partnering-with-a-us-automaker-does-detroit-hav | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (594 words < 800 min) — skipping
+  [18] Cadillac Celebrates Its 125 Birthday With The $239,000 Escalade-V Coll
+       slug: cadillac-celebrates-its-125-birthday-with-the-239000-escalade-v-collec | tags: Cadillac
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (401 words < 800 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-24 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 2 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-24
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

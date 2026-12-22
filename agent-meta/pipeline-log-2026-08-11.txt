@@ -1,0 +1,230 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 2 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 8 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 102 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-11 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-11
+============================================================
+📰 news_to_website.py v3 — 2026-08-11
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 39 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • driven-ferraris-amalfi-spider-proves-that-its-junior-car-is-anything-b — Driven: Ferrari’s Amalfi Spider Proves That Its “Junior” Car
+     • we-caught-a-tesla-cybercab-prototype-charging-and-it-revealed-more-tha — We Caught a Tesla Cybercab Prototype Charging, and It Reveal
+  ✓ 3 fresh articles queued
+
+Processing up to 15 candidates (target 3 published)
+
+  [ 1] EVgo starts building Tesla Superchargers under license
+       slug: evgo-starts-building-tesla-superchargers-under-license | tags: Tesla, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Pushing the limits: Infinite Machine's Olto is barely a bicycle
+       slug: pushing-the-limits-infinite-machines-olto-is-barely-a-bicycle | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Volkswagen Golf GTI - long-term review - Top Gear' → 'Volkswagen Golf GTI - long-term review'
+  [ 5] Volkswagen Golf GTI - long-term review
+       slug: volkswagen-golf-gti-long-term-review | tags: Volkswagen, Electric, Reviews
+       [body] ✓ 21 paragraphs fetched
+       [body] 1237 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnZ0MGx... → https://www.topgear.com/long-term-car-reviews/volkswagen/golf/20-tsi-265-gti-5dr-dsg/report-3
+  [download] ✓ volkswagen-golf-gti-long-term-review-1.jpg (107KB) via og:image
+  [download] ✓ volkswagen-golf-gti-long-term-review-2.jpg (1256KB) via img
+  [download] ✓ volkswagen-golf-gti-long-term-review-3.jpg (1318KB) via img
+  [download] ✓ volkswagen-golf-gti-long-term-review-4.jpg (2125KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-11-volkswagen-golf-gti-long-term-review.md
+  [ 6] China is Tesla's cash cow, but for how much longer?
+       slug: china-is-teslas-cash-cow-but-for-how-much-longer | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 7] 2027 Chevrolet Corvette Grand Sport X proves code is as important as h
+       slug: 2027-chevrolet-corvette-grand-sport-x-proves-code-is-as-important-as-h | tags: Chevrolet, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] SRT Unveils 'eBoost Air' Twin-Turbo Supercharger System
+       slug: srt-unveils-eboost-air-twin-turbo-supercharger-system | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (418 words < 800 min) — skipping
+       [Q3] title cleaned: 'Bugatti Destrier – pictures - evo.co.uk' → 'Bugatti Destrier'
+  [12] Bugatti Destrier
+       slug: bugatti-destrier | tags: Bugatti
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (142 words < 800 min) — skipping
+       [Q3] title cleaned: 'Ford’s New Small Affordable EV Truck Is Called Fathom, ' → 'Ford’s New Small Affordable EV Truck Is Called Fathom, '
+  [13] Ford’s New Small Affordable EV Truck Is Called Fathom, Not Ranchero
+       slug: fords-new-small-affordable-ev-truck-is-called-fathom-not-ranchero | tags: Ford, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (411 words < 800 min) — skipping
+  [14] Ford picks "Fathom" for its affordable truck name, starts at $28,350
+       slug: ford-picks-fathom-for-its-affordable-truck-name-starts-at-28350 | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'We Keep Hearing About Solid-State Batteries. Here’s Wha' → 'We Keep Hearing About Solid-State Batteries. Here’s Wha'
+  [15] We Keep Hearing About Solid-State Batteries. Here’s What’s Actually Co
+       slug: we-keep-hearing-about-solid-state-batteries-heres-whats-actually-comin | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (486 words < 800 min) — skipping
+       [Q3] title cleaned: 'The world’s best affordable sports car has been updated' → 'The world’s best affordable sports car has been updated'
+  [16] The world’s best affordable sports car has been updated, but we can’t 
+       slug: the-worlds-best-affordable-sports-car-has-been-updated-but-we-cant-buy | tags: Ford
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (388 words < 800 min) — skipping
+       [Q3] title cleaned: 'Here are 50 electric cars with the biggest batteries on' → 'Here are 50 electric cars with the biggest batteries on'
+  [17] Here are 50 electric cars with the biggest batteries on sale today
+       slug: here-are-50-electric-cars-with-the-biggest-batteries-on-sale-today | tags: Electric
+       [body] ✓ 51 paragraphs fetched
+       [body] 3686 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFhWTDh... → https://www.topgear.com/car-news/electric/here-are-50-electric-cars-biggest-batteries-sale-today
+  [download] ✓ here-are-50-electric-cars-with-the-biggest-batteries-on-sale-today-1.jpg (120KB) via og:image
+  [filter] skipped small image 424x238 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1%20Luci...)
+  [filter] skipped small image 424x238 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/50%20-%20Kia%20EV9%20.jpg?w=...)
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/49%20-%20Mercedes-Benz%20EQE...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/48%20-%20Mercedes-Benz%20EQE...)
+  [filter] skipped small image 424x238 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/47%20-%20Jeep%20Compass%20EV...)
+  [filter] skipped small image 424x238 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/46%20-%20MG%20IM5%20_0.jpg?w...)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/45%20-%20MG%20IM6_0.jpg?w=42...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/44%20-%20Citroen%20e-C5%20Ai...)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/43%20-%20Peugeot%20e-3008%20...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/42%20-%20Peugeot%20e-5008%20...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/41%20-%20Audi%20E-Tron%20GT%...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/40%20-%20Maserati%20Grecale%...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/39%20-%20Porsche%20Taycan%20...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/38%20-%20DS%20No%207%20_0.jp...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/37%20-%20DS%20No%208%20_0.jp...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/36%20-%20Lotus%20Emeya_0.jpg...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/35%20-%20Cadillac%20Lyriq_0....)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/34%20-%20Cadillac%20Vistiq_0...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/33%20-%20Chevrolet%20Blazer%...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/32%20-%20Polestar%203%20_0.j...)
+  [filter] skipped small image 424x239 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/31%20-%20Rolls-Royce%20Spect...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/30%20-%20Volvo%20ES90%20_0.j...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/29%20-%20Volvo%20EX90%20_0.j...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/28%20-%20Hyundai%20Ioniq%209...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/27%20-%20Mercedes-AMG%20GT%2...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/26%20-%20Polestar%205%20_0.j...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/25%20-%20Lotus%20Eletre%20.j...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/24%20-%20Porsche%20Cayenne%2...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/23%20-%20BMW%20i3%2050%20xDr...)
+  [filter] skipped small image 424x239 (200KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/22%20-%20BMW%20iX3%2050%20xD...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/21%20-%20BMW%20iX%20xDrive60...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/20%20-%20Cadillac%20Celestiq...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/19%20-%20Ferrari%20Luce%20.j...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/18%20-%20Volvo%20EX60%20P12%...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/17%20-%20BMW%20i7%20.jpg?w=4...)
+  [filter] skipped small image 424x239 (14KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/16%20-%20Mercedes-Benz%20VLE...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/15%20-%20Mercedes-Benz%20G58...)
+  [filter] skipped small image 424x239 (14KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/14%20-%20Lucid%20Air%20Sapph...)
+  [filter] skipped small image 424x239 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/13%20-%20Mercedes-Benz%20EQS...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/12%20-%20Denza%20Z9%20GT%20....)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/11%20-%20Mercedes-Benz%20EQS...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/10%20-%20Tesla%20Cybertruck....)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/9%20-%20lucid%20gravity.jpg?...)
+  [filter] skipped small image 424x238 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/8%20-%20Vinfast_VF9_Low_023....)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/7%20-%20Rivian%20R1S.jpg?w=4...)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/6%20-%20Rivian%20R1T.jpg?w=4...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/5%20-%20BMW%20iX5%2060%20xDr...)
+  [filter] skipped small image 424x239 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/4%20-%20Cadillac%20Escalade%...)
+  [filter] skipped small image 424x239 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/3%20-%20Chevrolet%20Silverad...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/2%20-%20GMC%20Sierra%20EV%20...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/07/1%20-%20gmc-hummer-ev-suv.jp...)
+  [filter] skipped small image 405x227 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/47%20-%2...)
+  [filter] skipped small image 405x228 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/TVR_Cerb...)
+  [filter] skipped small image 405x228 (14KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/The_2008...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/cars-car/image/2026/07/1-Geely-EX2-r...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2025/09/87057999...)
+  [filter] skipped small image 405x227 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2025/06/8ea28057...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-11-here-are-50-electric-cars-with-the-biggest-batteries-on-sale-today.md
+  [18] Ty Gibbs Wins NASCAR Cup Race at Iowa as Teammate Bell Records 7th Run
+       slug: ty-gibbs-wins-nascar-cup-race-at-iowa-as-teammate-bell-records-7th-run | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (515 words < 800 min) — skipping
+  [19] Alex Palou Wins at Portland for Sixth IndyCar Victory in 2026
+       slug: alex-palou-wins-at-portland-for-sixth-indycar-victory-in-2026 | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (295 words < 800 min) — skipping
+  [20] LA Metro To Give $600 To 2,000 LA County Residents Who Don't Drive The
+       slug: la-metro-to-give-600-to-2000-la-county-residents-who-dont-drive-their- | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (408 words < 800 min) — skipping
+
+  ℹ 13 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-11 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-11
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

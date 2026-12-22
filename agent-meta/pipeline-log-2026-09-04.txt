@@ -1,0 +1,153 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: empty feed (no articles)
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 98 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-04 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-04
+============================================================
+📰 news_to_website.py v3 — 2026-09-04
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Scout Reveals Two New Traveler SUV Concepts As Production Nears
+       slug: scout-reveals-two-new-traveler-suv-concepts-as-production-nears | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] Bentley Torcal Will Be the Brand’s Most Powerful Model Ever
+       slug: bentley-torcal-will-be-the-brands-most-powerful-model-ever | tags: Bentley, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (146 words < 800 min) — skipping
+       [Q3] title cleaned: '2027 Mitsubishi Pajero First Look: Hello, Montero! - Mo' → '2027 Mitsubishi Pajero First Look: Hello, Montero!'
+  [ 3] 2027 Mitsubishi Pajero First Look: Hello, Montero!
+       slug: 2027-mitsubishi-pajero-first-look-hello-montero | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (423 words < 800 min) — skipping
+  [ 4] Honda Tells Suppliers to Cut Prices as It Aims to Save $9 Billion
+       slug: honda-tells-suppliers-to-cut-prices-as-it-aims-to-save-9-billion | tags: Honda
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (105 words < 800 min) — skipping
+  [ 5] New Polestar 4 SUV Is Really More Like A Wagon, But It's Also Not That
+       slug: new-polestar-4-suv-is-really-more-like-a-wagon-but-its-also-not-that-w | tags: Polestar, Electric
+       [body] ✓ 10 paragraphs fetched
+       [body] 803 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2249920/new-polestar-4-suv-wagon-de... → https://www.jalopnik.com/2249920/new-polestar-4-suv-wagon-design-reveal/
+  [download] ✓ new-polestar-4-suv-is-really-more-like-a-wagon-but-its-also-not-that-w-1.jpg (269KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/intr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/intr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/a-wa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/a-wa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/more...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/more...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/its-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/new-polestar-4-suv-wagon-design-reveal/its-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-04-new-polestar-4-suv-is-really-more-like-a-wagon-but-its-also-not-that-w.md
+  [ 6] Mitsubishi Reveals New Pajero SUV In Japan
+       slug: mitsubishi-reveals-new-pajero-suv-in-japan | tags: Electric
+       [body] ✓ 22 paragraphs fetched
+       [body] 1312 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/mitsubishi-... → https://www.thetruthaboutcars.com/cars/news-blog/mitsubishi-reveals-new-pajero-suv-in-japan-45136285?utm_medium=auto&utm
+  [download] ✓ mitsubishi-reveals-new-pajero-suv-in-japan-1.jpg (78KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/15592/mitsubishi-revea...)
+  [download] ✓ mitsubishi-reveals-new-pajero-suv-in-japan-2.jpg (28KB) via picture
+  [download] ✓ mitsubishi-reveals-new-pajero-suv-in-japan-3.jpg (33KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/16011/mitsubishi-revea...)
+  [filter] skipped small image 650x265 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/16011/mitsubishi-revea...)
+  [filter] skipped small image 720x293 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/16011/mitsubishi-revea...)
+  [filter] skipped small image 414x276 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/16012/mitsubishi-revea...)
+  [download] ✓ mitsubishi-reveals-new-pajero-suv-in-japan-4.jpg (45KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-04-mitsubishi-reveals-new-pajero-suv-in-japan.md
+  [ 7] USS Abraham Lincoln Pulls Into Thailand A Rusty Mess After 286 Days At
+       slug: uss-abraham-lincoln-pulls-into-thailand-a-rusty-mess-after-286-days-at | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (610 words < 800 min) — skipping
+  [ 8] This Is Our Best Look Yet at Ford’s $30K Fathom Electric Truck
+       slug: this-is-our-best-look-yet-at-fords-30k-fathom-electric-truck | tags: Ford, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (492 words < 800 min) — skipping
+  [ 9] Think Chinese Cars Aren't Safe? These New Crash Tests Say Otherwise
+       slug: think-chinese-cars-arent-safe-these-new-crash-tests-say-otherwise | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] View Interior Photos of the 2027 Land Rover Range Rover Twenty Edition
+       slug: view-interior-photos-of-the-2027-land-rover-range-rover-twenty-edition | tags: Land Rover
+       [body] ✓ 2 paragraphs fetched
+       [SKIP] body too short (24 words < 800 min) — skipping
+  [11] The U.S. Is A Curbside Charging Laggard. San Francisco Wants To Change
+       slug: the-us-is-a-curbside-charging-laggard-san-francisco-wants-to-change-th | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] See More Photos of The 2027 Lamborghini Revuleto SV Prototype
+       slug: see-more-photos-of-the-2027-lamborghini-revuleto-sv-prototype | tags: Lamborghini, Electric, Spy Shots
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (10 words < 800 min) — skipping
+  [13] View Exterior Photos of the 2027 Land Rover Range Rover Sport Twenty E
+       slug: view-exterior-photos-of-the-2027-land-rover-range-rover-sport-twenty-e | tags: Land Rover
+       [body] ✓ 2 paragraphs fetched
+       [SKIP] body too short (24 words < 800 min) — skipping
+  [14] Driven: Lamborghini Revuelto SV Prototype Delivers on “Super Veloce”
+       slug: driven-lamborghini-revuelto-sv-prototype-delivers-on-super-veloce | tags: Lamborghini, Electric, Spy Shots
+       [body] ✓ 14 paragraphs fetched
+       [body] 1501 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a73532527/driven-lambor... → https://www.roadandtrack.com/reviews/a73532527/driven-lamborghini-revuelto-sv-prototype-delivers-on-super-veloce/
+  [download] ✓ driven-lamborghini-revuelto-sv-prototype-delivers-on-super-veloce-1.jpg (1852KB) via og:image
+  [download] ✓ driven-lamborghini-revuelto-sv-prototype-delivers-on-super-veloce-2.jpg (1852KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-04-driven-lamborghini-revuelto-sv-prototype-delivers-on-super-veloce.md
+
+  ℹ 11 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-04 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 3 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-04
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

@@ -1,0 +1,187 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 4 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 101 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-11 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-11
+============================================================
+📰 news_to_website.py v3 — 2026-09-11
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] 5 Off-Road SUVs That Started As Military Vehicles But Became Civilian 
+       slug: 5-off-road-suvs-that-started-as-military-vehicles-but-became-civilian- | tags: Industry
+       [body] ✓ 21 paragraphs fetched
+       [body] 1419 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2252513/off-road-suvs-started-milit... → https://www.jalopnik.com/2252513/off-road-suvs-started-military-vehicles-became-civilian-favorites/
+  [download] ✓ 5-off-road-suvs-that-started-as-military-vehicles-but-became-civilian--1.jpg (356KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-off-road-suvs-that-started-as-military-ve...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-11-5-off-road-suvs-that-started-as-military-vehicles-but-became-civilian-.md
+  [ 2] Check Out The Ferrari Luce EV's New Look
+       slug: check-out-the-ferrari-luce-evs-new-look | tags: Ferrari, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] TSA May Let You Welcome Your Loved Ones Home Right At The Airport Gate
+       slug: tsa-may-let-you-welcome-your-loved-ones-home-right-at-the-airport-gate | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (446 words < 800 min) — skipping
+  [ 4] More And More Americans Are Interested In EVs: Study
+       slug: more-and-more-americans-are-interested-in-evs-study | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] Are Garbage Trucks the Next Frontier of Public Surveillance?
+       slug: are-garbage-trucks-the-next-frontier-of-public-surveillance | tags: Industry
+       [body] ✓ 29 paragraphs fetched
+       [body] 1805 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/are-garbage... → https://www.thetruthaboutcars.com/cars/news-blog/are-garbage-trucks-the-next-frontier-of-public-surveillance-45136336?ut
+  [download] ✓ are-garbage-trucks-the-next-frontier-of-public-surveillance-1.jpg (180KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (33KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/09/13561/are-garbage-truc...)
+  [download] ✓ are-garbage-trucks-the-next-frontier-of-public-surveillance-2.jpg (71KB) via picture
+  [download] ✓ are-garbage-trucks-the-next-frontier-of-public-surveillance-3.jpg (83KB) via picture
+  [filter] skipped small image 414x228 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/09/14091/are-garbage-truc...)
+  [download] ✓ are-garbage-trucks-the-next-frontier-of-public-surveillance-4.jpg (32KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-11-are-garbage-trucks-the-next-frontier-of-public-surveillance.md
+  [ 6] Stellantis Recalls 200,000 Jeeps Over Faulty Tire Monitors
+       slug: stellantis-recalls-200000-jeeps-over-faulty-tire-monitors | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (499 words < 800 min) — skipping
+  [ 7] View Interior Photos of the 2026 Honda HR-V EX-L
+       slug: view-interior-photos-of-the-2026-honda-hr-v-ex-l | tags: Honda
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (11 words < 800 min) — skipping
+  [ 8] Bell Recalls Half-Helmets For Not Even Meeting The World's Worst Safet
+       slug: bell-recalls-half-helmets-for-not-even-meeting-the-worlds-worst-safety | tags: Electric
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (377 words < 800 min) — skipping
+       [Q3] title cleaned: 'The 2027 Honda Passport TrailSport Gets More Ground Cle' → 'The 2027 Honda Passport TrailSport Gets More Ground Cle'
+  [ 9] The 2027 Honda Passport TrailSport Gets More Ground Clearance and Off-
+       slug: the-2027-honda-passport-trailsport-gets-more-ground-clearance-and-off- | tags: Honda
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (302 words < 800 min) — skipping
+  [10] McLaren X-1: The One-Off Supercar That Ignored Everything McLaren Stoo
+       slug: mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood | tags: McLaren, Electric
+       [body] ✓ 17 paragraphs fetched
+       [body] 903 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/mclaren-x-1... → https://www.thetruthaboutcars.com/cars/news-blog/mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood-
+  [download] ✓ mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood-1.jpg (58KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/09/14241/post.jpg?size=41...)
+  [download] ✓ mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood-2.jpg (26KB) via picture
+  [download] ✓ mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood-3.jpg (29KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/10391/post.jpg?size=16...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/06/09491/sporty-and-newly...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/30/09471/honda-s2000-did-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/04/20491/dealer-docs-show...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/05/14481/question-of-the-...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/13/14043/used-car-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09281/octopus-wants-to...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/01/10101/subaru-electrifi...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/09/11391/question-of-the-...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/30/13151/2026-chevrolet-c...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/23/16081/honda-pilot-trai...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/03/10151/scout-is-coming-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/27/15491/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/15/16241/report-denver-sh...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/15/10341/automotive-deale...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/09/10451/feds-tell-ford-t...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/14/14062/used-car-of-the-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/01/13071/2026-new-york-au...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/17/09581/why-he-bought-a-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2023/06/21/10291/first-drive-2023...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-11-mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood.md
+
+  ℹ 7 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-11 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 3 generated, 2 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-11
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

@@ -1,0 +1,132 @@
+=== VERIFIED TOP 16 (YT total confirmed) ===
+1. Tesla Model 3 | total=53.8 | trend=25 (model:Tesla Model 3) | yt=1000000 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: -
+     generator: found=True nodes=0 file=series/tesla/tesla-models.md
+2. Tesla Model S | total=45.0 | trend=0 (none) | yt=1000000 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] 
+     generator: found=True nodes=0 file=series/tesla/tesla-models.md
+3. Tesla Model X | total=45.0 | trend=0 (none) | yt=1000000 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] 
+     generator: found=True nodes=0 file=series/tesla/tesla-models.md
+4. Tesla Model Y | total=45.0 | trend=0 (none) | yt=1000000 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] 
+     generator: found=True nodes=0 file=series/tesla/tesla-models.md
+5. Tesla Plaid | total=45.0 | trend=0 (none) | yt=953292 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] 
+     generator: found=False nodes=0 file=None
+6. McLaren 720S | total=45.0 | trend=0 (none) | yt=686990 (recovered:priority-2026-12-07.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: series/mclaren/mclaren-720s.md [3347B nodes=10 hp=0] 
+     generator: found=True nodes=5 file=series/mclaren/mclaren-720s.md
+7. Aston Martin DBS | total=45.0 | trend=0 (none) | yt=186997 (production-run-11:05) | news=0 | gap=1 (LIVE, +20)
+     wiki: series/aston-martin/aston-martin-dbs.md [2219B nodes=6 hp=0] ; series/aston_martin/dbs_superleggera/dbs_superleggera.md [431B nodes=0 hp=1] 
+     generator: found=False nodes=0 file=None
+8. Aston Martin Valkyrie | total=45.0 | trend=0 (none) | yt=541471 (production-run-11:05) | news=0 | gap=1 (LIVE, +20)
+     wiki: series/aston_martin/valkyrie/valkyrie.md [413B nodes=0 hp=1] 
+     generator: found=False nodes=0 file=None
+9. Aston Martin DB11 | total=45.0 | trend=0 (none) | yt=63147 (production-run-11:05) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+10. Aston Martin DB9 | total=45.0 | trend=0 (none) | yt=88964 (production-run-11:05) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+11. Bugatti Chiron | total=45.0 | trend=0 (none) | yt=965094 (recovered:priority-2026-05-11.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: series/bugatti/bugatti-chiron.md [497B nodes=0 hp=0] 
+     generator: found=True nodes=0 file=series/bugatti/bugatti-chiron.md
+12. Bugatti Divo | total=45.0 | trend=0 (none) | yt=459037 (recovered:priority-2026-08-07.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+13. Bugatti Veyron | total=45.0 | trend=0 (none) | yt=756942 (recovered:priority-2026-08-07.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: series/bugatti/bugatti-veyron.md [497B nodes=0 hp=0] 
+     generator: found=True nodes=0 file=series/bugatti/bugatti-veyron.md
+14. McLaren 570S | total=45.0 | trend=0 (none) | yt=227446 (recovered:priority-2026-09-26.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+15. McLaren 600LT | total=45.0 | trend=0 (none) | yt=162477 (recovered:priority-2026-11-22.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+16. Tesla Roadster | total=45.0 | trend=0 (none) | yt=1000000 (production-run-11:05) | news=0 | gap=1 (cache, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+
+=== UNVERIFIED YT — max possible score (YT assumed saturated 25, NOT verified) ===
+1. Aston Martin One-77 | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: - | gen_nodes=0
+2. Aston Martin Vantage | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: series/aston-martin/aston-martin-vantage.md [509B nodes=0 hp=0]; series/aston_martin/vantage/vantage.md [371B nodes=0 hp=0] | gen_nodes=0
+3. Bugatti Bolide | max=45.0 | trend=0 (none) | news=0 | gap=2 (LIVE, +20) | wiki: - | gen_nodes=0
+4. Bugatti Centodieci | max=45.0 | trend=0 (none) | news=0 | gap=2 (LIVE, +20) | wiki: series/bugatti/bugatti-centodieci.md [522B nodes=0 hp=0] | gen_nodes=0
+5. Bugatti Tourbillon | max=45.0 | trend=0 (none) | news=0 | gap=2 (LIVE, +20) | wiki: - | gen_nodes=0
+6. McLaren 675LT | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: - | gen_nodes=0
+7. McLaren Artura | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: - | gen_nodes=0
+8. McLaren F1 | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: - | gen_nodes=0
+
+=== POOL-WIDE SCRIPT-READY (generator reachable AND nodes>0) ===
+  McLaren 720S: gen_nodes=5 file=series/mclaren/mclaren-720s.md prod=None pages=[('series/mclaren/mclaren-720s.md', 10, 0)]
+  KTM X-Bow: gen_nodes=11 file=series/ktm/xbow-series.md prod=('2008', 'present') pages=[('series/ktm/xbow-series.md', 22, 52)]
+  count=2 of 126 candidates
+
+=== BRAND EXISTS (Wiki-gap advice check) ===
+  Aston Martin: brand_exists=True
+  Audi: brand_exists=True
+  BMW: brand_exists=True
+  Bugatti: brand_exists=True
+  Chevrolet: brand_exists=True
+  Dodge: brand_exists=False
+  Ferrari: brand_exists=True
+  Ford: brand_exists=True
+  Honda: brand_exists=True
+  KTM: brand_exists=False
+  Koenigsegg: brand_exists=False
+  Lamborghini: brand_exists=True
+  Mazda: brand_exists=True
+  McLaren: brand_exists=True
+  Mercedes: brand_exists=True
+  Nissan: brand_exists=True
+  Porsche: brand_exists=True
+  Range Rover: brand_exists=False
+  Tesla: brand_exists=True
+  Toyota: brand_exists=True
+
+=== CACHE COUNTS (shorts count only; has_views=True) ===
+  ford: 55
+  chevrolet: 31
+  dodge: 26
+  volkswagen: 16
+  audi: 10
+  volvo: 10
+  mazda: 8
+  jeep: 8
+  subaru: 8
+  scania: 6
+  land rover: 5
+  mack: 4
+  alfa romeo: 3
+  hummer: 2
+  gmc: 2
+  lexus: 2
+  tesla: 1
+  kia: 1
+  iveco: 0
+  rivian: 0
+  genesis: 0
+  infiniti: 0
+  cupra: 0
+
+=== LIVE COMPETITOR ===
+  bugatti: total=2 (k=1 m=1)
+  ferrari: total=6 (k=6 m=0)
+  mclaren: total=1 (k=0 m=1)
+  porsche: total=6 (k=5 m=1)
+  lamborghini: total=6 (k=4 m=2)
+  aston martin: total=1 (k=1 m=0)
+  maserati: total=1 (k=1 m=0)
+  bentley: total=1 (k=1 m=0)
+  rolls-royce: total=3 (k=1 m=2)
+  bmw: total=29 (k=21 m=8)
+  mercedes: total=34 (k=28 m=6)
+  nissan: total=25 (k=21 m=4)
+  toyota: total=48 (k=40 m=8)
+  honda: total=30 (k=24 m=6)
+
+=== RECENT UPLOADS (recency scope) ===
+  - Hyundai Sonata: A Luxury Sedan Born from the Stellar
+  - The Birth of the Motorcycle: 1867–1903
+  - The Strange Bicycle That Started It All | Bicycle Evolution

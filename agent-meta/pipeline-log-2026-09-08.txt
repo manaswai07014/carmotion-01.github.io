@@ -1,0 +1,140 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 4 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 4 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 96 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-08 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-08
+============================================================
+📰 news_to_website.py v3 — 2026-09-08
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • mitsubishi-reveals-new-pajero-suv-in-japan — Mitsubishi Reveals New Pajero SUV In Japan
+  ✓ 3 fresh articles queued
+
+Processing up to 17 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Oh look, it’s a new-old V10-engined Bristol Fighter! - ' → 'Oh look, it’s a new-old V10-engined Bristol Fighter!'
+  [ 2] Oh look, it’s a new-old V10-engined Bristol Fighter!
+       slug: oh-look-its-a-new-old-v10-engined-bristol-fighter | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (365 words < 800 min) — skipping
+       [Q3] title cleaned: 'Polestar’s Porsche Macan rival has just had its biggest' → 'Polestar’s Porsche Macan rival has just had its biggest'
+  [ 3] Polestar’s Porsche Macan rival has just had its biggest flaw fixed
+       slug: polestars-porsche-macan-rival-has-just-had-its-biggest-flaw-fixed | tags: Porsche
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (596 words < 800 min) — skipping
+  [ 4] Here's our first look—and drive—of the 2027 Range Rover Electric
+       slug: heres-our-first-lookand-driveof-the-2027-range-rover-electric | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] This is what a supercar was like a century ago
+       slug: this-is-what-a-supercar-was-like-a-century-ago | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Here are six of the worst ever retro car designs - Top ' → 'Here are six of the worst ever retro car designs'
+  [ 6] Here are six of the worst ever retro car designs
+       slug: here-are-six-of-the-worst-ever-retro-car-designs | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (509 words < 800 min) — skipping
+  [ 9] Question of the Day: Should Ford Keep or Kill Lincoln?
+       slug: question-of-the-day-should-ford-keep-or-kill-lincoln | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (488 words < 800 min) — skipping
+  [10] Luxury Flying Cars Coming Soon
+       slug: luxury-flying-cars-coming-soon | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (316 words < 800 min) — skipping
+  [11] Ford Aims High With 100K Target for First-Year Fathom Sales
+       slug: ford-aims-high-with-100k-target-for-first-year-fathom-sales | tags: Ford
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (550 words < 800 min) — skipping
+       [Q3] title cleaned: 'First Drive: The 2027 Corvette Stingray Is More Than En' → 'First Drive: The 2027 Corvette Stingray Is More Than En'
+  [12] First Drive: The 2027 Corvette Stingray Is More Than Enough ’Vette for
+       slug: first-drive-the-2027-corvette-stingray-is-more-than-enough-vette-for-m | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (453 words < 800 min) — skipping
+  [13] Teen Fleeing Police In Mustang Crashes Into Multimillion-Dollar Plane
+       slug: teen-fleeing-police-in-mustang-crashes-into-multimillion-dollar-plane | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] The Consequences Of Low Engine Oil From Mild To Severe
+       slug: the-consequences-of-low-engine-oil-from-mild-to-severe | tags: Electric
+       [body] ✓ 10 paragraphs fetched
+       [body] 873 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2250941/consequences-low-engine-oil... → https://www.jalopnik.com/2250941/consequences-low-engine-oil-mild-to-severe/
+  [download] ✓ the-consequences-of-low-engine-oil-from-mild-to-severe-1.jpg (543KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-consequences-of-low-engine-oil-from-mil...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-08-the-consequences-of-low-engine-oil-from-mild-to-severe.md
+  [15] A Nightmare Monza for Ferrari as Leclerc Crashes Out and Frustrated Ha
+       slug: a-nightmare-monza-for-ferrari-as-leclerc-crashes-out-and-frustrated-ha | tags: Ferrari
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (285 words < 800 min) — skipping
+  [16] Caltrans Announces 'Games Route Network' Improvement Project To Turn E
+       slug: caltrans-announces-games-route-network-improvement-project-to-turn-exi | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (430 words < 800 min) — skipping
+  [17] Scott McLaughlin Breaks Two-Year Winless Streak with Win in IndyCar Fi
+       slug: scott-mclaughlin-breaks-two-year-winless-streak-with-win-in-indycar-fi | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (260 words < 800 min) — skipping
+  [18] Hong Kong’s first Ferrari Luce spotted parked on a busy street
+       slug: hong-kongs-first-ferrari-luce-spotted-parked-on-a-busy-street | tags: Ferrari
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (167 words < 800 min) — skipping
+  [19] Jeep Wagoneer EREV Production Delayed By 6 Months: Report
+       slug: jeep-wagoneer-erev-production-delayed-by-6-months-report | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [20] Tesla's Cybercab Is Finally Here. So Is The Competition.
+       slug: teslas-cybercab-is-finally-here-so-is-the-competition | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-08 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 1 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-08
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

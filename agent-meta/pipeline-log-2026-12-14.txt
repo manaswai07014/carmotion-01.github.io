@@ -1,0 +1,161 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 7 articles
+[00:00] Error fetching Jalopnik (attempt 1/3): <urlopen error [Errno -5] No address associated with hostname>
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Error fetching Motor1 (attempt 1/3): <urlopen error [Errno -5] No address associated with hostname>
+[00:00] Retry 1/3 for Carscoops: <urlopen error [Errno -2] Name or service not known>
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 8 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 85 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-14 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-14
+============================================================
+📰 news_to_website.py v3 — 2026-12-14
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Revealed: BMW’s secret, one-off E39 M5 Touring project ' → 'Revealed: BMW’s secret, one-off E39 M5 Touring project'
+  [ 1] Revealed: BMW’s secret, one-off E39 M5 Touring project
+       slug: revealed-bmws-secret-one-off-e39-m5-touring-project | tags: BMW, Electric
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (484 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Mazda 6e - long-term review - Top Gear' → 'Mazda 6e - long-term review'
+  [ 2] Mazda 6e - long-term review
+       slug: mazda-6e-long-term-review | tags: Mazda, Electric, Reviews
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (626 words < 1000 min) — skipping
+       [Q3] title cleaned: 'BYD Ti 7 Review 2026 - Top Gear' → 'BYD Ti 7 Review 2026'
+  [ 3] BYD Ti 7 Review 2026
+       slug: byd-ti-7-review-2026 | tags: Electric, Reviews
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (990 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Does Subaru’s rugged new estate finally bring its old s' → 'Does Subaru’s rugged new estate finally bring its old s'
+  [ 4] Does Subaru’s rugged new estate finally bring its old school charm bac
+       slug: does-subarus-rugged-new-estate-finally-bring-its-old-school-charm-back | tags: Subaru
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (856 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The most hardcore Cupra Leon since the Sub8 of a decade' → 'The most hardcore Cupra Leon since the Sub8 of a decade'
+  [ 5] The most hardcore Cupra Leon since the Sub8 of a decade ago comes with
+       slug: the-most-hardcore-cupra-leon-since-the-sub8-of-a-decade-ago-comes-with | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (407 words < 1000 min) — skipping
+  [ 6] Car prices to tick up as AI data centers gobble up chips needed by aut
+       slug: car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-aut | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 7] The EV market isn't getting a fair shake in America
+       slug: the-ev-market-isnt-getting-a-fair-shake-in-america | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 8] After efficiency and performance, Lucid’s new platform focuses on cost
+       slug: after-efficiency-and-performance-lucids-new-platform-focuses-on-cost | tags: Lucid
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'The Maserati Tridente Is a Gorgeous V-8 Concept That Mi' → 'The Maserati Tridente Is a Gorgeous V-8 Concept That Mi'
+  [ 9] The Maserati Tridente Is a Gorgeous V-8 Concept That Might Save the Br
+       slug: the-maserati-tridente-is-a-gorgeous-v-8-concept-that-might-save-the-br | tags: Maserati
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (697 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The Maserati Quattroporte Could Come Back as a Crossove' → 'The Maserati Quattroporte Could Come Back as a Crossove'
+  [10] The Maserati Quattroporte Could Come Back as a Crossover
+       slug: the-maserati-quattroporte-could-come-back-as-a-crossover | tags: Maserati
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (397 words < 1000 min) — skipping
+  [11] The 2027 Rivian R2 more than lives up to the hype
+       slug: the-2027-rivian-r2-more-than-lives-up-to-the-hype | tags: Rivian
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [13] Porsche is not going to abandon its entry-level models
+       slug: porsche-is-not-going-to-abandon-its-entry-level-models | tags: Porsche, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (187 words < 1000 min) — skipping
+  [14] Parking Barnacles Are Legally Questionable And Rather Terrifying To Be
+       slug: parking-barnacles-are-legally-questionable-and-rather-terrifying-to-be | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (741 words < 1000 min) — skipping
+  [15] The Ultimate Crate Engine for Your Porsche 911 Revs to 11,000 RPM
+       slug: the-ultimate-crate-engine-for-your-porsche-911-revs-to-11000-rpm | tags: Porsche, Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (424 words < 1000 min) — skipping
+  [16] Northern Exposure: To the Arctic Circle by Ford Ranger Raptor
+       slug: northern-exposure-to-the-arctic-circle-by-ford-ranger-raptor | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (195 words < 1000 min) — skipping
+  [17] Editor’s Letter: Jonathon Ramsey's Epic Road Trip, and a Preview of Th
+       slug: editors-letter-jonathon-ramseys-epic-road-trip-and-a-preview-of-this-y | tags: Electric, Reviews
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (219 words < 1000 min) — skipping
+  [18] What to Bring on an Adventure Drive
+       slug: what-to-bring-on-an-adventure-drive | tags: Industry
+       [body] ✓ 26 paragraphs fetched
+       [body] 1327 words (≥1000 ✓)
+  [decoder] https://www.caranddriver.com/features/a74667766/what-to-brin... → https://www.caranddriver.com/features/a74667766/what-to-bring-on-an-adventure-drive/
+  [download] ✓ what-to-bring-on-an-adventure-drive-1.jpg (843KB) via og:image
+  [download] ✓ what-to-bring-on-an-adventure-drive-2.jpg (843KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9818 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-14-what-to-bring-on-an-adventure-drive.md
+  [19] Chinese SUV Li Auto L8 made a German car journalist cry during a revie
+       slug: chinese-suv-li-auto-l8-made-a-german-car-journalist-cry-during-a-revie | tags: Electric, Reviews
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (222 words < 1000 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 1000 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-14 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-14 00:03 HKT
+   post : what-to-bring-on-an-adventure-drive
+   url  : https://carmotion-daily.pages.dev/news/2026/12/14/what-to-bring-on-an-adventure-drive/
+   sha  : 4ba1ff20
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 4ba1ff20 (deployment 51d10c00 queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment build/failure
+❌ CF Pages deployment did not succeed: build/failure
+⚠️ Step 4/4: Verify live site serves today's post (+ self-heal deploy) exited with code 1
+
+============================================================
+📋 Pipeline Summary — 2026-12-14
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ❌ STALE
+  LLM rephrased: 1
+  LLM fallback: 0
+  LLM disabled: False

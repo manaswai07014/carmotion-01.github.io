@@ -1,0 +1,817 @@
+{
+  "news_items_parsed": 20,
+  "trend_all_keywords": {
+    "Mercedes AMG": 74,
+    "BMW M3": 62,
+    "Tesla Model 3": 34,
+    "Toyota Supra": 29,
+    "GR Supra": 29,
+    "Porsche 911": 28,
+    "Nissan GT-R": 24,
+    "Honda NSX": 22,
+    "hypercar": 22,
+    "Lamborghini": 20,
+    "Ferrari": 0,
+    "Mazda RX-7": 0,
+    "GTR R35": 0,
+    "JDM": 0,
+    "drift car": 0,
+    "electric supercar": 0
+  },
+  "live_competitor": {
+    "bugatti": {
+      "total": 2,
+      "k": 1,
+      "m": 1
+    },
+    "ferrari": {
+      "total": 6,
+      "k": 6,
+      "m": 0
+    },
+    "mclaren": {
+      "total": 1,
+      "k": 0,
+      "m": 1
+    },
+    "porsche": {
+      "total": 6,
+      "k": 5,
+      "m": 1
+    },
+    "lamborghini": {
+      "total": 6,
+      "k": 4,
+      "m": 2
+    },
+    "aston martin": {
+      "total": 1,
+      "k": 1,
+      "m": 0
+    },
+    "maserati": {
+      "total": 1,
+      "k": 1,
+      "m": 0
+    },
+    "bentley": {
+      "total": 1,
+      "k": 1,
+      "m": 0
+    },
+    "rolls-royce": {
+      "total": 3,
+      "k": 1,
+      "m": 2
+    },
+    "bmw": {
+      "total": 29,
+      "k": 21,
+      "m": 8
+    },
+    "mercedes": {
+      "total": 34,
+      "k": 28,
+      "m": 6
+    },
+    "nissan": {
+      "total": 25,
+      "k": 21,
+      "m": 4
+    },
+    "toyota": {
+      "total": 48,
+      "k": 40,
+      "m": 8
+    },
+    "honda": {
+      "total": 30,
+      "k": 24,
+      "m": 6
+    }
+  },
+  "cache_counts": {
+    "audi": 10,
+    "tesla": 1,
+    "ford": 55,
+    "mazda": 8,
+    "volkswagen": 16,
+    "dodge": 26,
+    "chevrolet": 31,
+    "jeep": 8,
+    "subaru": 8,
+    "volvo": 10,
+    "scania": 6,
+    "land rover": 5,
+    "hummer": 2,
+    "gmc": 2,
+    "iveco": 0,
+    "mack": 4,
+    "rivian": 0,
+    "lexus": 2,
+    "genesis": 0,
+    "infiniti": 0,
+    "kia": 1,
+    "cupra": 0,
+    "alfa romeo": 3
+  },
+  "cache_total_videos": 907,
+  "cache_has_views": false,
+  "recent_upload_titles": [
+    "Pontiac Record Holders",
+    "The Birth of the Motorcycle: 1867–1903",
+    "The Strange Bicycle That Started It All | Bicycle Evolution"
+  ],
+  "verified_top16": [
+    {
+      "brand": "BMW",
+      "model": "M3",
+      "verified_total": 63.7,
+      "max_total": 63.7,
+      "trend": 62,
+      "trend_src": "model:BMW M3",
+      "yt": 1000000,
+      "yt_src": "production-run-11:01",
+      "news_hits": 2,
+      "news_titles": [
+        "#2 [Evo-GN] Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo",
+        "#5 [Carscoops] Is BMW Actively Working On An Electric M3 CS For 2028?"
+      ],
+      "gap": 29,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Mercedes",
+      "model": "AMG GT",
+      "verified_total": 53.9,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": 1000000,
+      "yt_src": "production-run-11:01",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Mercedes",
+      "model": "C63 AMG",
+      "verified_total": 53.9,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": 790111,
+      "yt_src": "production-run-11:01",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Mercedes",
+      "model": "E63 AMG",
+      "verified_total": 53.9,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": 1000000,
+      "yt_src": "production-run-11:01",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Mercedes",
+      "model": "SLS AMG",
+      "verified_total": 53.9,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": 270556,
+      "yt_src": "production-run-11:01",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model S",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 1000000,
+      "yt_src": "recovered:priority-2026-05-09.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "cache",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/tesla"
+      ],
+      "pages": [
+        {
+          "file": "series/tesla/tesla-models.md",
+          "bytes": 10132,
+          "nodes": 18,
+          "hp": 56,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/tesla/tesla-models.md"
+    },
+    {
+      "brand": "McLaren",
+      "model": "720S",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 686990,
+      "yt_src": "recovered:priority-2026-12-07.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/mclaren"
+      ],
+      "pages": [
+        {
+          "file": "series/mclaren/mclaren-720s.md",
+          "bytes": 3347,
+          "nodes": 10,
+          "hp": 0,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 5,
+      "gen_prod": null,
+      "gen_file": "series/mclaren/mclaren-720s.md"
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Chiron",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 965094,
+      "yt_src": "recovered:priority-2026-05-11.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/bugatti"
+      ],
+      "pages": [
+        {
+          "file": "series/bugatti/bugatti-chiron.md",
+          "bytes": 497,
+          "nodes": 0,
+          "hp": 0,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/bugatti/bugatti-chiron.md"
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Divo",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 459037,
+      "yt_src": "recovered:priority-2026-08-07.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/bugatti"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Veyron",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 756942,
+      "yt_src": "recovered:priority-2026-08-07.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/bugatti"
+      ],
+      "pages": [
+        {
+          "file": "series/bugatti/bugatti-veyron.md",
+          "bytes": 497,
+          "nodes": 0,
+          "hp": 0,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/bugatti/bugatti-veyron.md"
+    },
+    {
+      "brand": "McLaren",
+      "model": "570S",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 227446,
+      "yt_src": "recovered:priority-2026-09-26.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/mclaren"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "McLaren",
+      "model": "600LT",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 162477,
+      "yt_src": "recovered:priority-2026-11-22.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/mclaren"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Tesla",
+      "model": "Roadster",
+      "verified_total": 45.0,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": 1000000,
+      "yt_src": "recovered:priority-2026-10-23.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "cache",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/tesla"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "verified_total": 44.8,
+      "max_total": 44.8,
+      "trend": 28,
+      "trend_src": "model:Porsche 911",
+      "yt": 1000000,
+      "yt_src": "recovered:priority-2026-05-09.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue": 10,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/porsche"
+      ],
+      "pages": [
+        {
+          "file": "series/porsche/911/911.md",
+          "bytes": 1786,
+          "nodes": 4,
+          "hp": 2,
+          "prod": null
+        }
+      ],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Aventador",
+      "verified_total": 42.0,
+      "max_total": 42.0,
+      "trend": 20,
+      "trend_src": "brand:Lamborghini",
+      "yt": 1000000,
+      "yt_src": "recovered:priority-2026-09-27.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue": 10,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/lamborghini"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Diablo",
+      "verified_total": 42.0,
+      "max_total": 42.0,
+      "trend": 20,
+      "trend_src": "brand:Lamborghini",
+      "yt": 870117,
+      "yt_src": "recovered:priority-2026-11-13.md",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue": 10,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/lamborghini"
+      ],
+      "pages": [
+        {
+          "file": "series/lamborghini/diablo/diablo.md",
+          "bytes": 403,
+          "nodes": 0,
+          "hp": 0,
+          "prod": null
+        }
+      ],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    }
+  ],
+  "unverified_top8": [
+    {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "verified_total": null,
+      "max_total": 56.9,
+      "trend": 34,
+      "trend_src": "model:Tesla Model 3",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "cache",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/tesla"
+      ],
+      "pages": [],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/tesla/tesla-models.md"
+    },
+    {
+      "brand": "Mercedes",
+      "model": "AMG A45",
+      "verified_total": null,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Mercedes",
+      "model": "AMG One",
+      "verified_total": null,
+      "max_total": 53.9,
+      "trend": 74,
+      "trend_src": "model:Mercedes AMG",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 34,
+      "gap_src": "LIVE",
+      "blue": 3,
+      "recency": 0,
+      "wiki_dirs": [],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model X",
+      "verified_total": null,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "cache",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/tesla"
+      ],
+      "pages": [
+        {
+          "file": "series/tesla/tesla-models.md",
+          "bytes": 10132,
+          "nodes": 18,
+          "hp": 56,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/tesla/tesla-models.md"
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y",
+      "verified_total": null,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "cache",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/tesla"
+      ],
+      "pages": [
+        {
+          "file": "series/tesla/tesla-models.md",
+          "bytes": 10132,
+          "nodes": 18,
+          "hp": 56,
+          "prod": null
+        }
+      ],
+      "gen_found": true,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": "series/tesla/tesla-models.md"
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DBS",
+      "verified_total": null,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/aston-martin",
+        "series/aston_martin"
+      ],
+      "pages": [
+        {
+          "file": "series/aston-martin/aston-martin-dbs.md",
+          "bytes": 2219,
+          "nodes": 6,
+          "hp": 0,
+          "prod": null
+        },
+        {
+          "file": "series/aston_martin/dbs_superleggera/dbs_superleggera.md",
+          "bytes": 431,
+          "nodes": 0,
+          "hp": 1,
+          "prod": null
+        }
+      ],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "Valkyrie",
+      "verified_total": null,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/aston-martin",
+        "series/aston_martin"
+      ],
+      "pages": [
+        {
+          "file": "series/aston_martin/valkyrie/valkyrie.md",
+          "bytes": 413,
+          "nodes": 0,
+          "hp": 1,
+          "prod": null
+        }
+      ],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    },
+    {
+      "brand": "Aston Martin",
+      "model": "DB11",
+      "verified_total": null,
+      "max_total": 45.0,
+      "trend": 0,
+      "trend_src": "none",
+      "yt": null,
+      "yt_src": "unverified(quota-429)",
+      "news_hits": 0,
+      "news_titles": [],
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue": 20,
+      "recency": 0,
+      "wiki_dirs": [
+        "series/aston-martin",
+        "series/aston_martin"
+      ],
+      "pages": [],
+      "gen_found": false,
+      "gen_nodes": 0,
+      "gen_prod": null,
+      "gen_file": null
+    }
+  ],
+  "script_ready_pool": [
+    {
+      "brand": "McLaren",
+      "model": "720S",
+      "nodes": 5,
+      "file": "series/mclaren/mclaren-720s.md",
+      "prod": null,
+      "pages": [
+        {
+          "file": "series/mclaren/mclaren-720s.md",
+          "hp": 0,
+          "nodes": 10
+        }
+      ]
+    },
+    {
+      "brand": "KTM",
+      "model": "X-Bow",
+      "nodes": 11,
+      "file": "series/ktm/xbow-series.md",
+      "prod": [
+        "2008",
+        "present"
+      ],
+      "pages": [
+        {
+          "file": "series/ktm/xbow-series.md",
+          "hp": 52,
+          "nodes": 22
+        }
+      ]
+    }
+  ]
+}

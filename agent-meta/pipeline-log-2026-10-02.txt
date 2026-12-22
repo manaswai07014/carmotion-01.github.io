@@ -1,0 +1,203 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 4 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 104 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-02 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-02
+============================================================
+📰 news_to_website.py v3 — 2026-10-02
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 21 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] The 2027 Jeep Cherokee Trailhawk Is a Hybrid SUV With Serious Off-Road
+       slug: the-2027-jeep-cherokee-trailhawk-is-a-hybrid-suv-with-serious-off-road | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (342 words < 800 min) — skipping
+  [ 2] 7 Facts About The Iso Grifo, The Other Other American-V8-Powered Itali
+       slug: 7-facts-about-the-iso-grifo-the-other-other-american-v8-powered-italia | tags: Industry
+       [body] ✓ 28 paragraphs fetched
+       [body] 1831 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2271896/facts-about-iso-grifo-ameri... → https://www.jalopnik.com/2271896/facts-about-iso-grifo-american-v8-powered-italian-exotic-sports-car/
+  [download] ✓ 7-facts-about-the-iso-grifo-the-other-other-american-v8-powered-italia-1.jpg (322KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-facts-about-the-iso-grifo-the-other-other...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-02-7-facts-about-the-iso-grifo-the-other-other-american-v8-powered-italia.md
+       [Q3] title cleaned: 'Aston Martin's New DBX GT Is the Aston SUV More Rich Pe' → 'Aston Martin's New DBX GT Is the Aston SUV More Rich Pe'
+  [ 3] Aston Martin's New DBX GT Is the Aston SUV More Rich People Should Buy
+       slug: aston-martins-new-dbx-gt-is-the-aston-suv-more-rich-people-should-buy | tags: Aston Martin
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (706 words < 800 min) — skipping
+  [ 4] View Exterior Photos of the 2027 Aston Martin DBX GT
+       slug: view-exterior-photos-of-the-2027-aston-martin-dbx-gt | tags: Aston Martin
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (240 words < 800 min) — skipping
+  [ 5] 2027 Aston Martin DBX GT Is a More Elegant Spin on the Super SUV
+       slug: 2027-aston-martin-dbx-gt-is-a-more-elegant-spin-on-the-super-suv | tags: Aston Martin
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (752 words < 800 min) — skipping
+  [ 6] View Interior Photos of the 2027 Aston Martin DBX GT
+       slug: view-interior-photos-of-the-2027-aston-martin-dbx-gt | tags: Aston Martin
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (190 words < 800 min) — skipping
+  [ 7] The Aston Martin DBX GT Turns Up the Luxury
+       slug: the-aston-martin-dbx-gt-turns-up-the-luxury | tags: Aston Martin
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (483 words < 800 min) — skipping
+  [ 8] Mercedes Won't Be Banned In America: Senator
+       slug: mercedes-wont-be-banned-in-america-senator | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Ford’s $30,000 Fathom EV Pickup Could Be Facing a Delay' → 'Ford’s $30,000 Fathom EV Pickup Could Be Facing a Delay'
+  [ 9] Ford’s $30,000 Fathom EV Pickup Could Be Facing a Delay
+       slug: fords-30000-fathom-ev-pickup-could-be-facing-a-delay | tags: Ford, Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (536 words < 800 min) — skipping
+  [10] View Interior Photos of the 2026 Audi Q3
+       slug: view-interior-photos-of-the-2026-audi-q3 | tags: Audi
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (41 words < 800 min) — skipping
+  [11] View Exterior Photos of the 2026 Audi Q3
+       slug: view-exterior-photos-of-the-2026-audi-q3 | tags: Audi
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (41 words < 800 min) — skipping
+  [12] Farley to China: Come in Slow, We're Watching You
+       slug: farley-to-china-come-in-slow-were-watching-you | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (665 words < 800 min) — skipping
+  [13] Ford CEO Thinks Its 'Too Late' For Europe To Take On Chinese Automaker
+       slug: ford-ceo-thinks-its-too-late-for-europe-to-take-on-chinese-automakers | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] BMW Nazca: The V12-Powered Carbon Fiber Supercar BMW Almost Built
+       slug: bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built | tags: BMW
+       [body] ✓ 28 paragraphs fetched
+       [body] 1155 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/bmw-nazca-t... → https://www.thetruthaboutcars.com/cars/news-blog/bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built-451365
+  [download] ✓ bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built-1.jpg (120KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x236 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/30/15121/bmw-nazca-the-v1...)
+  [download] ✓ bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built-2.jpg (49KB) via picture
+  [download] ✓ bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built-3.jpg (57KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/29/09591/mercedes-amg-e53...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/17/09141/post.jpg?size=16...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/14/15191/2026-genesis-g70...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/10/10261/rugged-2026-hond...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/10391/post.jpg?size=16...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/19/09151/we-slept-on-the-...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/08/18021/theres-now-a-nat...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/07531/ford-unleashes-n...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/22/17411/media-notices-la...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08491/can-a-supercharg...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/16/18521/qotd-did-wealthy...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/15121/modular-electric...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/11166/junkyard-find-19...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/31/15531/time-speed.jpg?s...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/31/17291/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/22/10101/can-you-install-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/17/10081/stellantis-jumpi...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/12/14241/what-kinds-of-ca...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/27/15491/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/23/01291/vw-slashes-its-m...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/21/09491/the-1988-ford-th...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/29/10211/gm-pockets-20b-a...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/25/14057/question-of-the-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-02-bmw-nazca-the-v12-powered-carbon-fiber-supercar-bmw-almost-built.md
+  [15] 14,000-Mile 1970 AMC AMX For Sale Is Perfect For Muscle Car Fans Headi
+       slug: 14000-mile-1970-amc-amx-for-sale-is-perfect-for-muscle-car-fans-headin | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (749 words < 800 min) — skipping
+  [16] You Won't Be Able To Buy A Rivian R2 With Lidar This Year After All
+       slug: you-wont-be-able-to-buy-a-rivian-r2-with-lidar-this-year-after-all | tags: Rivian
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] Nissan Wants Hybrids To Be Its Primary Powertrain By 2030
+       slug: nissan-wants-hybrids-to-be-its-primary-powertrain-by-2030 | tags: Nissan
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [18] How Geely's New Battery Handles A Megawatt Of Charging Power Without C
+       slug: how-geelys-new-battery-handles-a-megawatt-of-charging-power-without-cr | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-02 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-02
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

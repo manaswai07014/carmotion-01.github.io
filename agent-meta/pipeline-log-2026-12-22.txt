@@ -1,0 +1,259 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] Retry 1/3 for CarAndDriver: <urlopen error [Errno -2] Name or service not known>
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 7 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] Retry 1/3 for MotorTrend: <urlopen error [Errno 101] Network is unreachable>
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:02] Translated 20 titles via llm_client (NVIDIA primary)
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 99 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-22 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-22
+============================================================
+📰 news_to_website.py v3 — 2026-12-22
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • weve-driven-porsches-new-electric-boxster-on-road-and-track-and-its-ev — We've driven Porsche's new electric Boxster on road and trac
+     • after-years-of-big-promises-faraday-future-is-putting-its-car-business — After Years of Big Promises, Faraday Future Is Putting Its C
+  ✓ 3 fresh articles queued
+
+Processing up to 17 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Behold, the mighty Condor T: a luxury, *armoured* seven' → 'Behold, the mighty Condor T: a luxury, *armoured* seven'
+  [ 2] Behold, the mighty Condor T: a luxury, *armoured* seven-tonne pick-up 
+       slug: behold-the-mighty-condor-t-a-luxury-armoured-seven-tonne-pick-up-truck | tags: Electric
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (521 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Sacrilege or saviour? Jaguar has given the old E-Type a' → 'Sacrilege or saviour? Jaguar has given the old E-Type a'
+  [ 4] Sacrilege or saviour? Jaguar has given the old E-Type a new ‘Handling 
+       slug: sacrilege-or-saviour-jaguar-has-given-the-old-e-type-a-new-handling-ki | tags: Jaguar
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (389 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The ‘S24R’ is a 400bhp air-cooled flat-six crate engine' → 'The ‘S24R’ is a 400bhp air-cooled flat-six crate engine'
+  [ 5] The ‘S24R’ is a 400bhp air-cooled flat-six crate engine that revs to 1
+       slug: the-s24r-is-a-400bhp-air-cooled-flat-six-crate-engine-that-revs-to-110 | tags: Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (333 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Far Flung: The Top 10 EVs We’ve Tested With the Longest' → 'Far Flung: The Top 10 EVs We’ve Tested With the Longest'
+  [ 6] Far Flung: The Top 10 EVs We’ve Tested With the Longest Real-World Ran
+       slug: far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range | tags: Electric
+       [body] ✓ 32 paragraphs fetched
+       [body] 1859 words (≥1000 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiekFVX3lxTFBuTWY1MEo... → https://www.motortrend.com/features/evs-with-the-best-real-world-range
+  [download] ✓ far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range-1.jpg (215KB) via og:image
+  [download] ✓ far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range-2.jpg (215KB) via twitter:image
+  [LLM] model=z-ai/glm-5.3-flash timeout=240s
+  [LLM] thinking-off returned empty content — retrying plain (max_tokens=8000)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-22-far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range.md
+       [Q3] title cleaned: 'BYD’s first five-minute flash chargers are being rolled' → 'BYD’s first five-minute flash chargers are being rolled'
+  [ 7] BYD’s first five-minute flash chargers are being rolled out in Manches
+       slug: byds-first-five-minute-flash-chargers-are-being-rolled-out-in-manchest | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (375 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Ge' → 'Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Ge'
+  [ 8] Audi Is Getting a U.S.-Built Body-on-Frame SUV + New Georgia Factory
+       slug: audi-is-getting-a-us-built-body-on-frame-suv-new-georgia-factory | tags: Audi
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (476 words < 1000 min) — skipping
+  [ 9] Caution: That typeface could be hazardous to your driving
+       slug: caution-that-typeface-could-be-hazardous-to-your-driving | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'Here are 36 cars TG TV host Gordon Ramsay has owned - T' → 'Here are 36 cars TG TV host Gordon Ramsay has owned'
+  [11] Here are 36 cars TG TV host Gordon Ramsay has owned
+       slug: here-are-36-cars-tg-tv-host-gordon-ramsay-has-owned | tags: Industry
+       [body] ✓ 37 paragraphs fetched
+       [body] 3159 words (≥1000 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMikwFBVV95cUxNSkJyd1J... → https://www.topgear.com/car-news/list/here-are-36-cars-tg-tv-host-gordon-ramsay-has-owned
+  [download] ✓ here-are-36-cars-tg-tv-host-gordon-ramsay-has-owned-1.jpg (242KB) via og:image
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/12/21%20-%2...)
+  [filter] skipped small image 424x239 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/1%20-%20Aston%20Martin%20DB7...)
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/2%20-%20Aston%20Martin%20DBS...)
+  [filter] skipped small image 424x239 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/3%20-%20Aston%20Martin%20DBS...)
+  [filter] skipped small image 424x238 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/4%20-%20Aston%20Martin%20Val...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/5%20-%20Aston%20Martin%20Val...)
+  [filter] skipped small image 424x238 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/6%20-%20Aston%20Martin%20Val...)
+  [filter] skipped small image 424x239 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/7%20-%20Audi%20RS6%20GT%20co...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/8%20-%20BAC%20Mono%20copy_0....)
+  [filter] skipped small image 424x238 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/9%20-%20Bentley%20Continenta...)
+  [filter] skipped small image 424x239 (25KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/10%20-%20Ferrari%20F430.jpg?...)
+  [filter] skipped small image 424x239 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/11%20-%20Ferrari%20488%20Spi...)
+  [filter] skipped small image 424x238 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/12%20-%20Ferrari%20550%20Mar...)
+  [filter] skipped small image 424x238 (34KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/13%20-%20Ferrari%20575%20Sup...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/14%20-%20Ferrari%20612%20Sca...)
+  [filter] skipped small image 424x238 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/15%20-%20Ferrari%20F12tdf%20...)
+  [filter] skipped small image 424x238 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/16%20-%20Ferrari%20812%20Sup...)
+  [filter] skipped small image 424x239 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/17%20-%20Ferrari%20812%20Com...)
+  [filter] skipped small image 424x238 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/18%20-%20Ferrari%20Californi...)
+  [filter] skipped small image 424x239 (25KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/19%20-%20Ferrari%20Purosangu...)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/20%20-%20Ferrari%20F355%20GT...)
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/21%20-%20Ferrari%20LaFerrari...)
+  [filter] skipped small image 424x239 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/22%20-%20Ferrari%20LaFerrari...)
+  [filter] skipped small image 424x239 (27KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/23%20-%20Ferrari%20Monza%20S...)
+  [filter] skipped small image 424x239 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/24%20-%20Ferrari%20Daytona%2...)
+  [filter] skipped small image 424x239 (25KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/25%20-%20Ferrari%20F40.jpg?w...)
+  [filter] skipped small image 424x239 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/26%20-%20Fiat%20Strada%20cop...)
+  [filter] skipped small image 424x239 (31KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/27%20-%20Ford%20GT%20copy.jp...)
+  [filter] skipped small image 424x239 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/28%20-%20Land%20Rover%20Defe...)
+  [filter] skipped small image 424x238 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/29%20-%20McLaren%20675LT%20S...)
+  [filter] skipped small image 424x239 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/30%20-%20McLaren%20Senna%20c...)
+  [filter] skipped small image 424x238 (29KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/31%20-%20Mercedes-Benz%20M-C...)
+  [filter] skipped small image 424x239 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/32%20-%20Porsche%20911%20GT2...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/33%20-%20Porsche%20911%20GT3...)
+  [filter] skipped small image 424x239 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/34%20-%20Porsche%20911%20GT3...)
+  [filter] skipped small image 424x239 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/35%20-%20Porsche%20918%20Spy...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/12/36%20-%20Range%20Rover%20Spo...)
+  [filter] skipped small image 405x228 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/12/0%20Audi...)
+  [filter] skipped small image 405x228 (25KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/12/3%20-%20...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/12/0%20Head...)
+  [filter] skipped small image 405x228 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/12/5.%20McL...)
+  [filter] skipped small image 405x228 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/Jeep%20C...)
+  [filter] skipped small image 405x228 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [LLM] model=z-ai/glm-5.3-flash timeout=240s
+  [LLM] thinking-off returned empty content — retrying plain (max_tokens=8000)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-22-here-are-36-cars-tg-tv-host-gordon-ramsay-has-owned.md
+  [12] Nissan Leaf Loses Its Entry-Level (And Longest-Range) Trim For 2027, N
+       slug: nissan-leaf-loses-its-entry-level-and-longest-range-trim-for-2027-now- | tags: Nissan, Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (461 words < 1000 min) — skipping
+  [13] You Might Be Able To Deduct Turnpike Tolls On Your Taxes, Here's Why
+       slug: you-might-be-able-to-deduct-turnpike-tolls-on-your-taxes-heres-why | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (690 words < 1000 min) — skipping
+  [14] Jaguar Introduces Special Handling Kit For The Iconic E-Type
+       slug: jaguar-introduces-special-handling-kit-for-the-iconic-e-type | tags: Jaguar
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (356 words < 1000 min) — skipping
+  [15] The Best Time Of The Year To Buy A New Car Is Right After Christmas
+       slug: the-best-time-of-the-year-to-buy-a-new-car-is-right-after-christmas | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (782 words < 1000 min) — skipping
+  [16] How Expensive Is It To Replace A Honda CR-V Hybrid Battery?
+       slug: how-expensive-is-it-to-replace-a-honda-cr-v-hybrid-battery | tags: Honda, Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (746 words < 1000 min) — skipping
+  [17] Why Aren't More EVs Using Hub Motors?
+       slug: why-arent-more-evs-using-hub-motors | tags: Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (638 words < 1000 min) — skipping
+  [18] This May Be Slowest Pony Car Ever Produced
+       slug: this-may-be-slowest-pony-car-ever-produced | tags: Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (514 words < 1000 min) — skipping
+  [19] Dirtfish Rally School Adds a California Pop-Up Location
+       slug: dirtfish-rally-school-adds-a-california-pop-up-location | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (976 words < 1000 min) — skipping
+  [20] Two Stories, A Full Bath, And Fully Furnished: The Largest Hummer Ever
+       slug: two-stories-a-full-bath-and-fully-furnished-the-largest-hummer-ever-ma | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (564 words < 1000 min) — skipping
+
+  ℹ 15 article(s) skipped (body < 1000 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-22 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 2 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-22 00:10 HKT
+   post : far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range
+   url  : https://carmotion-daily.pages.dev/news/2026/12/22/far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range/
+   sha  : 3bcf3a05
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 3bcf3a05 (deployment 2fc5150c queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/22/far-flung-the-top-10-evs-weve-tested-with-the-longest-real-world-range/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-22
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

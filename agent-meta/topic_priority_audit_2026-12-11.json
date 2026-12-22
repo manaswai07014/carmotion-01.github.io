@@ -1,0 +1,1319 @@
+{
+ "date": "2026-12-11",
+ "trend_rss_v3": {},
+ "trend_report_mtime": 1796944950.7358685,
+ "trend_pytrends_parsed": {},
+ "trend_data_source_section": "- **Google Trends API (live)**\n- Region: US | Timeframe: 7 days | Category: Autos & Vehicles\n- RSS Window: 24h | Velocity: today vs 7-day avg",
+ "news_item_count": 20,
+ "news_titles": [
+  {
+   "n": 1,
+   "source": "RoadandTrack",
+   "title": "Rolls-Royce Spent 26 Months Developing a Hand-Brushed Aluminum Hood and Roof for This Spectre"
+  },
+  {
+   "n": 2,
+   "source": "TTAC",
+   "title": "Mazda Updates CX-50 Hybrid, Lowers Price on Turbo Models"
+  },
+  {
+   "n": 3,
+   "source": "TTAC",
+   "title": "I Abandoned My R34 GT-R for Four Years — Here’s What Happened"
+  },
+  {
+   "n": 4,
+   "source": "InsideEVs",
+   "title": "The Rivian R2 Will Finally Get Lidar In The First Half Of 2027"
+  },
+  {
+   "n": 5,
+   "source": "InsideEVs",
+   "title": "Rivian's AI Assistant Will Order Starbucks For You"
+  },
+  {
+   "n": 6,
+   "source": "TTAC",
+   "title": "Shelby's 2027 Super Snake Packs 850 HP, Starts at $192,885"
+  },
+  {
+   "n": 7,
+   "source": "InsideEVs",
+   "title": "Your EV Says It Has 27% Left. But How Does It Know?"
+  },
+  {
+   "n": 8,
+   "source": "InsideEVs",
+   "title": "Things Are Getting Really Bleak At Stellantis"
+  },
+  {
+   "n": 9,
+   "source": "TheDrive",
+   "title": "This Dodge Challenger Thinks It’s a TRX. Watch it Jump 70 Feet—and Stick the Landing"
+  },
+  {
+   "n": 10,
+   "source": "TTAC",
+   "title": "Tesla Model S Plaid — The Ultimate Electric Super Sedan?"
+  },
+  {
+   "n": 11,
+   "source": "TTAC",
+   "title": "Lucid Gravity Hypermiles 623 Miles on One Charge"
+  },
+  {
+   "n": 12,
+   "source": "InsideEVs",
+   "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning"
+  },
+  {
+   "n": 13,
+   "source": "InsideEVs",
+   "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides"
+  },
+  {
+   "n": 14,
+   "source": "TheDrive",
+   "title": "2027 Kia Seltos Quick Review: Weird, Competent, and Boring All at Once"
+  },
+  {
+   "n": 15,
+   "source": "TheDrive",
+   "title": "The Dodge Neon SRT-4 Is a Collector Car Now. Hagerty Says Buy One"
+  },
+  {
+   "n": 16,
+   "source": "Evo-GN",
+   "title": "Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo"
+  },
+  {
+   "n": 17,
+   "source": "TopGear",
+   "title": "Revealed: BMW’s secret, one-off E39 M5 Touring project - Top Gear"
+  },
+  {
+   "n": 18,
+   "source": "MotorTrend",
+   "title": "Our Best Look Yet at the Lucid Cosmos SUV Before Its Debut Next Year - MotorTrend"
+  },
+  {
+   "n": 19,
+   "source": "TopGear",
+   "title": "Fake gearshifts, fake 6cyl noise: meet the 671bhp electric Mercedes-AMG C53 - Top Gear"
+  },
+  {
+   "n": 20,
+   "source": "Evo-GN",
+   "title": "Does Subaru’s rugged new estate finally bring its old school charm back? - Evo"
+  }
+ ],
+ "competitor_live": {
+  "bugatti": {
+   "kizzombie": 1,
+   "motomorfosis": 1,
+   "total": 2
+  },
+  "ferrari": {
+   "kizzombie": 6,
+   "motomorfosis": 0,
+   "total": 6
+  },
+  "mclaren": {
+   "kizzombie": 0,
+   "motomorfosis": 1,
+   "total": 1
+  },
+  "porsche": {
+   "kizzombie": 5,
+   "motomorfosis": 1,
+   "total": 6
+  },
+  "lamborghini": {
+   "kizzombie": 4,
+   "motomorfosis": 2,
+   "total": 6
+  },
+  "aston martin": {
+   "kizzombie": 1,
+   "motomorfosis": 0,
+   "total": 1
+  },
+  "maserati": {
+   "kizzombie": 1,
+   "motomorfosis": 0,
+   "total": 1
+  },
+  "bentley": {
+   "kizzombie": 1,
+   "motomorfosis": 0,
+   "total": 1
+  },
+  "rolls-royce": {
+   "kizzombie": 1,
+   "motomorfosis": 2,
+   "total": 3
+  },
+  "bmw": {
+   "kizzombie": 21,
+   "motomorfosis": 8,
+   "total": 29
+  },
+  "mercedes": {
+   "kizzombie": 28,
+   "motomorfosis": 6,
+   "total": 34
+  },
+  "nissan": {
+   "kizzombie": 21,
+   "motomorfosis": 4,
+   "total": 25
+  },
+  "toyota": {
+   "kizzombie": 40,
+   "motomorfosis": 8,
+   "total": 48
+  },
+  "honda": {
+   "kizzombie": 24,
+   "motomorfosis": 6,
+   "total": 30
+  }
+ },
+ "competitor_cache_counts": {
+  "ford": 56,
+  "chevrolet": 31,
+  "dodge": 26,
+  "nissan": 28,
+  "ferrari": 10,
+  "mercedes": 42,
+  "bmw": 31,
+  "toyota": 54,
+  "porsche": 6,
+  "tesla": 1,
+  "volkswagen": 16,
+  "audi": 10,
+  "lamborghini": 9,
+  "honda": 33,
+  "subaru": 8,
+  "mazda": 8,
+  "bugatti": 3,
+  "maserati": 1,
+  "pagani": 1,
+  "koenigsegg": 2,
+  "mclaren": 3,
+  "jeep": 7,
+  "aston martin": 2,
+  "range rover": 2,
+  "bentley": 1,
+  "rolls royce": 1
+ },
+ "wiki_series_total": 139,
+ "wiki_node_bearing": 25,
+ "wiki_stub_count": 114,
+ "generator_flat_with_nodes": {
+  "wiki/series/aston-martin/aston-martin-db5.md": {
+   "nodes": 2,
+   "hp": 0
+  },
+  "wiki/series/aston-martin/aston-martin-dbs.md": {
+   "nodes": 3,
+   "hp": 0
+  },
+  "wiki/series/ferrari/ferrari-458.md": {
+   "nodes": 3,
+   "hp": 3
+  },
+  "wiki/series/ktm/xbow-series.md": {
+   "nodes": 11,
+   "hp": 10
+  },
+  "wiki/series/mclaren/mclaren-650s.md": {
+   "nodes": 1,
+   "hp": 0
+  },
+  "wiki/series/mclaren/mclaren-720s.md": {
+   "nodes": 5,
+   "hp": 0
+  },
+  "wiki/series/mclaren/mclaren-evolution-full.md": {
+   "nodes": 22,
+   "hp": 0
+  },
+  "wiki/series/mclaren-p1/mclaren-p1-p12.md": {
+   "nodes": 3,
+   "hp": 0
+  },
+  "wiki/series/mercedes-amg/mercedes-racing-top10.md": {
+   "nodes": 10,
+   "hp": 10
+  },
+  "wiki/series/tesla/tesla-models.md": {
+   "nodes": 18,
+   "hp": 0
+  }
+ },
+ "generator_flat_total": 43,
+ "wiki_generations": {
+  "files": 72,
+  "nodes": 19
+ },
+ "brand_series_brands": [
+  "Aston Martin",
+  "Audi",
+  "BMW",
+  "Bugatti",
+  "Chevrolet",
+  "Dodge",
+  "Ferrari",
+  "Ford",
+  "Honda",
+  "KTM",
+  "Koenigsegg",
+  "Lamborghini",
+  "Mazda",
+  "McLaren",
+  "Mercedes",
+  "Nissan",
+  "Porsche",
+  "Range Rover",
+  "Tesla",
+  "Toyota"
+ ],
+ "generator_probe": {
+  "Ferrari|458 Italia": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|488 GTB": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|F40": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|LaFerrari": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|812 Superfast": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|296 GTB": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|SF90 Stradale": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|Roma": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Ferrari|Portofino": {
+   "reachable": false
+  },
+  "Porsche|911": {
+   "reachable": false
+  },
+  "Porsche|718 Cayman": {
+   "reachable": false
+  },
+  "Porsche|Boxster": {
+   "reachable": false
+  },
+  "Porsche|Panamera": {
+   "reachable": false
+  },
+  "Porsche|Taycan": {
+   "reachable": false
+  },
+  "Porsche|918 Spyder": {
+   "reachable": false
+  },
+  "Porsche|Carrera GT": {
+   "reachable": false
+  },
+  "Porsche|959": {
+   "reachable": false
+  },
+  "Lamborghini|Huracan": {
+   "reachable": false
+  },
+  "Lamborghini|Aventador": {
+   "reachable": false
+  },
+  "Lamborghini|Gallardo": {
+   "reachable": false
+  },
+  "Lamborghini|Murcielago": {
+   "reachable": false
+  },
+  "Lamborghini|Diablo": {
+   "reachable": false
+  },
+  "Lamborghini|Countach": {
+   "reachable": false
+  },
+  "Lamborghini|Miura": {
+   "reachable": false
+  },
+  "Lamborghini|Urus": {
+   "reachable": false
+  },
+  "Lamborghini|Revuelto": {
+   "reachable": false
+  },
+  "McLaren|720S": {
+   "reachable": true,
+   "node_count": 5,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "McLaren|570S": {
+   "reachable": false
+  },
+  "McLaren|600LT": {
+   "reachable": false
+  },
+  "McLaren|675LT": {
+   "reachable": false
+  },
+  "McLaren|P1": {
+   "reachable": false
+  },
+  "McLaren|F1": {
+   "reachable": false
+  },
+  "McLaren|MP4-12C": {
+   "reachable": false
+  },
+  "McLaren|Senna": {
+   "reachable": false
+  },
+  "McLaren|Speedtail": {
+   "reachable": false
+  },
+  "McLaren|Artura": {
+   "reachable": false
+  },
+  "Bugatti|Veyron": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Bugatti|Chiron": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Bugatti|Divo": {
+   "reachable": false
+  },
+  "Bugatti|Tourbillon": {
+   "reachable": false
+  },
+  "Bugatti|Centodieci": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Bugatti|Bolide": {
+   "reachable": false
+  },
+  "BMW|M3": {
+   "reachable": false
+  },
+  "BMW|M4": {
+   "reachable": false
+  },
+  "BMW|M5": {
+   "reachable": false
+  },
+  "BMW|M8": {
+   "reachable": false
+  },
+  "BMW|i8": {
+   "reachable": false
+  },
+  "BMW|Z4": {
+   "reachable": false
+  },
+  "BMW|8 Series": {
+   "reachable": false
+  },
+  "BMW|M2": {
+   "reachable": false
+  },
+  "Mercedes|AMG GT": {
+   "reachable": false
+  },
+  "Mercedes|AMG A45": {
+   "reachable": false
+  },
+  "Mercedes|C63 AMG": {
+   "reachable": false
+  },
+  "Mercedes|E63 AMG": {
+   "reachable": false
+  },
+  "Mercedes|SLS AMG": {
+   "reachable": false
+  },
+  "Mercedes|G-Wagon": {
+   "reachable": false
+  },
+  "Mercedes|AMG One": {
+   "reachable": false
+  },
+  "Audi|R8": {
+   "reachable": false
+  },
+  "Audi|TT": {
+   "reachable": false
+  },
+  "Audi|RS6": {
+   "reachable": false
+  },
+  "Audi|RS7": {
+   "reachable": false
+  },
+  "Audi|RS3": {
+   "reachable": false
+  },
+  "Audi|e-tron GT": {
+   "reachable": false
+  },
+  "Nissan|GT-R R35": {
+   "reachable": false
+  },
+  "Nissan|GT-R R34": {
+   "reachable": false
+  },
+  "Nissan|GT-R R33": {
+   "reachable": false
+  },
+  "Nissan|GT-R R32": {
+   "reachable": false
+  },
+  "Nissan|Skyline GT-R": {
+   "reachable": false
+  },
+  "Nissan|Fairlady Z": {
+   "reachable": false
+  },
+  "Nissan|Silvia": {
+   "reachable": false
+  },
+  "Nissan|370Z": {
+   "reachable": false
+  },
+  "Toyota|Supra": {
+   "reachable": false
+  },
+  "Toyota|GR Supra": {
+   "reachable": false
+  },
+  "Toyota|86": {
+   "reachable": false
+  },
+  "Toyota|AE86": {
+   "reachable": false
+  },
+  "Toyota|Land Cruiser": {
+   "reachable": false
+  },
+  "Toyota|Hilux": {
+   "reachable": false
+  },
+  "Toyota|Celica": {
+   "reachable": false
+  },
+  "Honda|NSX": {
+   "reachable": false
+  },
+  "Honda|Civic Type R": {
+   "reachable": false
+  },
+  "Honda|S2000": {
+   "reachable": false
+  },
+  "Honda|S660": {
+   "reachable": false
+  },
+  "Honda|Integra Type R": {
+   "reachable": false
+  },
+  "Mazda|MX-5 Miata": {
+   "reachable": false
+  },
+  "Mazda|RX-7": {
+   "reachable": false
+  },
+  "Mazda|RX-8": {
+   "reachable": false
+  },
+  "Mazda|3": {
+   "reachable": false
+  },
+  "Mazda|6": {
+   "reachable": false
+  },
+  "Mazda|MX-5": {
+   "reachable": false
+  },
+  "Ford|Mustang": {
+   "reachable": false
+  },
+  "Ford|GT": {
+   "reachable": false
+  },
+  "Ford|F-150": {
+   "reachable": false
+  },
+  "Ford|Focus RS": {
+   "reachable": false
+  },
+  "Ford|Fiesta ST": {
+   "reachable": false
+  },
+  "Chevrolet|Corvette": {
+   "reachable": false
+  },
+  "Chevrolet|Camaro": {
+   "reachable": false
+  },
+  "Chevrolet|C8": {
+   "reachable": false
+  },
+  "Chevrolet|ZR1": {
+   "reachable": false
+  },
+  "Chevrolet|Stingray": {
+   "reachable": false
+  },
+  "Dodge|Viper": {
+   "reachable": false
+  },
+  "Dodge|Challenger": {
+   "reachable": false
+  },
+  "Dodge|Charger": {
+   "reachable": false
+  },
+  "Dodge|Demon": {
+   "reachable": false
+  },
+  "Dodge|Hellcat": {
+   "reachable": false
+  },
+  "Aston Martin|DB11": {
+   "reachable": false
+  },
+  "Aston Martin|DBS": {
+   "reachable": false
+  },
+  "Aston Martin|Vantage": {
+   "reachable": false
+  },
+  "Aston Martin|Valkyrie": {
+   "reachable": false
+  },
+  "Aston Martin|DB9": {
+   "reachable": false
+  },
+  "Aston Martin|One-77": {
+   "reachable": false
+  },
+  "Koenigsegg|Jesko": {
+   "reachable": false
+  },
+  "Koenigsegg|Regera": {
+   "reachable": false
+  },
+  "Koenigsegg|Agera": {
+   "reachable": false
+  },
+  "Koenigsegg|CC850": {
+   "reachable": false
+  },
+  "Koenigsegg|Gemera": {
+   "reachable": false
+  },
+  "Koenigsegg|CC8S": {
+   "reachable": false
+  },
+  "Tesla|Model S": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Tesla|Model 3": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Tesla|Model X": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Tesla|Model Y": {
+   "reachable": true,
+   "node_count": 0,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  },
+  "Tesla|Roadster": {
+   "reachable": false
+  },
+  "Tesla|Cybertruck": {
+   "reachable": false
+  },
+  "Tesla|Plaid": {
+   "reachable": false
+  },
+  "Range Rover|Sport": {
+   "reachable": false
+  },
+  "Range Rover|Velar": {
+   "reachable": false
+  },
+  "Range Rover|Evoque": {
+   "reachable": false
+  },
+  "Range Rover|Defender": {
+   "reachable": false
+  },
+  "KTM|X-Bow": {
+   "reachable": true,
+   "node_count": 11,
+   "keys": [
+    "brand",
+    "engine",
+    "hp",
+    "layout",
+    "model",
+    "nodes",
+    "production",
+    "source_url"
+   ]
+  }
+ },
+ "brand_exists": {
+  "Ferrari": true,
+  "Porsche": true,
+  "Lamborghini": true,
+  "McLaren": true,
+  "Bugatti": true,
+  "BMW": true,
+  "Mercedes": true,
+  "Audi": true,
+  "Nissan": true,
+  "Toyota": true,
+  "Honda": true,
+  "Mazda": true,
+  "Ford": true,
+  "Chevrolet": true,
+  "Dodge": false,
+  "Aston Martin": true,
+  "Koenigsegg": false,
+  "Tesla": true,
+  "Range Rover": false,
+  "KTM": false
+ },
+ "corrected_top": [
+  {
+   "brand": "Tesla",
+   "model": "Model S",
+   "slug": "tesla",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [
+    {
+     "n": 10,
+     "source": "TTAC",
+     "title": "Tesla Model S Plaid — The Ultimate Electric Super Sedan?"
+    }
+   ],
+   "news_pts": 7,
+   "news_count": 1,
+   "blue_total": 1,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": true,
+   "gen_nodes": 0,
+   "total": 47.0
+  },
+  {
+   "brand": "Tesla",
+   "model": "Plaid",
+   "slug": "tesla",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [
+    {
+     "n": 10,
+     "source": "TTAC",
+     "title": "Tesla Model S Plaid — The Ultimate Electric Super Sedan?"
+    }
+   ],
+   "news_pts": 7,
+   "news_count": 1,
+   "blue_total": 1,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 47.0
+  },
+  {
+   "brand": "Mercedes",
+   "model": "AMG GT",
+   "slug": "mercedes",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [
+    {
+     "n": 16,
+     "source": "Evo-GN",
+     "title": "Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo"
+    },
+    {
+     "n": 19,
+     "source": "TopGear",
+     "title": "Fake gearshifts, fake 6cyl noise: meet the 671bhp electric Mercedes-AMG C53 - Top Gear"
+    }
+   ],
+   "news_pts": 14,
+   "news_count": 2,
+   "blue_total": 34,
+   "blue_src": "LIVE",
+   "blue_pts": 3,
+   "blue_note": "saturated",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 42.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DB11",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DB9",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "DBS",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": {
+    "path": "wiki/series/aston-martin/aston-martin-dbs.md",
+    "bytes": 2219,
+    "nodes": 3,
+    "hp": 0,
+    "generator_flat": true
+   },
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "One-77",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Valkyrie",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Aston Martin",
+   "model": "Vantage",
+   "slug": "aston-martin",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 1,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": {
+    "path": "wiki/series/aston-martin/aston-martin-vantage.md",
+    "bytes": 509,
+    "nodes": 0,
+    "hp": 0,
+    "generator_flat": true
+   },
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Bolide",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Centodieci",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": {
+    "path": "wiki/series/bugatti/bugatti-centodieci.md",
+    "bytes": 522,
+    "nodes": 0,
+    "hp": 0,
+    "generator_flat": true
+   },
+   "gen_reachable": true,
+   "gen_nodes": 0,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": {
+    "path": "wiki/series/bugatti/bugatti-chiron.md",
+    "bytes": 497,
+    "nodes": 0,
+    "hp": 0,
+    "generator_flat": true
+   },
+   "gen_reachable": true,
+   "gen_nodes": 0,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Divo",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Tourbillon",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Bugatti",
+   "model": "Veyron",
+   "slug": "bugatti",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "LIVE",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": {
+    "path": "wiki/series/bugatti/bugatti-veyron.md",
+    "bytes": 497,
+    "nodes": 0,
+    "hp": 0,
+    "generator_flat": true
+   },
+   "gen_reachable": true,
+   "gen_nodes": 0,
+   "total": 40.0
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Agera",
+   "slug": "koenigsegg",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC850",
+   "slug": "koenigsegg",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "CC8S",
+   "slug": "koenigsegg",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Gemera",
+   "slug": "koenigsegg",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  },
+  {
+   "brand": "Koenigsegg",
+   "model": "Jesko",
+   "slug": "koenigsegg",
+   "trend_pts": 0.0,
+   "trend_src": "none",
+   "trend_raw": 0,
+   "news_hits": [],
+   "news_pts": 0,
+   "news_count": 0,
+   "blue_total": 2,
+   "blue_src": "cache",
+   "blue_pts": 15,
+   "blue_note": "deep blue ocean",
+   "wiki": null,
+   "gen_reachable": false,
+   "gen_nodes": null,
+   "total": 40.0
+  }
+ ],
+ "yt_from_report": {
+  "Ferrari LaFerrari": 1000000,
+  "Ferrari 812 Superfast": 535222,
+  "Lamborghini Huracan": 1000000,
+  "Lamborghini Aventador": 1000000,
+  "Lamborghini Gallardo": 672328
+ }
+}

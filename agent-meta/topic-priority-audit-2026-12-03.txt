@@ -1,0 +1,160 @@
+=== TREND: production parser sees (pytrends Top-5 only) ===
+{"JDM": 49, "Mercedes AMG": 44, "BMW M3": 38, "Ferrari": 33, "Lamborghini": 33}
+=== TREND: pytrends All Keywords (production CANNOT see) ===
+{"JDM": 49, "Mercedes AMG": 44, "BMW M3": 38, "Ferrari": 33, "Lamborghini": 33, "Porsche 911": 20, "Tesla Model 3": 18, "GTR R35": 12, "hypercar": 9, "drift car": 8, "Toyota Supra": 7, "GR Supra": 5, "Honda NSX": 2, "Nissan GT-R": 0, "Mazda RX-7": 0, "electric supercar": 0}
+=== TREND: RSS v3 real (16 keywords, production CANNOT see) ===
+{"Tesla Model 3": 66, "BMW M3": 36, "Mercedes AMG": 35, "Honda NSX": 27, "Porsche 911": 24, "hypercar": 24, "Nissan GT-R": 21, "Ferrari": 20, "Lamborghini": 20, "Mazda RX-7": 20, "GTR R35": 20, "electric supercar": 20, "Toyota Supra": 0, "GR Supra": 0, "JDM": 0, "drift car": 0}
+=== BLUE OCEAN: LIVE table ===
+{"bugatti": 2, "ferrari": 6, "mclaren": 1, "porsche": 6, "lamborghini": 6, "aston martin": 1, "maserati": 1, "bentley": 1, "rolls-royce": 3, "bmw": 29, "mercedes": 34, "nissan": 25, "toyota": 48, "honda": 30}
+=== BLUE OCEAN: cache fallback for brands missing from LIVE ===
+{"bugatti": 3, "mclaren": 3, "ferrari": 10, "porsche": 6, "lamborghini": 9, "aston martin": 2, "maserati": 1, "bentley": 1, "rolls-royce": 3, "bmw": 31, "mercedes": 42, "nissan": 28, "toyota": 54, "honda": 33, "audi": 10, "tesla": 1, "ford": 55, "mazda": 8, "volkswagen": 16, "vw": 3, "chevrolet": 30, "dodge": 25, "jeep": 7, "land rover": 5, "subaru": 8, "suzuki": 9}
+=== RECENCY source (Early Warning recent upload titles ONLY) ===
+[["Nissan Record Holders", "2026-11-30"], ["Dodge Record Holders", "2026-11-29"], ["Ferrari Record Holders", "2026-11-26"], ["Chevrolet Record Holders", "2026-11-25"], ["Iconic SUVs: First Generation vs 2026", "2026-11-25"]]
+=== YOUTUBE totals recovered from prior reports: 158 entries ===
+
+=== YOUTUBE API LIVE PROBE (429 check) ===
+  Tesla Model 3: HTTP 429 total=0
+  Tesla Model S: HTTP 429 total=0
+  Tesla Roadster: HTTP 429 total=0
+  Mazda RX-7: HTTP 429 total=0
+  McLaren 720S: HTTP 429 total=0
+  McLaren 570S: HTTP 429 total=0
+  McLaren 600LT: HTTP 429 total=0
+  BMW M3: HTTP 429 total=0
+  BMW M4: HTTP 429 total=0
+  BMW M5: HTTP 429 total=0
+  BMW M8: HTTP 429 total=0
+  BMW i8: HTTP 429 total=0
+  Lamborghini Huracan: HTTP 429 total=0
+  Honda NSX: HTTP 429 total=0
+  Nissan GT-R R35: HTTP 429 total=0
+  Mercedes AMG GT: HTTP 429 total=0
+  Porsche 911: HTTP 429 total=0
+  Bugatti Chiron: HTTP 429 total=0
+  Bugatti Veyron: HTTP 429 total=0
+  Ferrari 458 Italia: HTTP 429 total=0
+  Ferrari 488 GTB: HTTP 429 total=0
+  Ferrari F40: HTTP 429 total=0
+  Ferrari LaFerrari: HTTP 429 total=0
+  Audi TT: HTTP 429 total=0
+  Jdm Generic: HTTP 429 total=0
+  Hypercar Generic: HTTP 429 total=0
+  Drift car Generic: HTTP 429 total=0
+  Electric supercar Generic: HTTP 429 total=0
+  Gtr R35 Generic: HTTP 429 total=0
+  >>> HTTP 429 on 29/29 queries
+
+=== CORRECTED Top10 - pytrends Top-5 basis (same basis as production) ===
+  #  Topic                        Score  Trend   YT  News Blue(Gap)  Rec  Wiki(nodes)
+   1 McLaren 720S                 48.5   3.5    25     0  20(  1)    0  mclaren-720s.md(5)
+   2 McLaren 570S                 48.5   3.5    25     0  20(  1)    0  NONE
+   3 McLaren 600LT                48.5   3.5    25     0  20(  1)    0  NONE
+   4 Bugatti Veyron               48.5   3.5    25     0  20(  2)    0  bugatti-veyron.md(0)
+   5 Bugatti Chiron               48.5   3.5    25     0  20(  2)    0  bugatti-chiron.md(0)
+   6 Bugatti Divo                 48.5   3.5    25     0  20(  2)    0  NONE
+   7 BMW M3                       48.3  13.3    25     7   3( 29)    0  NONE
+   8 Lamborghini Huracan          46.5  11.5    25     0  10(  6)    0  NONE
+   9 Lamborghini Aventador        46.5  11.5    25     0  10(  6)    0  NONE
+  10 Lamborghini Gallardo         46.5  11.5    25     0  10(  6)    0  gallardo.md(0)
+
+=== CORRECTED Top10 - pytrends All-Keywords basis ===
+  #  Topic                        Score  Trend   YT  News Blue(Gap)  Rec  Wiki(nodes)
+   1 Tesla Model S                51.3   6.3    25     0  20(  1)    0  tesla-models.md(18)
+   2 Tesla Roadster               51.3   6.3    25     0  20(  1)    0  NONE
+   3 McLaren 720S                 48.5   3.5    25     0  20(  1)    0  mclaren-720s.md(5)
+   4 McLaren 570S                 48.5   3.5    25     0  20(  1)    0  NONE
+   5 McLaren 600LT                48.5   3.5    25     0  20(  1)    0  NONE
+   6 Bugatti Veyron               48.5   3.5    25     0  20(  2)    0  bugatti-veyron.md(0)
+   7 Bugatti Chiron               48.5   3.5    25     0  20(  2)    0  bugatti-chiron.md(0)
+   8 Bugatti Divo                 48.5   3.5    25     0  20(  2)    0  NONE
+   9 BMW M3                       48.3  13.3    25     7   3( 29)    0  NONE
+  10 Lamborghini Huracan          46.5  11.5    25     0  10(  6)    0  NONE
+
+=== CORRECTED Top10 - RSS v3 real basis (production cannot see these) ===
+  #  Topic                        Score  Trend   YT  News Blue(Gap)  Rec  Wiki(nodes)
+   1 Tesla Model S                68.1  23.1    25     0  20(  1)    0  tesla-models.md(18)
+   2 Tesla Roadster               68.1  23.1    25     0  20(  1)    0  NONE
+   3 Mazda 3                      49.0   7.0    25     7  10(  8)    0  mx-30.md(0)
+   4 McLaren 720S                 48.5   3.5    25     0  20(  1)    0  mclaren-720s.md(5)
+   5 McLaren 570S                 48.5   3.5    25     0  20(  1)    0  NONE
+   6 McLaren 600LT                48.5   3.5    25     0  20(  1)    0  NONE
+   7 Bugatti Veyron               48.5   3.5    25     0  20(  2)    0  bugatti-veyron.md(0)
+   8 Bugatti Chiron               48.5   3.5    25     0  20(  2)    0  bugatti-chiron.md(0)
+   9 Bugatti Divo                 48.5   3.5    25     0  20(  2)    0  NONE
+  10 BMW M3                       47.6  12.6    25     7   3( 29)    0  NONE
+
+=== STRICT MODEL-LEVEL NEWS DETAIL ===
+  BMW M3: model-level=1
+      -> #16 [phrase] See More Photos of the 2028 BMW M3 EV
+  BMW M4: model-level=0
+  BMW M5: model-level=0
+  BMW M8: model-level=0
+  BMW i8: model-level=0
+  Ferrari 458 Italia: model-level=0
+  Ferrari 488 GTB: model-level=0
+  Ferrari F40: model-level=0
+  Ferrari LaFerrari: model-level=0
+  Tesla Model 3: model-level=0
+  Tesla Model S: model-level=0
+  Mazda RX-7: model-level=0
+  McLaren 720S: model-level=0
+  McLaren 570S: model-level=0
+  McLaren 600LT: model-level=0
+  Honda NSX: model-level=0
+  Porsche 911: model-level=0
+  Audi TT: model-level=0
+  Bugatti Chiron: model-level=0
+  Nissan GT-R R35: model-level=0
+  Mercedes AMG GT: model-level=0
+  Lamborghini Huracan: model-level=0
+  McLaren 675LT: model-level=0
+  Porsche 718 Cayman: model-level=0
+  Ferrari 812 Superfast: model-level=0
+
+=== script_generator.read_series_page() REACHABILITY + PAGE PRODUCTION/ENGINE/HP ===
+  BMW M3: NO PAGE REACHABLE (generator returns None)
+  Ferrari 458 Italia: nodes=0 prod=('2011', '2015') eng='4.0L' hp=None
+  Ferrari 488 GTB: nodes=0 prod=('1973', '1994') eng='3.0L turbo' hp=None
+  Ferrari F40: nodes=0 prod=('1987', '1996') eng='3.0L twin-turbo' hp=None
+  Ferrari LaFerrari: nodes=0 prod=('2025', 'present') eng='2022L' hp=None
+  Ferrari 812 Superfast: nodes=0 prod=('2017', '2024') eng='6.5L turbo' hp=None
+  Tesla Model 3: nodes=0 prod=None eng=None hp=None
+  Tesla Model S: nodes=0 prod=None eng=None hp=None
+  McLaren 720S: nodes=5 prod=None eng='4.0L' hp=None
+  Porsche 911: NO PAGE REACHABLE (generator returns None)
+  Bugatti Chiron: nodes=0 prod=None eng='4.0L' hp=None
+  Bugatti Veyron: nodes=0 prod=None eng='4.0L' hp=None
+  Mazda RX-7: NO PAGE REACHABLE (generator returns None)
+  Honda NSX: NO PAGE REACHABLE (generator returns None)
+  Nissan GT-R R35: NO PAGE REACHABLE (generator returns None)
+  Mercedes AMG GT: NO PAGE REACHABLE (generator returns None)
+  Lamborghini Huracan: NO PAGE REACHABLE (generator returns None)
+  Audi TT: NO PAGE REACHABLE (generator returns None)
+  McLaren 570S: NO PAGE REACHABLE (generator returns None)
+  McLaren 600LT: NO PAGE REACHABLE (generator returns None)
+
+=== McLaren 720S PAGE: horsepower mentions (citation vs infobox) ===
+   • 馬力資料: ? HP | ? Nm | Wikipedia
+   • 🖼️ 圖片搜尋: https://www.google.com/search?tbm=isch&q=McLaren%20%202017
+   • 馬力資料: ? HP | ? Nm | Wikipedia
+   • 🖼️ 圖片搜尋: https://www.google.com/search?tbm=isch&q=McLaren%20%202017
+   • 馬力資料: ? HP | ? Nm | Wikipedia
+   • 🖼️ 圖片搜尋: https://www.google.com/search?tbm=isch&q=McLaren%20%202017
+   • 馬力資料: ? HP | ? Nm | Wikipedia
+   • 🖼️ 圖片搜尋: https://www.google.com/search?tbm=isch&q=McLaren%20%202017
+   • 馬力資料: ? HP | ? Nm | Wikipedia
+   • 🖼️ 圖片搜尋: https://www.google.com/search?tbm=isch&q=McLaren%20%202017
+   | 1 | ? | 2017–2023 | 4.0L twin-turbo | ? hp | ? Nm | -s | - km/h | - kg | Generation 720S Spider |
+   | 2 | ? | 2017–2023 | 4.0L twin-turbo | ? hp | ? Nm | -s | - km/h | - kg | Generation 720S MSO |
+   | 3 | ? | 2017–2023 | 4.0L twin-turbo | ? hp | ? Nm | -s | - km/h | - kg | Generation 720S Le |
+   | 4 | ? | 2017–2023 | 4.0L twin-turbo | ? hp | ? Nm | -s | - km/h | - kg | Generation 720S GT3 |
+   | 5 | ? | 2017–2023 | 4.0L twin-turbo | ? hp | ? Nm | -s | - km/h | - kg | Generation 720S GT3X |
+   └── ? hp — ? (2017)
+   └── ? hp — ? (2017)
+   └── ? hp — ? (2017)
+   └── ? hp — ? (2017)
+   └── ? hp — ? (2017)
+   - Wikipedia: https://en.wikipedia.org/wiki/720s
+
+=== WIKI CENSUS: 139 md files, 25 carry nodes ===
+brand folders: aston-martin, aston_martin, bentley, bugatti, chevrolet, ferrari, honda, ktm, lamborghini, maserati, mazda, mclaren, mclaren-p1, mercedes-amg, nissan, porsche, subaru, tesla, toyota

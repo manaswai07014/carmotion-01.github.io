@@ -1,0 +1,217 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:02] Translated 20 titles via llm_client (NVIDIA primary)
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 104 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-17 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-17
+============================================================
+📰 news_to_website.py v3 — 2026-12-17
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] The Volvo EX60 Is The Most Relaxing Car I Drove This Year. That's Why 
+       slug: the-volvo-ex60-is-the-most-relaxing-car-i-drove-this-year-thats-why-it | tags: Volvo
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 2] Audi’s $4 billion US factory clears final hurdle, gets VW’s approval
+       slug: audis-4-billion-us-factory-clears-final-hurdle-gets-vws-approval | tags: Audi, Motorsport
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (160 words < 1000 min) — skipping
+  [ 3] Audi Is Coming To The U.S.
+       slug: audi-is-coming-to-the-us | tags: Audi
+       [body] ✓ 27 paragraphs fetched
+       [body] 1266 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2347950/audi-usa-factory-approved/... → https://www.jalopnik.com/2347950/audi-usa-factory-approved/
+  [download] ✓ audi-is-coming-to-the-us-1.jpg (336KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/intro-1797435448....)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/intro-1797435448....)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/1st-gear-volkswag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/1st-gear-volkswag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/2nd-gear-canada-a...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/2nd-gear-canada-a...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/3rd-gear-volkswag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/3rd-gear-volkswag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/4th-gear-as-china...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/4th-gear-as-china...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/the-fuel-up-17974...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/audi-is-coming-to-the-u-s/the-fuel-up-17974...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9420 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-17-audi-is-coming-to-the-us.md
+  [ 4] VW Board Finally Approves New $4 Billion Audi Factory in Georgia
+       slug: vw-board-finally-approves-new-4-billion-audi-factory-in-georgia | tags: Audi
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (982 words < 1000 min) — skipping
+  [ 5] Rally GT Conversion Kit Turns Porsche 911 GT3 Cup Racers Into Street-L
+       slug: rally-gt-conversion-kit-turns-porsche-911-gt3-cup-racers-into-street-l | tags: Porsche
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (180 words < 1000 min) — skipping
+  [ 6] These Are The Cars Canadian James Bond Should Drive, According To Our 
+       slug: these-are-the-cars-canadian-james-bond-should-drive-according-to-our-r | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (418 words < 1000 min) — skipping
+  [ 7] You have to win a lottery just to buy one of these 10 hand-built Subar
+       slug: you-have-to-win-a-lottery-just-to-buy-one-of-these-10-hand-built-subar | tags: Subaru
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (178 words < 1000 min) — skipping
+  [ 8] The Mercedes GLC EV Is An Absolute Triumph. That's Why It's An InsideE
+       slug: the-mercedes-glc-ev-is-an-absolute-triumph-thats-why-its-an-insideevs- | tags: Mercedes, Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 9] What Should a Luxury Car Be? 2003 Lincoln Town Car
+       slug: what-should-a-luxury-car-be-2003-lincoln-town-car | tags: Industry
+       [body] ✓ 30 paragraphs fetched
+       [body] 1145 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/what-should... → https://www.thetruthaboutcars.com/cars/news-blog/what-should-a-luxury-car-be-2003-lincoln-town-car-45137485?utm_medium=a
+  [download] ✓ what-should-a-luxury-car-be-2003-lincoln-town-car-1.jpg (102KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/16/07311/what-should-a-lu...)
+  [download] ✓ what-should-a-luxury-car-be-2003-lincoln-town-car-2.jpg (45KB) via picture
+  [download] ✓ what-should-a-luxury-car-be-2003-lincoln-town-car-3.jpg (52KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/11/09011/the-2028-volvo-x...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/09/09562/tesla-model-s-pl...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/07/10362/fun-fast-family-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/03/10192/worthy-of-the-na...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/10101/1982-delorean-dm...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15221/a-week-with-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/27/11451/honda-civic-hatc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/09/15241/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/19/10391/red-e-charge-add...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/02/14571/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/30/11121/lucid-s-new-air-...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/30/13151/2026-chevrolet-c...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/23/00571/building-an-e46-...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/10391/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/14471/tesla-buys-out-i...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/07/21441/what-is-the-best...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/23/03281/prime-day-upgrad...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/22/17411/media-notices-la...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/11/09532/building-a-turbo...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/16/11411/question-of-the-...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/30/12291/90cc-time-machin...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/10/15401/how-side-steps-e...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/28/15243/volkswagen-repla...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/18/10132/mclaren-caves-co...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/09/09491/lucid-gravity-hy...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8903 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-17-what-should-a-luxury-car-be-2003-lincoln-town-car.md
+  [10] The Rivian R2 Is One Of The Best All-Around Electric SUVs. That's Why 
+       slug: the-rivian-r2-is-one-of-the-best-all-around-electric-suvs-thats-why-it | tags: Rivian, Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [11] What Car Would You Still Drive Even Though You Know It's Unsafe?
+       slug: what-car-would-you-still-drive-even-though-you-know-its-unsafe | tags: Electric
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (380 words < 1000 min) — skipping
+  [12] Gold & carbon McLaren W1 hits the streets of Taiwan
+       slug: gold-carbon-mclaren-w1-hits-the-streets-of-taiwan | tags: McLaren
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (192 words < 1000 min) — skipping
+  [13] ‘Gran Turismo’s’ Special PS5 Controller Gets a Tech Inspection
+       slug: gran-turismos-special-ps5-controller-gets-a-tech-inspection | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (206 words < 1000 min) — skipping
+  [14] Audi Just Got The Green Light For Its First US Factory
+       slug: audi-just-got-the-green-light-for-its-first-us-factory | tags: Audi
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [15] View Exterior Photos of the 2026 Volkswagen Tiguan SEL R-Line Turbo
+       slug: view-exterior-photos-of-the-2026-volkswagen-tiguan-sel-r-line-turbo | tags: Volkswagen
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (63 words < 1000 min) — skipping
+  [16] Our Long-Term VW Tiguan Turbo Aims Low
+       slug: our-long-term-vw-tiguan-turbo-aims-low | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (202 words < 1000 min) — skipping
+  [17] Faraday Future Quits Cars After Spending $4 Billion on EVs
+       slug: faraday-future-quits-cars-after-spending-4-billion-on-evs | tags: Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (520 words < 1000 min) — skipping
+  [18] At $108,000, Will This 2024 Ford F-250 Shelby Super Baja Have You Runn
+       slug: at-108000-will-this-2024-ford-f-250-shelby-super-baja-have-you-running | tags: Ford
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (983 words < 1000 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 1000 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-17 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 2 generated, 7 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-17 00:08 HKT
+   post : audi-is-coming-to-the-us
+   url  : https://carmotion-daily.pages.dev/news/2026/12/17/audi-is-coming-to-the-us/
+   sha  : ae28228a
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for ae28228a (deployment 64ecf784 queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/17/audi-is-coming-to-the-us/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-17
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 2
+  LLM fallback: 0
+  LLM disabled: False

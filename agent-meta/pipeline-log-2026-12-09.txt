@@ -1,0 +1,146 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 9 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 8 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 106 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-09 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-09
+============================================================
+📰 news_to_website.py v3 — 2026-12-09
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'McLaren’s next Ferrari-fighting supercar is getting an ' → 'McLaren’s next Ferrari-fighting supercar is getting an '
+  [ 1] McLaren’s next Ferrari-fighting supercar is getting an engine downgrad
+       slug: mclarens-next-ferrari-fighting-supercar-is-getting-an-engine-downgrade | tags: Ferrari
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (553 words < 1000 min) — skipping
+  [ 2] You can now hail a robotaxi through Uber in Las Vegas
+       slug: you-can-now-hail-a-robotaxi-through-uber-in-las-vegas | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 3] Owner of Pennsylvania Exotic Car Dealership With 60 Missing Vehicles R
+       slug: owner-of-pennsylvania-exotic-car-dealership-with-60-missing-vehicles-r | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (423 words < 1000 min) — skipping
+  [ 4] Tesla Investors Balk As Merger Talks With SpaceX Collapse
+       slug: tesla-investors-balk-as-merger-talks-with-spacex-collapse | tags: Tesla, Motorsport
+       [body] ✓ 24 paragraphs fetched
+       [body] 1140 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2339279/tesla-investors-merger-talk... → https://www.jalopnik.com/2339279/tesla-investors-merger-talks-spacex-collapse/
+  [download] ✓ tesla-investors-balk-as-merger-talks-with-spacex-collapse-1.jpg (397KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-investors-balk-as-merger-talks-with-s...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (7869 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-09-tesla-investors-balk-as-merger-talks-with-spacex-collapse.md
+  [ 5] Here’s What You Should Keep in Your Car’s Winter Survival Kit
+       slug: heres-what-you-should-keep-in-your-cars-winter-survival-kit | tags: Industry
+       [body] ✓ 38 paragraphs fetched
+       [body] 1618 words (≥1000 ✓)
+  [decoder] https://www.caranddriver.com/shopping-advice/g42355954/car-w... → https://www.caranddriver.com/shopping-advice/g42355954/car-winter-survival-kit-items/
+  [download] ✓ heres-what-you-should-keep-in-your-cars-winter-survival-kit-1.jpg (192KB) via og:image
+  [download] ✓ heres-what-you-should-keep-in-your-cars-winter-survival-kit-2.jpg (192KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8316 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-09-heres-what-you-should-keep-in-your-cars-winter-survival-kit.md
+  [ 6] These Are The Ultimate Daily Drivers On Sale Today
+       slug: these-are-the-ultimate-daily-drivers-on-sale-today | tags: Industry
+       [body] ✓ 29 paragraphs fetched
+       [SKIP] body too short (939 words < 1000 min) — skipping
+  [ 7] Mk9 VW Golf Sticks With Gas Power, May Get 335 HP GTI, Report Says
+       slug: mk9-vw-golf-sticks-with-gas-power-may-get-335-hp-gti-report-says | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (574 words < 1000 min) — skipping
+  [ 8] See Every Angle of the 2027 Audi Q7
+       slug: see-every-angle-of-the-2027-audi-q7 | tags: Audi, Electric
+       [body] ✓ 1 paragraphs fetched
+       [SKIP] body too short (127 words < 1000 min) — skipping
+  [ 9] Tested: 2027 Audi Q7 Is a Big Upgrade
+       slug: tested-2027-audi-q7-is-a-big-upgrade | tags: Audi
+       [body] ✓ 19 paragraphs fetched
+       [body] 1262 words (≥1000 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a74613975/tested-2027-a... → https://www.roadandtrack.com/reviews/a74613975/tested-2027-audi-q7/
+  [download] ✓ tested-2027-audi-q7-is-a-big-upgrade-1.jpg (752KB) via og:image
+  [download] ✓ tested-2027-audi-q7-is-a-big-upgrade-2.jpg (752KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8950 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-09-tested-2027-audi-q7-is-a-big-upgrade.md
+
+  ℹ 6 article(s) skipped (body < 1000 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-09 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 4 generated, 1 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-09 00:08 HKT
+   post : heres-what-you-should-keep-in-your-cars-winter-survival-kit
+   url  : https://carmotion-daily.pages.dev/news/2026/12/09/heres-what-you-should-keep-in-your-cars-winter-survival-kit/
+   sha  : 59f3b18b
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 59f3b18b (deployment 88d6d23a queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/09/heres-what-you-should-keep-in-your-cars-winter-survival-kit/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-09
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 3
+  LLM fallback: 0
+  LLM disabled: False

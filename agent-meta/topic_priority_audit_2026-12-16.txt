@@ -1,0 +1,66 @@
+=== VERIFIED TOP 16 (YT total confirmed) ===
+1. BMW M3 | total=63.7 | trend=62 (model:BMW M3) | yt=1000000 (production-run-11:01) | news=2 | gap=29 (LIVE, +3)
+     wiki: -
+     generator: found=False nodes=0 file=None
+     NEWS: #2 [Evo-GN] Mercedes-AMG C53 gets supercar power and fake gears but it’s not a BMW M3 rival - Evo
+     NEWS: #5 [Carscoops] Is BMW Actively Working On An Electric M3 CS For 2028?
+2. Mercedes AMG GT | total=53.9 | trend=74 (model:Mercedes AMG) | yt=1000000 (production-run-11:01) | news=0 | gap=34 (LIVE, +3)
+     wiki: -
+     generator: found=False nodes=0 file=None
+3. Mercedes C63 AMG | total=53.9 | trend=74 (model:Mercedes AMG) | yt=790111 (production-run-11:01) | news=0 | gap=34 (LIVE, +3)
+     wiki: -
+     generator: found=False nodes=0 file=None
+4. Mercedes E63 AMG | total=53.9 | trend=74 (model:Mercedes AMG) | yt=1000000 (production-run-11:01) | news=0 | gap=34 (LIVE, +3)
+     wiki: -
+     generator: found=False nodes=0 file=None
+5. Mercedes SLS AMG | total=53.9 | trend=74 (model:Mercedes AMG) | yt=270556 (production-run-11:01) | news=0 | gap=34 (LIVE, +3)
+     wiki: -
+     generator: found=False nodes=0 file=None
+6. Tesla Model S | total=45.0 | trend=0 (none) | yt=1000000 (recovered:priority-2026-05-09.md) | news=0 | gap=1 (cache, +20)
+     wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] 
+     generator: found=True nodes=0 file=series/tesla/tesla-models.md
+7. McLaren 720S | total=45.0 | trend=0 (none) | yt=686990 (recovered:priority-2026-12-07.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: series/mclaren/mclaren-720s.md [3347B nodes=10 hp=0] 
+     generator: found=True nodes=5 file=series/mclaren/mclaren-720s.md
+8. Bugatti Chiron | total=45.0 | trend=0 (none) | yt=965094 (recovered:priority-2026-05-11.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: series/bugatti/bugatti-chiron.md [497B nodes=0 hp=0] 
+     generator: found=True nodes=0 file=series/bugatti/bugatti-chiron.md
+9. Bugatti Divo | total=45.0 | trend=0 (none) | yt=459037 (recovered:priority-2026-08-07.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+10. Bugatti Veyron | total=45.0 | trend=0 (none) | yt=756942 (recovered:priority-2026-08-07.md) | news=0 | gap=2 (LIVE, +20)
+     wiki: series/bugatti/bugatti-veyron.md [497B nodes=0 hp=0] 
+     generator: found=True nodes=0 file=series/bugatti/bugatti-veyron.md
+11. McLaren 570S | total=45.0 | trend=0 (none) | yt=227446 (recovered:priority-2026-09-26.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+12. McLaren 600LT | total=45.0 | trend=0 (none) | yt=162477 (recovered:priority-2026-11-22.md) | news=0 | gap=1 (LIVE, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+13. Tesla Roadster | total=45.0 | trend=0 (none) | yt=1000000 (recovered:priority-2026-10-23.md) | news=0 | gap=1 (cache, +20)
+     wiki: -
+     generator: found=False nodes=0 file=None
+14. Porsche 911 | total=44.8 | trend=28 (model:Porsche 911) | yt=1000000 (recovered:priority-2026-05-09.md) | news=0 | gap=6 (LIVE, +10)
+     wiki: series/porsche/911/911.md [1786B nodes=4 hp=2] 
+     generator: found=False nodes=0 file=None
+15. Lamborghini Aventador | total=42.0 | trend=20 (brand:Lamborghini) | yt=1000000 (recovered:priority-2026-09-27.md) | news=0 | gap=6 (LIVE, +10)
+     wiki: -
+     generator: found=False nodes=0 file=None
+16. Lamborghini Diablo | total=42.0 | trend=20 (brand:Lamborghini) | yt=870117 (recovered:priority-2026-11-13.md) | news=0 | gap=6 (LIVE, +10)
+     wiki: series/lamborghini/diablo/diablo.md [403B nodes=0 hp=0] 
+     generator: found=False nodes=0 file=None
+
+=== UNVERIFIED YT — max possible score (YT assumed saturated 25, NOT verified) ===
+1. Tesla Model 3 | max=56.9 | trend=34 (model:Tesla Model 3) | news=0 | gap=1 (cache, +20) | wiki: - | gen_nodes=0
+2. Mercedes AMG A45 | max=53.9 | trend=74 (model:Mercedes AMG) | news=0 | gap=34 (LIVE, +3) | wiki: - | gen_nodes=0
+3. Mercedes AMG One | max=53.9 | trend=74 (model:Mercedes AMG) | news=0 | gap=34 (LIVE, +3) | wiki: - | gen_nodes=0
+4. Tesla Model X | max=45.0 | trend=0 (none) | news=0 | gap=1 (cache, +20) | wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] | gen_nodes=0
+5. Tesla Model Y | max=45.0 | trend=0 (none) | news=0 | gap=1 (cache, +20) | wiki: series/tesla/tesla-models.md [10132B nodes=18 hp=56] | gen_nodes=0
+6. Aston Martin DBS | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: series/aston-martin/aston-martin-dbs.md [2219B nodes=6 hp=0]; series/aston_martin/dbs_superleggera/dbs_superleggera.md [431B nodes=0 hp=1] | gen_nodes=0
+7. Aston Martin Valkyrie | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: series/aston_martin/valkyrie/valkyrie.md [413B nodes=0 hp=1] | gen_nodes=0
+8. Aston Martin DB11 | max=45.0 | trend=0 (none) | news=0 | gap=1 (LIVE, +20) | wiki: - | gen_nodes=0
+
+=== POOL-WIDE SCRIPT-READY (generator reachable AND nodes>0) ===
+  McLaren 720S: gen_nodes=5 file=series/mclaren/mclaren-720s.md prod=None pages=[('series/mclaren/mclaren-720s.md', 10, 0)]
+  KTM X-Bow: gen_nodes=11 file=series/ktm/xbow-series.md prod=('2008', 'present') pages=[('series/ktm/xbow-series.md', 22, 52)]
+  count=2 of 126 candidates

@@ -1,0 +1,166 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 3 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-26 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-26
+============================================================
+📰 news_to_website.py v3 — 2026-08-26
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] BMW's Chinese-Market iX3 50L Just Drove 640 Miles On One Charge
+       slug: bmws-chinese-market-ix3-50l-just-drove-640-miles-on-one-charge | tags: BMW
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] The Fiat Topolino Is Disrupting The U.S. Golf Cart Market
+       slug: the-fiat-topolino-is-disrupting-the-us-golf-cart-market | tags: Fiat
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Sharing Is Caring: See How A Lucid Gravity Can Charge A Tesla Model 3
+       slug: sharing-is-caring-see-how-a-lucid-gravity-can-charge-a-tesla-model-3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Lamborghini Says It Has No Plans for a Manual Transmiss' → 'Lamborghini Says It Has No Plans for a Manual Transmiss'
+  [ 4] Lamborghini Says It Has No Plans for a Manual Transmission
+       slug: lamborghini-says-it-has-no-plans-for-a-manual-transmission | tags: Lamborghini
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (260 words < 800 min) — skipping
+       [Q3] title cleaned: 'Mercedes-AMG Doesn’t Care If You Hate Its EVs - MotorTr' → 'Mercedes-AMG Doesn’t Care If You Hate Its EVs'
+  [ 5] Mercedes-AMG Doesn’t Care If You Hate Its EVs
+       slug: mercedes-amg-doesnt-care-if-you-hate-its-evs | tags: Mercedes, Electric
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (648 words < 800 min) — skipping
+       [Q3] title cleaned: 'Crikey, the next gen Hyundai Tucson looks a bit bonkers' → 'Crikey, the next gen Hyundai Tucson looks a bit bonkers'
+  [ 6] Crikey, the next gen Hyundai Tucson looks a bit bonkers
+       slug: crikey-the-next-gen-hyundai-tucson-looks-a-bit-bonkers | tags: Hyundai
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+  [ 7] These Affordable EVs Just Got A New Lifeline: Replacement Motors Cost 
+       slug: these-affordable-evs-just-got-a-new-lifeline-replacement-motors-cost-3 | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Audi’s China-Built EVs Are Coming To Europe—And They Cost Less Than Lo
+       slug: audis-china-built-evs-are-coming-to-europeand-they-cost-less-than-loca | tags: Audi, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] Polestar Claims Feds Hinted Carmaker Would Be Approved to Sell in U.S.
+       slug: polestar-claims-feds-hinted-carmaker-would-be-approved-to-sell-in-us-b | tags: Polestar
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (506 words < 800 min) — skipping
+  [10] 2027 Lexus ES vs. Toyota Crown: What's the Better Hybrid Luxury Sedan 
+       slug: 2027-lexus-es-vs-toyota-crown-whats-the-better-hybrid-luxury-sedan-to- | tags: Toyota
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (130 words < 800 min) — skipping
+  [11] Nissan Built 149 Altimas With Airbags Held In Place By The Wrong Bolts
+       slug: nissan-built-149-altimas-with-airbags-held-in-place-by-the-wrong-bolts | tags: Nissan
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] Think You're The Tugmaster? Think Again
+       slug: think-youre-the-tugmaster-think-again | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (480 words < 800 min) — skipping
+  [13] Feds Investigating Over 1.1 Million GM Cars, Trucks and SUVs Over Brak
+       slug: feds-investigating-over-11-million-gm-cars-trucks-and-suvs-over-brakin | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (192 words < 800 min) — skipping
+  [14] Next-Generation Honda Ridgeline Will Hone a Successful Formula
+       slug: next-generation-honda-ridgeline-will-hone-a-successful-formula | tags: Honda
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (711 words < 800 min) — skipping
+  [15] Hyundai Settles With Striking Workers Worried Robots Will Take Their J
+       slug: hyundai-settles-with-striking-workers-worried-robots-will-take-their-j | tags: Hyundai
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (306 words < 800 min) — skipping
+  [16] Don’t Dreame, It’s Over: Chinese Vacuum Company That Promised Rocket-B
+       slug: dont-dreame-its-over-chinese-vacuum-company-that-promised-rocket-boost | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (194 words < 800 min) — skipping
+  [17] Trump's 50% Auto Tariffs On Canada Are Going To Ravage Jobs And Profit
+       slug: trumps-50-auto-tariffs-on-canada-are-going-to-ravage-jobs-and-profits- | tags: Industry
+       [body] ✓ 53 paragraphs fetched
+       [body] 2030 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2243636/trump-50-percent-auto-tarif... → https://www.jalopnik.com/2243636/trump-50-percent-auto-tariffs-disastrous-usa-canada/
+  [download] ✓ trumps-50-auto-tariffs-on-canada-are-going-to-ravage-jobs-and-profits--1.jpg (308KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/trumps-50-auto-tariffs-on-canada-are-going-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-26-trumps-50-auto-tariffs-on-canada-are-going-to-ravage-jobs-and-profits-.md
+  [18] These Features Still Scream 'Luxury' To Our Readers
+       slug: these-features-still-scream-luxury-to-our-readers | tags: Industry
+       [body] ✓ 20 paragraphs fetched
+       [body] 1188 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2243251/features-still-scream-luxur... → https://www.jalopnik.com/2243251/features-still-scream-luxury-reader-answers/
+  [download] ✓ these-features-still-scream-luxury-to-our-readers-1.jpg (337KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-features-still-scream-luxury-to-our-r...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-26-these-features-still-scream-luxury-to-our-readers.md
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-26 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-26
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

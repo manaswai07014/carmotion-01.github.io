@@ -1,0 +1,158 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: empty feed (no articles)
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: empty feed (no articles)
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 84 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-20 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-20
+============================================================
+📰 news_to_website.py v3 — 2026-08-20
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] California Officially Adopts Replacement Tire Efficiency Program
+       slug: california-officially-adopts-replacement-tire-efficiency-program | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (324 words < 800 min) — skipping
+  [ 2] The Next Hyundai Tucson Looks Bigger, Boxier, and More Upscale
+       slug: the-next-hyundai-tucson-looks-bigger-boxier-and-more-upscale | tags: Hyundai
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (440 words < 800 min) — skipping
+  [ 3] $2.5 million Hennessey Blackbird hypecar sold out in just 4 hours!
+       slug: 25-million-hennessey-blackbird-hypecar-sold-out-in-just-4-hours | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (195 words < 800 min) — skipping
+  [ 4] Report: Ford Is Developing a Bronco-Based Pickup Truck by 2030
+       slug: report-ford-is-developing-a-bronco-based-pickup-truck-by-2030 | tags: Ford, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (618 words < 800 min) — skipping
+  [ 5] Rivian, Hyundai, Toyota, And Cadillac Are Fighting For Tesla’s Scraps
+       slug: rivian-hyundai-toyota-and-cadillac-are-fighting-for-teslas-scraps | tags: Toyota
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] Next-Generation Mini Cooper Could Be Rear-Wheel Drive, Report Claims
+       slug: next-generation-mini-cooper-could-be-rear-wheel-drive-report-claims | tags: Mini
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (600 words < 800 min) — skipping
+  [ 7] After Audi & Mercedes, VW to reintroduce physical buttons & knobs
+       slug: after-audi-mercedes-vw-to-reintroduce-physical-buttons-knobs | tags: Mercedes
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (299 words < 800 min) — skipping
+  [ 8] Fooling Flock: The Car Wrap That Blinds Plate Cameras
+       slug: fooling-flock-the-car-wrap-that-blinds-plate-cameras | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (724 words < 800 min) — skipping
+  [ 9] Mario Andretti, Bobby Unser, and the Most Controversial Finish in Amer
+       slug: mario-andretti-bobby-unser-and-the-most-controversial-finish-in-americ | tags: Motorsport
+       [body] ✓ 41 paragraphs fetched
+       [body] 2481 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/car-culture/a73192613/mario-and... → https://www.roadandtrack.com/car-culture/a73192613/mario-andretti-bobby-unser-1981-indy-500/
+  [download] ✓ mario-andretti-bobby-unser-and-the-most-controversial-finish-in-americ-1.jpg (879KB) via og:image
+  [download] ✓ mario-andretti-bobby-unser-and-the-most-controversial-finish-in-americ-2.jpg (879KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-20-mario-andretti-bobby-unser-and-the-most-controversial-finish-in-americ.md
+  [10] Hadjar’s Injury Gives Both Lawson and Tsunoda a Chance at Redemption i
+       slug: hadjars-injury-gives-both-lawson-and-tsunoda-a-chance-at-redemption-in | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (624 words < 800 min) — skipping
+  [11] You Can Now Preorder Lego’s Incredible Ayrton Senna Helmet
+       slug: you-can-now-preorder-legos-incredible-ayrton-senna-helmet | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] The Bronco Pickup Ford Refused To Build Is Reportedly Coming After All
+       slug: the-bronco-pickup-ford-refused-to-build-is-reportedly-coming-after-all | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] These Are The Cars You Hate To Love
+       slug: these-are-the-cars-you-hate-to-love | tags: Industry
+       [body] ✓ 20 paragraphs fetched
+       [body] 1169 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2239599/cars-you-hate-to-love-reade... → https://www.jalopnik.com/2239599/cars-you-hate-to-love-reader-answer/
+  [download] ✓ these-are-the-cars-you-hate-to-love-1.jpg (408KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/intro-1...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/intro-1...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/toyota-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/toyota-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/bmw-i3-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/bmw-i3-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/ford-mu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/ford-mu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/ram-150...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/ram-150...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/toyota-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/toyota-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/jeep-wr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/jeep-wr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/alfa-ro...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/alfa-ro...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/because...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/because...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/volkswa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/volkswa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/lexus-c...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-cars-you-hate-to-love/lexus-c...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-20-these-are-the-cars-you-hate-to-love.md
+  [14] The Average Price Of 3-Year-Old Used Cars Has Increased By Over $9,000
+       slug: the-average-price-of-3-year-old-used-cars-has-increased-by-over-9000-s | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (548 words < 800 min) — skipping
+  [15] Mercedes-Benz Updates C-Class for 2027
+       slug: mercedes-benz-updates-c-class-for-2027 | tags: Mercedes
+       [body] ✓ 19 paragraphs fetched
+       [body] 1124 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/mercedes-be... → https://www.thetruthaboutcars.com/cars/news-blog/mercedes-benz-updates-c-class-for-2027-45136138?utm_medium=auto&utm_sou
+  [download] ✓ mercedes-benz-updates-c-class-for-2027-1.jpg (96KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/18/16471/mercedes-benz-up...)
+  [download] ✓ mercedes-benz-updates-c-class-for-2027-2.jpg (39KB) via picture
+  [download] ✓ mercedes-benz-updates-c-class-for-2027-3.jpg (44KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/18/16472/mercedes-benz-up...)
+  [download] ✓ mercedes-benz-updates-c-class-for-2027-4.jpg (27KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-20-mercedes-benz-updates-c-class-for-2027.md
+
+  ℹ 12 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-20 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-20
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

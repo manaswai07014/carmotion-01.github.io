@@ -1,0 +1,137 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:00] Translated 20 titles via llm_client (NVIDIA primary)
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 105 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-04 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-04
+============================================================
+📰 news_to_website.py v3 — 2026-12-04
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] McLaren McL 820 Arrives In 2027 With Two Variants And Twin-Turbo V6 Hy
+       slug: mclaren-mcl-820-arrives-in-2027-with-two-variants-and-twin-turbo-v6-hy | tags: McLaren
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (433 words < 1000 min) — skipping
+  [ 2] Mercedes And Meta Want To Make Smart Glasses Work With Your Car
+       slug: mercedes-and-meta-want-to-make-smart-glasses-work-with-your-car | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 3] Kia Wants Your Car To Clean Up Its Own Spills With A Robot Arm
+       slug: kia-wants-your-car-to-clean-up-its-own-spills-with-a-robot-arm | tags: Kia
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (589 words < 1000 min) — skipping
+  [ 4] Honda Alpha Debuts As Brand's First Made In India Electric Car And Wil
+       slug: honda-alpha-debuts-as-brands-first-made-in-india-electric-car-and-will | tags: Honda, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (601 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to' → 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to'
+  [ 5] Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to Catch One
+       slug: ioniq-5-robotaxis-are-now-loose-in-vegas-heres-how-to-catch-one | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (488 words < 1000 min) — skipping
+  [ 6] Just 3 BMW M Competition Cars Recalled Over Fire Risk
+       slug: just-3-bmw-m-competition-cars-recalled-over-fire-risk | tags: BMW
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (463 words < 1000 min) — skipping
+  [ 7] BMW Fined $23.7 Million Over X7 Roof Rails Built in China, Not Mexico
+       slug: bmw-fined-237-million-over-x7-roof-rails-built-in-china-not-mexico | tags: BMW
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (541 words < 1000 min) — skipping
+  [ 8] The Best Cars That Still Offer a Manual Transmission for 2027
+       slug: the-best-cars-that-still-offer-a-manual-transmission-for-2027 | tags: Industry
+       [body] ✓ 27 paragraphs fetched
+       [body] 1463 words (≥1000 ✓)
+  [decoder] https://www.roadandtrack.com/rankings/g6427/best-cars-manual... → https://www.roadandtrack.com/rankings/g6427/best-cars-manual-transmission/
+  [download] ✓ the-best-cars-that-still-offer-a-manual-transmission-for-2027-1.jpg (272KB) via og:image
+  [download] ✓ the-best-cars-that-still-offer-a-manual-transmission-for-2027-2.jpg (272KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9253 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-04-the-best-cars-that-still-offer-a-manual-transmission-for-2027.md
+  [ 9] U.S. Plots Legislation Banning Sale of Chinese Vehicles
+       slug: us-plots-legislation-banning-sale-of-chinese-vehicles | tags: Industry
+       [body] ✓ 35 paragraphs fetched
+       [body] 1892 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/u-s-plots-l... → https://www.thetruthaboutcars.com/cars/news-blog/u-s-plots-legislation-banning-sale-of-chinese-vehicles-45137299?utm_med
+  [download] ✓ us-plots-legislation-banning-sale-of-chinese-vehicles-1.jpg (53KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/13511/u-s-plots-legisl...)
+  [download] ✓ us-plots-legislation-banning-sale-of-chinese-vehicles-2.jpg (21KB) via picture
+  [download] ✓ us-plots-legislation-banning-sale-of-chinese-vehicles-3.jpg (24KB) via picture
+  [filter] skipped small image 414x288 (29KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/13561/u-s-plots-legisl...)
+  [download] ✓ us-plots-legislation-banning-sale-of-chinese-vehicles-4.jpg (68KB) via picture
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8185 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-04-us-plots-legislation-banning-sale-of-chinese-vehicles.md
+  [10] Novitec's Ferrari 296 Speciale Has Real Gold Plating
+       slug: novitecs-ferrari-296-speciale-has-real-gold-plating | tags: Ferrari
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (452 words < 1000 min) — skipping
+  [11] BMW Will Reportedly Build a Manual M2 CS as a Memorable Send-Off
+       slug: bmw-will-reportedly-build-a-manual-m2-cs-as-a-memorable-send-off | tags: BMW
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (596 words < 1000 min) — skipping
+  [12] Are Hybrid SUVs Worth the Additional Cost?
+       slug: are-hybrid-suvs-worth-the-additional-cost | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [body] 1077 words (≥1000 ✓)
+  [decoder] https://www.caranddriver.com/shopping-advice/a74568343/hybri... → https://www.caranddriver.com/shopping-advice/a74568343/hybrid-suvs-worth-it/
+  [download] ✓ are-hybrid-suvs-worth-the-additional-cost-1.jpg (178KB) via og:image
+  [download] ✓ are-hybrid-suvs-worth-the-additional-cost-2.jpg (178KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (7431 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-04-are-hybrid-suvs-worth-the-additional-cost.md
+
+  ℹ 9 article(s) skipped (body < 1000 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-04 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 3 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-04
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 3
+  LLM fallback: 0
+  LLM disabled: False

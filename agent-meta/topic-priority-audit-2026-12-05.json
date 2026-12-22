@@ -1,0 +1,825 @@
+{
+  "prod_trend_parse": {
+    "Mercedes AMG": 59,
+    "Lamborghini": 55,
+    "Ferrari": 28,
+    "BMW M3": 24,
+    "JDM": 46,
+    "Porsche 911": 55,
+    "hypercar": 37,
+    "Tesla Model 3": 33
+  },
+  "rss_v3": {
+    "Porsche 911": 55,
+    "hypercar": 37,
+    "Tesla Model 3": 33,
+    "Ferrari": 28,
+    "BMW M3": 24,
+    "Mercedes AMG": 23,
+    "drift car": 23,
+    "Honda NSX": 21,
+    "Toyota Supra": 21,
+    "GR Supra": 20,
+    "GTR R35": 20,
+    "Lamborghini": 20,
+    "Mazda RX-7": 20,
+    "Nissan GT-R": 20,
+    "JDM": 20,
+    "electric supercar": 20
+  },
+  "live_gaps": {
+    "bugatti": 2,
+    "ferrari": 6,
+    "mclaren": 1,
+    "porsche": 6,
+    "lamborghini": 6,
+    "aston martin": 1,
+    "maserati": 1,
+    "bentley": 1,
+    "rolls-royce": 3,
+    "bmw": 29,
+    "mercedes": 34,
+    "nissan": 25,
+    "toyota": 48,
+    "honda": 30
+  },
+  "cache_gaps": {
+    "bugatti": 3,
+    "mclaren": 3,
+    "ferrari": 10,
+    "porsche": 6,
+    "lamborghini": 9,
+    "aston martin": 2,
+    "maserati": 1,
+    "bentley": 1,
+    "rolls-royce": 3,
+    "bmw": 31,
+    "mercedes": 42,
+    "nissan": 28,
+    "toyota": 54,
+    "honda": 33,
+    "audi": 10,
+    "tesla": 1,
+    "ford": 55,
+    "volkswagen": 16,
+    "mazda": 8,
+    "mitsubishi": 11,
+    "subaru": 8,
+    "dodge": 25,
+    "jeep": 7,
+    "chevrolet": 30,
+    "land rover": 5,
+    "kia": 1,
+    "hyundai": 0
+  },
+  "news_count": 20,
+  "early_warning": [
+    {
+      "title": "Fast & Furious: All of Dom’s Chargers",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Nissan Record Holders",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Dodge Record Holders",
+      "date": "2026-11-29"
+    }
+  ],
+  "yt_recovered_count": 41,
+  "yt_probe": {
+    "Porsche 718 Cayman": {
+      "http": 200,
+      "total": 296783
+    },
+    "Porsche Boxster": {
+      "http": 200,
+      "total": 567856
+    },
+    "Porsche Panamera": {
+      "http": 200,
+      "total": 714518
+    },
+    "Porsche Taycan": {
+      "http": 200,
+      "total": 684623
+    },
+    "Tesla Model 3": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Tesla Model S": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Tesla Roadster": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Bugatti Chiron": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Bugatti Divo": {
+      "http": 200,
+      "total": 568848
+    },
+    "Bugatti Veyron": {
+      "http": 200,
+      "total": 1000000
+    },
+    "McLaren 720S": {
+      "http": 200,
+      "total": 663618
+    },
+    "McLaren 570S": {
+      "http": 200,
+      "total": 209079
+    },
+    "McLaren 600LT": {
+      "http": 200,
+      "total": 156654
+    },
+    "McLaren 675LT": {
+      "http": 200,
+      "total": 29133
+    },
+    "Ferrari 458 Italia": {
+      "http": 200,
+      "total": 558252
+    },
+    "Ferrari 488 GTB": {
+      "http": 200,
+      "total": 915624
+    },
+    "Ferrari F40": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Ferrari LaFerrari": {
+      "http": 200,
+      "total": 1000000
+    },
+    "BMW M3": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Mercedes AMG GT": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Honda NSX": {
+      "http": 200,
+      "total": 940429
+    },
+    "Nissan GT-R R35": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Toyota Supra": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Hypercar Generic": {
+      "http": 200,
+      "total": 16075
+    },
+    "Lamborghini Huracan": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Lamborghini Aventador": {
+      "http": 200,
+      "total": 1000000
+    },
+    "Lamborghini Gallardo": {
+      "http": 200,
+      "total": 690037
+    },
+    "Lamborghini Murcielago": {
+      "http": 200,
+      "total": 974115
+    },
+    "Lamborghini Diablo": {
+      "http": 200,
+      "total": 816260
+    }
+  },
+  "prod_candidate_count": 41,
+  "brand_kw": {
+    "Ferrari": 28,
+    "Mercedes": 23,
+    "Lamborghini": 20,
+    "Nissan": 20
+  },
+  "model_kw": {
+    "Porsche 911": 55,
+    "Tesla Model 3": 33,
+    "BMW M3": 24,
+    "Honda NSX": 21,
+    "Toyota Supra": 21,
+    "Mazda RX-7": 20,
+    "Nissan GT-R R35": 20,
+    "Toyota GR Supra": 20,
+    "Mercedes AMG GT": 23
+  },
+  "corrected_top12": [
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "total": 54.2,
+      "trend": 55,
+      "trend_src": "model-keyword",
+      "trend_pts": 19.2,
+      "yt": 1000000,
+      "yt_src": "recovered-archive",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 0,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "porsche"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/porsche/911/911.md",
+            "bytes": 1786,
+            "nodes": 4,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 1950–2053"
+          }
+        ]
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Chiron",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "bugatti"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/bugatti/bugatti-chiron.md",
+            "bytes": 497,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: ?–present"
+          }
+        ]
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 0
+      }
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Divo",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 568848,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "bugatti"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "Bugatti",
+      "model": "Veyron",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 0,
+      "gap": 2,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "bugatti"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/bugatti/bugatti-veyron.md",
+            "bytes": 497,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: ?–present"
+          }
+        ]
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 0
+      }
+    },
+    {
+      "brand": "Hypercar",
+      "model": "Generic",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 16075,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 0,
+      "gap": null,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "unknown-gap",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [],
+        "files": []
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "McLaren",
+      "model": "570S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 209079,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "mclaren"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "McLaren",
+      "model": "600LT",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 156654,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "mclaren"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "McLaren",
+      "model": "720S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 663618,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 1,
+      "gap_src": "LIVE",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "mclaren"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/mclaren/mclaren-720s.md",
+            "bytes": 3347,
+            "nodes": 10,
+            "hp_questionmarks": 5,
+            "prod_line": "- **Production**: ?–present"
+          }
+        ]
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 5
+      }
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model S",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 1,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "tesla"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/tesla/tesla-models.md",
+            "bytes": 10132,
+            "nodes": 18,
+            "hp_questionmarks": 0,
+            "prod_line": ""
+          }
+        ]
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 0
+      }
+    },
+    {
+      "brand": "Tesla",
+      "model": "Roadster",
+      "total": 48.5,
+      "trend": 10,
+      "trend_src": "production-default-10",
+      "trend_pts": 3.5,
+      "yt": 1000000,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 1,
+      "gap_src": "cache",
+      "blue_ocean": 20,
+      "bo_label": "super-blue-ocean",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "tesla"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE"
+    },
+    {
+      "brand": "Ferrari",
+      "model": "458 Italia",
+      "total": 44.8,
+      "trend": 28,
+      "trend_src": "brand-keyword",
+      "trend_pts": 9.8,
+      "yt": 558252,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "ferrari"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/ferrari/ferrari-458-italia.md",
+            "bytes": 506,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 2011–2015"
+          }
+        ]
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 0
+      }
+    },
+    {
+      "brand": "Ferrari",
+      "model": "488 GTB",
+      "total": 44.8,
+      "trend": 28,
+      "trend_src": "brand-keyword",
+      "trend_pts": 9.8,
+      "yt": 915624,
+      "yt_src": "live-probe",
+      "yt_pts": 25,
+      "news_hits": 0,
+      "news_titles": [],
+      "news_pts": 0,
+      "brand_news_count": 1,
+      "gap": 6,
+      "gap_src": "LIVE",
+      "blue_ocean": 10,
+      "bo_label": "crowded",
+      "recency": 0,
+      "wiki": {
+        "brand_dirs": [
+          "ferrari"
+        ],
+        "files": []
+      },
+      "generator": {
+        "page": "?",
+        "nodes_parsed": 0
+      }
+    }
+  ],
+  "just_outside": [
+    {
+      "brand": "Ferrari",
+      "model": "F40",
+      "total": 44.8
+    },
+    {
+      "brand": "Ferrari",
+      "model": "LaFerrari",
+      "total": 44.8
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Aventador",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Diablo",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Gallardo",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Huracan",
+      "total": 42.0
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Murcielago",
+      "total": 42.0
+    },
+    {
+      "brand": "Audi",
+      "model": "R8",
+      "total": 38.5
+    },
+    {
+      "brand": "Audi",
+      "model": "RS6",
+      "total": 38.5
+    },
+    {
+      "brand": "Audi",
+      "model": "TT",
+      "total": 38.5
+    }
+  ],
+  "prod_top8_wiki_probe": [
+    {
+      "brand": "Lamborghini",
+      "model": "Huracan",
+      "wiki": {
+        "brand_dirs": [
+          "lamborghini"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Aventador",
+      "wiki": {
+        "brand_dirs": [
+          "lamborghini"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Gallardo",
+      "wiki": {
+        "brand_dirs": [
+          "lamborghini"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/lamborghini/gallardo/gallardo.md",
+            "bytes": 401,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 1960–2051"
+          }
+        ]
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Murcielago",
+      "wiki": {
+        "brand_dirs": [
+          "lamborghini"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Lamborghini",
+      "model": "Diablo",
+      "wiki": {
+        "brand_dirs": [
+          "lamborghini"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/lamborghini/diablo/diablo.md",
+            "bytes": 403,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 1960–2048"
+          }
+        ]
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Porsche",
+      "model": "911",
+      "wiki": {
+        "brand_dirs": [
+          "porsche"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/porsche/911/911.md",
+            "bytes": 1786,
+            "nodes": 4,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 1950–2053"
+          }
+        ]
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Porsche",
+      "model": "718 Cayman",
+      "wiki": {
+        "brand_dirs": [
+          "porsche"
+        ],
+        "files": []
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    },
+    {
+      "brand": "Porsche",
+      "model": "Boxster",
+      "wiki": {
+        "brand_dirs": [
+          "porsche"
+        ],
+        "files": [
+          {
+            "path": "wiki/series/porsche/boxster/boxster.md",
+            "bytes": 436,
+            "nodes": 0,
+            "hp_questionmarks": 0,
+            "prod_line": "- **Production**: 1950–2052"
+          }
+        ]
+      },
+      "generator": "NO_PAGE",
+      "brand_exists": true
+    }
+  ],
+  "wiki_census": {
+    "series_md": 139,
+    "with_nodes": 25,
+    "stubs": 114,
+    "brand_dirs": [
+      "aston-martin",
+      "aston_martin",
+      "bentley",
+      "bugatti",
+      "chevrolet",
+      "ferrari",
+      "honda",
+      "ktm",
+      "lamborghini",
+      "maserati",
+      "mazda",
+      "mclaren",
+      "mclaren-p1",
+      "mercedes-amg",
+      "nissan",
+      "porsche",
+      "subaru",
+      "tesla",
+      "toyota"
+    ]
+  }
+}

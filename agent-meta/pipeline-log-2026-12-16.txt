@@ -1,0 +1,161 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 4 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-16 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-16
+============================================================
+📰 news_to_website.py v3 — 2026-12-16
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Watch Out, Waymo: The Rivian D2 Is Coming as a Self-Dri' → 'Watch Out, Waymo: The Rivian D2 Is Coming as a Self-Dri'
+  [ 1] Watch Out, Waymo: The Rivian D2 Is Coming as a Self-Driving Uber
+       slug: watch-out-waymo-the-rivian-d2-is-coming-as-a-self-driving-uber | tags: Rivian
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (641 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Mazda 6e - long-term review - Top Gear' → 'Mazda 6e - long-term review'
+  [ 2] Mazda 6e - long-term review
+       slug: mazda-6e-long-term-review | tags: Mazda, Electric, Reviews
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (626 words < 1000 min) — skipping
+  [ 3] See More Photos of The 2027 Lexus TZ
+       slug: see-more-photos-of-the-2027-lexus-tz | tags: Lexus
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 4] Brabus 800 Elie Saab: A one-off G-Wagon with 789 hp & illuminated exha
+       slug: brabus-800-elie-saab-a-one-off-g-wagon-with-789-hp-illuminated-exhaust | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (196 words < 1000 min) — skipping
+  [ 5] Tesla FSD Is Now Legal In Europe
+       slug: tesla-fsd-is-now-legal-in-europe | tags: Tesla
+       [body] ✓ 27 paragraphs fetched
+       [body] 1197 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2346609/tesla-full-self-driving-leg... → https://www.jalopnik.com/2346609/tesla-full-self-driving-legal-europe/
+  [download] ✓ tesla-fsd-is-now-legal-in-europe-1.jpg (358KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/intro-1797...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/intro-1797...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/1st-gear-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/1st-gear-t...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/2nd-gear-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/2nd-gear-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/3rd-gear-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/3rd-gear-m...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/4th-gear-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/4th-gear-b...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/the-fuel-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/tesla-fsd-is-now-legal-in-europe/the-fuel-u...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8513 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-16-tesla-fsd-is-now-legal-in-europe.md
+  [ 6] These New Cars Have The Worst Interiors
+       slug: these-new-cars-have-the-worst-interiors | tags: Industry
+       [body] ✓ 32 paragraphs fetched
+       [body] 1429 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2346028/what-new-car-has-worst-inte... → https://www.jalopnik.com/2346028/what-new-car-has-worst-interior-reader-answers/
+  [download] ✓ these-new-cars-have-the-worst-interiors-1.jpg (176KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/int...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/int...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/min...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/min...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/vol...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/vol...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/toy...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/toy...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/tes...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/tes...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/sub...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/sub...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/mer...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/mer...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/gen...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/gen...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/bmw...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/bmw...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/jag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/jag...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/maz...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/maz...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/you...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-new-cars-have-the-worst-interiors/you...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8225 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-16-these-new-cars-have-the-worst-interiors.md
+  [ 7] Car and Driver's 10Best Cars, Trucks, and SUVs Through the Decades
+       slug: car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades | tags: Industry
+       [body] ✓ 40 paragraphs fetched
+       [body] 2299 words (≥1000 ✓)
+  [decoder] https://www.caranddriver.com/features/g15084294/the-best-aro... → https://www.caranddriver.com/features/g15084294/the-best-around-car-and-drivers-10best-cars-through-the-decades/
+  [download] ✓ car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades-1.jpg (669KB) via og:image
+  [download] ✓ car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades-2.jpg (669KB) via twitter:image
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9981 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-16-car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades.md
+
+  ℹ 4 article(s) skipped (body < 1000 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-16 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 4 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-16 00:06 HKT
+   post : car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades
+   url  : https://carmotion-daily.pages.dev/news/2026/12/16/car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades/
+   sha  : 1e5c1861
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 1e5c1861 (deployment f153ce2a queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/16/car-and-drivers-10best-cars-trucks-and-suvs-through-the-decades/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-16
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 3
+  LLM fallback: 0
+  LLM disabled: False

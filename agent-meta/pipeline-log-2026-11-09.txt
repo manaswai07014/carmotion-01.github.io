@@ -1,0 +1,151 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 7 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 97 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-09 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-09
+============================================================
+📰 news_to_website.py v3 — 2026-11-09
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] What I learned driving the Slate electric truck prototype
+       slug: what-i-learned-driving-the-slate-electric-truck-prototype | tags: Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Jeep brings back the Scrambler as a desert racing picku' → 'Jeep brings back the Scrambler as a desert racing picku'
+  [ 2] Jeep brings back the Scrambler as a desert racing pickup with a 6.4-li
+       slug: jeep-brings-back-the-scrambler-as-a-desert-racing-pickup-with-a-64-lit | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (362 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Audi Quattro returns... as a £350k+ RS4-based resto' → 'The Audi Quattro returns... as a £350k+ RS4-based resto'
+  [ 3] The Audi Quattro returns... as a £350k+ RS4-based restomod that can re
+       slug: the-audi-quattro-returns-as-a-350k-rs4-based-restomod-that-can-rev-to- | tags: Audi, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (357 words < 800 min) — skipping
+  [ 4] Buttons are back and storage is king when it comes to car interiors
+       slug: buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] Beyond screens: Mercedes-Benz's new holographic heads-up display
+       slug: beyond-screens-mercedes-benzs-new-holographic-heads-up-display | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get ' → '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get '
+  [ 7] 2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get a Shake-Up
+       slug: 2027-mazda-3-prices-hold-steady-as-hatchback-trims-get-a-shake-up | tags: Mazda
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (504 words < 800 min) — skipping
+       [Q3] title cleaned: 'Opinion: is a hastily rebodied Lambo a sign the restomo' → 'Opinion: is a hastily rebodied Lambo a sign the restomo'
+  [ 8] Opinion: is a hastily rebodied Lambo a sign the restomod craze is eati
+       slug: opinion-is-a-hastily-rebodied-lambo-a-sign-the-restomod-craze-is-eatin | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (501 words < 800 min) — skipping
+  [ 9] Gas Prices Got You Down? This 261-MPG Volkswagen Solves That—For $140,
+       slug: gas-prices-got-you-down-this-261-mpg-volkswagen-solves-thatfor-140000 | tags: Volkswagen
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] BMW bumps battery for the better: The 2027 i7 60 xDrive, driven
+       slug: bmw-bumps-battery-for-the-better-the-2027-i7-60-xdrive-driven | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] BMW Is Giving New EV Buyers $500 In Free Charging
+       slug: bmw-is-giving-new-ev-buyers-500-in-free-charging | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Toyota Will Likely Build More Vehicles Than Just the Ta' → 'Toyota Will Likely Build More Vehicles Than Just the Ta'
+  [12] Toyota Will Likely Build More Vehicles Than Just the Tacoma After It E
+       slug: toyota-will-likely-build-more-vehicles-than-just-the-tacoma-after-it-e | tags: Toyota
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (529 words < 800 min) — skipping
+       [Q3] title cleaned: 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy' → 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy'
+  [13] Why Is the Lexus RX So Popular? It’s Selling Like Crazy
+       slug: why-is-the-lexus-rx-so-popular-its-selling-like-crazy | tags: Lexus
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (508 words < 800 min) — skipping
+       [Q3] title cleaned: 'The new Celica is nearly here! And a WRC version will c' → 'The new Celica is nearly here! And a WRC version will c'
+  [14] The new Celica is nearly here! And a WRC version will compete next yea
+       slug: the-new-celica-is-nearly-here-and-a-wrc-version-will-compete-next-year | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (350 words < 800 min) — skipping
+  [15] Mercedes-AMG GT 4-Door Coupe first drive: Where tech and fun collide
+       slug: mercedes-amg-gt-4-door-coupe-first-drive-where-tech-and-fun-collide | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] This Grand Touring Coupe Is a Subaru Like No Other
+       slug: this-grand-touring-coupe-is-a-subaru-like-no-other | tags: Subaru
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (553 words < 800 min) — skipping
+  [17] These 5 Italian Exotics Are More Dependable Than The Finicky Supercars
+       slug: these-5-italian-exotics-are-more-dependable-than-the-finicky-supercars | tags: Industry
+       [body] ✓ 20 paragraphs fetched
+       [body] 1750 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2304501/more-dependable-italian-exo... → https://www.jalopnik.com/2304501/more-dependable-italian-exotics-not-finicky-yesteryear-supercars/
+  [download] ✓ these-5-italian-exotics-are-more-dependable-than-the-finicky-supercars-1.jpg (450KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-5-italian-exotics-are-more-dependable...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-09-these-5-italian-exotics-are-more-dependable-than-the-finicky-supercars.md
+  [18] What Do The Red And Yellow Dots On Tires Mean?
+       slug: what-do-the-red-and-yellow-dots-on-tires-mean | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (478 words < 800 min) — skipping
+  [19] If You Could Only Drive Cars From One Brand For The Rest Of Your Life,
+       slug: if-you-could-only-drive-cars-from-one-brand-for-the-rest-of-your-life- | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (521 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-09 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 1 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-09
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

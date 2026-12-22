@@ -1,0 +1,183 @@
+{
+ "source": "Google News RSS (v3: recency + velocity + diversity)",
+ "keywords": [
+  {
+   "keyword": "Mercedes AMG",
+   "score": 47,
+   "status": "google_news",
+   "weighted_count": 15.6,
+   "recent_articles": 23,
+   "velocity": 1.76,
+   "sources": 54,
+   "recent": 23
+  },
+  {
+   "keyword": "BMW M3",
+   "score": 29,
+   "status": "google_news",
+   "weighted_count": 6.4,
+   "recent_articles": 9,
+   "velocity": 1.47,
+   "sources": 31,
+   "recent": 9
+  },
+  {
+   "keyword": "hypercar",
+   "score": 27,
+   "status": "google_news",
+   "weighted_count": 8.3,
+   "recent_articles": 13,
+   "velocity": 0.96,
+   "sources": 46,
+   "recent": 13
+  },
+  {
+   "keyword": "Tesla Model 3",
+   "score": 23,
+   "status": "google_news",
+   "weighted_count": 5.4,
+   "recent_articles": 8,
+   "velocity": 0.67,
+   "sources": 41,
+   "recent": 8
+  },
+  {
+   "keyword": "Porsche 911",
+   "score": 22,
+   "status": "google_news",
+   "weighted_count": 4.9,
+   "recent_articles": 7,
+   "velocity": 0.44,
+   "sources": 26,
+   "recent": 7
+  },
+  {
+   "keyword": "Nissan GT-R",
+   "score": 22,
+   "status": "google_news",
+   "weighted_count": 2.0,
+   "recent_articles": 2,
+   "velocity": 1.14,
+   "sources": 40,
+   "recent": 2
+  },
+  {
+   "keyword": "Toyota Supra",
+   "score": 20,
+   "status": "google_news",
+   "weighted_count": 0.8,
+   "recent_articles": 1,
+   "velocity": 0.49,
+   "sources": 38,
+   "recent": 1
+  },
+  {
+   "keyword": "electric supercar",
+   "score": 20,
+   "status": "google_news",
+   "weighted_count": 0.5,
+   "recent_articles": 1,
+   "velocity": 0.77,
+   "sources": 55,
+   "recent": 1
+  },
+  {
+   "keyword": "Ferrari",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 55,
+   "recent": 0
+  },
+  {
+   "keyword": "Lamborghini",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 45,
+   "recent": 0
+  },
+  {
+   "keyword": "Honda NSX",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 43,
+   "recent": 0
+  },
+  {
+   "keyword": "Mazda RX-7",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 35,
+   "recent": 0
+  },
+  {
+   "keyword": "GTR R35",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 34,
+   "recent": 0
+  },
+  {
+   "keyword": "GR Supra",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 44,
+   "recent": 0
+  },
+  {
+   "keyword": "JDM",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 46,
+   "recent": 0
+  },
+  {
+   "keyword": "drift car",
+   "score": 0,
+   "status": "google_news",
+   "weighted_count": 0.0,
+   "recent_articles": 0,
+   "velocity": 1.0,
+   "sources": 55,
+   "recent": 0
+  }
+ ],
+ "history_entries": {
+  "Ferrari": 9,
+  "Lamborghini": 9,
+  "Porsche 911": 9,
+  "Toyota Supra": 9,
+  "Nissan GT-R": 9,
+  "Honda NSX": 9,
+  "Mazda RX-7": 8,
+  "BMW M3": 9,
+  "Mercedes AMG": 9,
+  "Tesla Model 3": 9,
+  "GTR R35": 9,
+  "GR Supra": 9,
+  "JDM": 9,
+  "drift car": 9,
+  "electric supercar": 9,
+  "hypercar": 9
+ }
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "title": "Mercedes-AMG C53",
+  "exists": true,
+  "resolved": "Mercedes-AMG C53"
+ },
+ {
+  "title": "Rivian R2",
+  "exists": true,
+  "resolved": "Rivian R2"
+ },
+ {
+  "title": "Rivian R2 (2027)",
+  "exists": true,
+  "resolved": "Rivian R2 (2027)"
+ },
+ {
+  "title": "Lucid Gravity",
+  "exists": true,
+  "resolved": "Lucid Gravity"
+ },
+ {
+  "title": "Lucid Cosmos",
+  "exists": true,
+  "resolved": "Lucid Cosmos"
+ },
+ {
+  "title": "Cupra Leon",
+  "exists": true,
+  "resolved": "Cupra Leon"
+ },
+ {
+  "title": "Maserati Tridente",
+  "exists": true,
+  "resolved": "Maserati Tridente"
+ },
+ {
+  "title": "GMC Sierra",
+  "exists": true,
+  "resolved": "GMC Sierra"
+ },
+ {
+  "title": "Subaru Trailseeker",
+  "exists": true,
+  "resolved": "Subaru Trailseeker"
+ },
+ {
+  "title": "Mitsubishi i-MiEV",
+  "exists": true,
+  "resolved": "Mitsubishi i-MiEV"
+ },
+ {
+  "title": "Mazda CX-50",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "Ford Bronco Sport",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "Chevrolet Blazer EV",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "Maserati MC20",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "Rolls-Royce Spectre",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "McLaren 750S",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "title": "Mercedes-AMG G 63",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+]

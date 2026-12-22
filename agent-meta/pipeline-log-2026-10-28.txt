@@ -1,0 +1,119 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 9 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 5 articles
+[00:02] LLM returned 19/20 translations — using glossary fallback
+[00:02] [DEBUG] raw LLM response (492 chars): '特斯拉第三季利潤跌43%\n美國國家公路交通安全管理局調查福特Godzilla引擎已知凸輪故障\n奧迪全新數碼矩陣燈將轉向燈投射到路面 唔會刺眼其他車\n2027林寶堅尼Revuelto\n你最唔啱自己嘅汽車體驗係咩？\n道奇Charger推出套裝慶祝Mopar 90週年\n被扣押嘅麥拿倫Senna、法拉利SF90同其他高端車第五次送去政府拍賣\nTuro而家可以租特斯拉連全自動駕駛\n2027奧迪SQ9\n2027奧迪Q9\n科尼賽克喺美國召回所有CC850 因泊車煞車故障\nKTM X-Bow GT-XR而家從奧迪引擎獲得更多馬力\n大眾工人唔鍾意奧迪同特朗普嘅聯盟\n呢啲係最好嘅「家電」車\n萬事得停產CX-70 改為賣兩排同三排CX-90\n呢部平價特斯拉Model S行咗135,000英里 仲有驚人嘅續航剩\n2028三菱Outlander新增Rock模式連Diamond Trail Edition套裝\n比亞迪'
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 94 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-28 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-28
+============================================================
+📰 news_to_website.py v3 — 2026-10-28
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Tesla profits drop 43% in Q3
+       slug: tesla-profits-drop-43-in-q3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] NHTSA Probing Ford's Godzilla Engine For Known Cam Failures
+       slug: nhtsa-probing-fords-godzilla-engine-for-known-cam-failures | tags: Ford
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (336 words < 800 min) — skipping
+  [ 3] Audi's New Digital Matrix Lights Project Turn Signals Onto The Road An
+       slug: audis-new-digital-matrix-lights-project-turn-signals-onto-the-road-and | tags: Audi
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (693 words < 800 min) — skipping
+  [ 4] 2027 Lamborghini Revuelto
+       slug: 2027-lamborghini-revuelto | tags: Lamborghini, Electric
+       [body] ✓ 36 paragraphs fetched
+       [body] 1574 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/lamborghini/revuelto... → https://www.caranddriver.com/lamborghini/revuelto
+  [download] ✓ 2027-lamborghini-revuelto-1.jpg (192KB) via og:image
+  [download] ✓ 2027-lamborghini-revuelto-2.jpg (192KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-28-2027-lamborghini-revuelto.md
+  [ 5] What's Your Most Ill-Suited Automotive Experience?
+       slug: whats-your-most-ill-suited-automotive-experience | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (345 words < 800 min) — skipping
+  [ 6] Dodge Charger Gets a Package Celebrating 90 Years of Mopar
+       slug: dodge-charger-gets-a-package-celebrating-90-years-of-mopar | tags: Dodge
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (109 words < 800 min) — skipping
+  [ 7] Seized McLaren Senna, Ferrari SF90, Other High-End Cars Head to Govern
+       slug: seized-mclaren-senna-ferrari-sf90-other-high-end-cars-head-to-governme | tags: Ferrari
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (247 words < 800 min) — skipping
+  [ 8] Turo Now Lets You Rent A Tesla With Full Self-Driving
+       slug: turo-now-lets-you-rent-a-tesla-with-full-self-driving | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] 2027 Audi SQ9
+       slug: 2027-audi-sq9 | tags: Audi
+       [body] ✓ 26 paragraphs fetched
+       [body] 960 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/audi/sq9... → https://www.caranddriver.com/audi/sq9
+  [download] ✓ 2027-audi-sq9-1.jpg (122KB) via og:image
+  [download] ✓ 2027-audi-sq9-2.jpg (122KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-28-2027-audi-sq9.md
+  [10] 2027 Audi Q9
+       slug: 2027-audi-q9 | tags: Audi
+       [body] ✓ 27 paragraphs fetched
+       [body] 914 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/audi/q9... → https://www.caranddriver.com/audi/q9
+  [download] ✓ 2027-audi-q9-1.jpg (445KB) via og:image
+  [download] ✓ 2027-audi-q9-2.jpg (445KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-28-2027-audi-q9.md
+
+  ℹ 7 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-28 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 10 posts
+[OG] done. 4 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-28
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

@@ -1,0 +1,361 @@
+[
+ {
+  "brand": "BMW",
+  "model": "M3",
+  "series_pages": [],
+  "generator_probes": {
+   "bmw|M3": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ },
+ {
+  "brand": "Tesla",
+  "model": "Model 3",
+  "series_pages": [],
+  "generator_probes": {
+   "tesla|Model 3": {
+    "file_read": "wiki/series/tesla/tesla-models.md",
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "tesla|Model": {
+    "file_read": "wiki/series/tesla/tesla-models.md",
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": [
+   "wiki/generations/chiron-super-sport-300-plus.md",
+   "wiki/generations/ix3.md",
+   "wiki/generations/mercedes-amg/amg_gt/gt3_evo.md",
+   "wiki/generations/porsche/911/gt3_rs.md"
+  ]
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "DB11",
+  "series_pages": [],
+  "generator_probes": {
+   "aston-martin|DB11": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|DB11": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|DB11": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": [
+   "wiki/generations/db11.md"
+  ]
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "DB9",
+  "series_pages": [],
+  "generator_probes": {
+   "aston-martin|DB9": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|DB9": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|DB9": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "DBS",
+  "series_pages": [
+   {
+    "path": "wiki/series/aston_martin/dbs_superleggera/dbs_superleggera.md",
+    "bytes": 431,
+    "nodes": 0,
+    "hp_fields": 1,
+    "generator_flat": false
+   },
+   {
+    "path": "wiki/series/aston-martin/aston-martin-dbs.md",
+    "bytes": 2219,
+    "nodes": 6,
+    "hp_fields": 0,
+    "generator_flat": true
+   }
+  ],
+  "generator_probes": {
+   "aston-martin|DBS": {
+    "file_read": "wiki/series/aston-martin/aston-martin-dbs.md",
+    "nodes": 3,
+    "production": [
+     "2007",
+     "2015"
+    ],
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|DBS": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|DBS": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": [
+   "wiki/generations/dbs-superleggera.md"
+  ]
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "One-77",
+  "series_pages": [],
+  "generator_probes": {
+   "aston-martin|One-77": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|One-77": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|One-77": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "Valkyrie",
+  "series_pages": [
+   {
+    "path": "wiki/series/aston_martin/valkyrie/valkyrie.md",
+    "bytes": 413,
+    "nodes": 0,
+    "hp_fields": 1,
+    "generator_flat": false
+   }
+  ],
+  "generator_probes": {
+   "aston-martin|Valkyrie": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|Valkyrie": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|Valkyrie": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "Vantage",
+  "series_pages": [
+   {
+    "path": "wiki/series/aston_martin/vantage/vantage.md",
+    "bytes": 371,
+    "nodes": 0,
+    "hp_fields": 0,
+    "generator_flat": false
+   },
+   {
+    "path": "wiki/series/aston-martin/aston-martin-vantage.md",
+    "bytes": 509,
+    "nodes": 0,
+    "hp_fields": 0,
+    "generator_flat": true
+   }
+  ],
+  "generator_probes": {
+   "aston-martin|Vantage": {
+    "file_read": "wiki/series/aston-martin/aston-martin-vantage.md",
+    "nodes": 0,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   },
+   "aston_martin|Vantage": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   },
+   "aston martin|Vantage": {
+    "file_read": null,
+    "nodes": 0,
+    "production": null,
+    "engine": null,
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": [
+   "wiki/generations/vantage.md"
+  ]
+ },
+ {
+  "brand": "McLaren",
+  "model": "720S",
+  "series_pages": [
+   {
+    "path": "wiki/series/mclaren/mclaren-720s.md",
+    "bytes": 3347,
+    "nodes": 10,
+    "hp_fields": 0,
+    "generator_flat": true
+   }
+  ],
+  "generator_probes": {
+   "mclaren|720S": {
+    "file_read": "wiki/series/mclaren/mclaren-720s.md",
+    "nodes": 5,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ },
+ {
+  "brand": "Bugatti",
+  "model": "Chiron",
+  "series_pages": [
+   {
+    "path": "wiki/series/bugatti/bugatti-chiron.md",
+    "bytes": 497,
+    "nodes": 0,
+    "hp_fields": 0,
+    "generator_flat": true
+   }
+  ],
+  "generator_probes": {
+   "bugatti|Chiron": {
+    "file_read": "wiki/series/bugatti/bugatti-chiron.md",
+    "nodes": 0,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": [
+   "wiki/generations/chiron-pur-sport.md",
+   "wiki/generations/chiron-super-sport-300-plus.md"
+  ]
+ },
+ {
+  "brand": "Bugatti",
+  "model": "Veyron",
+  "series_pages": [
+   {
+    "path": "wiki/series/bugatti/bugatti-veyron.md",
+    "bytes": 497,
+    "nodes": 0,
+    "hp_fields": 0,
+    "generator_flat": true
+   }
+  ],
+  "generator_probes": {
+   "bugatti|Veyron": {
+    "file_read": "wiki/series/bugatti/bugatti-veyron.md",
+    "nodes": 0,
+    "production": null,
+    "engine": "4.0L",
+    "hp_source": null,
+    "error": null
+   }
+  },
+  "generation_files": []
+ }
+]

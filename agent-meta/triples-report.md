@@ -1,102 +1,97 @@
-# Triples Auto-Fill Report
-**Run Time:** 2026-08-09 02:05 HKT
-**Script:** `/home/hermes/.hermes/scripts/triples_auto_fill.py` (cron job `3a6c0a84e726`)
-**Deliver Mode:** `origin` (Context B — system auto-delivers agent final response)
-**Status:** ✅ Idle — No new triples added
+# Triples Auto-Fill Report — 2026-12-22
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**執行時間：** 2026-12-22 02:02 HKT（`date` anchor：2026-12-22 02:02 HKT）
+**Cron job：** `Auto-fill triples from wiki`（id `3a6c0a84e726`，`0 2 * * *`，`deliver=origin` = Context B → system 自動投遞，冇自行 send Telegram）
+**Script：** `/home/hermes/.hermes/scripts/triples_auto_fill.py`（4,773 bytes，mtime 2026-05-12 — 無人改過）
+**Interpreter：** `.venv/bin/python3`（依 project venv 規則，冇用 bare `python3`）
+**Exit code：** 0（無 traceback / stderr）
+**Stdout：** `✅ No new triples to add (all data already exists)`
 
-## 1. 執行狀態
+━━━━
 
-- **Exit code:** 0 (clean exit)
-- **Output:** `✅ No new triples to add (all data already exists)`
-- **Triples.jsonl baseline:** 144 lines (unchanged since 2026-06-16)
-- **Report file mtime:** 1d ago (2026-08-08 02:15) — **idle-path did NOT write report** (known bug #2, skill reference). Hand-written by operator to補 gap.
+## 1️⃣ 執行狀態
 
-**Known script path note:** cron prompt 寫 `~/car-evolution-project/scripts/triples_auto_fill.py` 係錯路徑（404），實際位置 `~/.hermes/scripts/triples_auto_fill.py`。Operator 用 absolute path 起腳。
+✅ Script clean exit 0，今次係 **idle run，零 triples data mutation**。
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- `memory/triples.jsonl`：**144 行**（pre = post）
+- md5：`54a765b0056ed2a563ff1ede74c0110b`（pre-run 同 post-run 完全一致，亦同 12-19 / 12-20 / 12-21 三日一致）
+- 停滯：**189 日**（last data ts 2026-06-16 → today；昨日 report 記 188 日，今日覆算 189 為準）
+- JSONL 完整性：**144 / 144 行全部 valid JSON，0 行 parse error**
+- unique subjects：**51**
 
-## 2. State Snapshot — Wiki Coverage Census
+⚠️ **Bug #2 連續第四日確認：idle path 冇寫 report。**
+- pre-run mtime：`2026-12-21 02:02:55 HKT` / 6,192 bytes
+- post-run mtime：完全無變
+- Script `else` 分支只 print stdout，冇寫 `agent-meta/triples-report.md`
+- 本份報告由 cron operator 手寫補 audit 缺口；寫入前已完整讀取昨日（2026-12-21）97 行舊報告 + 核對 mtime，確認無 sibling 改寫
 
-| Layer | Count | Status |
-|-------|-------|--------|
-| Wiki brand folders (index.md) | 22 | ⚠️ ALL 22 STALE >30d (oldest 2026-05-04) |
-| Wiki brand single-file .md | 3 | `audi.md`, `bmw.md`, `jaguar.md` — **skipped by isdir check** (known bug #1) |
-| Wiki series pages | 139 | Populated layer (scanner唔掃呢層 — known root cause) |
-| Wiki generation pages | 72 | Populated |
-| triples.jsonl | 144 lines | Flat since 2026-06-16 (54 days) |
+## 2️⃣ State Snapshot（今日 02:02 現場實測）
 
-**STALE brand pages (top 10):**
-```
-2026-05-04  wiki/brands/ferrari/index.md
-2026-05-05  wiki/brands/bugatti/index.md
-2026-05-06  wiki/brands/ford/index.md
-2026-05-07  wiki/brands/aston-martin/index.md
-2026-05-07  wiki/brands/{audi,bmw,jaguar}.md
-2026-05-07  wiki/brands/mclaren/index.md, mclaren-p1/index.md
-2026-05-09  wiki/brands/mercedes/index.md
-... (total 22, latest Ferrari 至 2026-05-04 = 97 days stale)
-```
+**Triplestore 完整性**
+- rows 144 / parsed 144 / bad_json 0 / md5 `54a765b0056ed2a563ff1ede74c0110b`
+- stagnation_days = 189 / unique subjects = 51
 
-**DB ↔ Wiki gap:**
-- DB: 4 brands / 9 series / 16 gens (15 published + 1 draft)
-- Wiki: 22 brand folders / 139 series / 72 gen pages
-- DB遠滯後過wiki (DB only tracks 4 manually-ingested brands — wiki covers more via auto-ingestion)
+**Wiki 層 census**
+- brand folders 22 / series 139 files / generations 72 files
+- Bug #1 flat brand `.md`（被 `isdir` skip）：`audi.md` `bmw.md` `jaguar.md`（同昨日，零 node marker，暫時冇實際漏寫）
+- STALE >30d brand files：**25 / 25**
+- **過去 24 小時 wiki 內容層（brands / series / generations / topics）改動：0 個檔案** → idle 係「冇新 source」，唔係 scanner 漏讀
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**DB**
+- brands 4 / series 9 / generations 16 — 與昨日一致
 
-## 3. Triples.jsonl Trend (Flat 54 Days)
+**Freshness（age）**
+- `memory/triples.jsonl` 189d／`wiki/log-ingestion.md` 最後 completion line 仍係 `[2026-06-16 10:01] ✓ Brand Porsche ingested`（其後每日只有 `Started:` 無 completion — auto_wiki_ingestion permanent idle trap 持續；12-21 10:01 亦只到 `Started:`）
+- `wiki/log.md` 最後寫入：今日 01:00（TREND-V3 sibling，`[TREND-V3] v3 scan: 0 spikes`）
 
-```
-2026-06-16 → 144 lines (current baseline)
-2026-05-12 → 100 lines (sync_memory_cache.py burst)
-```
-- 0 new triples in 54 days (2026-06-16 → 2026-08-09)
-- **Root cause:** script scanner 看 `wiki/brands/` stub layer，唔掃 `wiki/series/` populated layer (139 files)。22 stubs 多數冇 parseable 🅿️ Node（只有 Tesla 1/22 有），搞到 idle 永久化。
-- **呢個唔係新 bug** — 2026-07-25/29 + 2026-08-03 已多次確認。
+## 3️⃣ Observations
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**① 今日 idle 係 dedup-correct。** 24h wiki 內容層零改動 + 全部既有 subject 已存在 → `would_append = 0`，無漏讀證據。
 
-## 4. Observations / Known Issues
+**② 深層 audit 與 2026-12-21 report 完全一致，無新變化。** 摘要：
+- 缺 `year_start` 5 subjects / 缺 `year_end` 11 subjects / 缺 HP 12 subjects
+- (s,p) 重複 row 9 組 = 5 矛盾 + 4 同值（generic-word anomaly slugs）
+- 千分位 HP bug 仍係 latent parser bug（stored 值正確，triples.jsonl 無污染）；scan-path redirect 前必先修 comma-aware HP parsing
+- 上游污染未修：series 層 78 個 year_end > 2030、37 檔引用虛構 Wikipedia URL
 
-**4 個 confirmed script bugs（重溫，狀態未變）：**
+**③ `wiki/log.md` append 本 run 跳過。** 檔案 01:00 由 TREND-V3 sibling 寫入（距今約 1 小時，< 6h 安全窗），今日 idle run 零 data mutation，log append 屬 cosmetic；照 race doctrine 同前幾日先例跳過，避免同 sibling 寫入 race。
 
-1. **`isdir` check skip 3 個 single-file brand** — `audi.md`, `bmw.md`, `jaguar.md` 喺 root 最低層唔係 folder，被 `os.path.isdir()` skip 永遠唔 parse。
-2. **Idle path 唔寫 report** — `else: print(...)` 只 stdout，mtime 靜止。✅ Operator hand-write 補咗。
-3. **只 handle 3/8 planned predicates** — `official_horsepower`, `year_start`, `year_end` 三個；缺 `primary_engine`, `engine_code`, `platform`, `available_in_market`, `successor_of`。
-4. **HP range 存做 string** — 例如 `"248-288 hp"`，下游 numeric aggregation 唔 work。
+**④ 本 run 無任何 code / config / DB / wiki content / git mutation。** Worktree 未提交 churn 約 550 entries（昨日約 547），未 commit。
 
-**Environment notes for this run:**
-- ⚠️ **No concurrent write race risk** — wiki/log.md mtime = 2026-08-08 11:07，距今約 15h，cron 上午時段（07:45 LINT、09:00 COMPETITOR、11:00 TOPIC-V2 都未到）。本 idle run 無 data mutation，跳 log append 係安全選擇（AGENTS.md append-only protocol治「唔可刪/改 existing」，唔係「必須 every run append」）。
-- DB operations 冇異常。
+## 4️⃣ Pre-Delivery Checklist
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- [x] `date` anchor 先行（2026-12-22 02:02 HKT）
+- [x] Deliver mode = Context B（jobs.json 實測 `deliver: origin`，冇自行 send Telegram）
+- [x] Script path 正確：`~/.hermes/scripts/triples_auto_fill.py`
+- [x] 用 `.venv/bin/python3`，唔係 bare `python3`
+- [x] Pre-run + post-run mtime / md5 / line count 雙重確認
+- [x] Script exit 0，stdout = `✅ No new triples to add (all data already exists)`
+- [x] 144 / 144 行 valid JSON，0 parse error
+- [x] 24h delta probe：brands / series / generations / topics 全部 0 個檔案有改動
+- [x] Pre-write report race check（完整讀取昨日 97 行 + mtime 無變）
+- [x] log.md sibling race check（01:00 TREND-V3）→ append skipped（documented）
+- [x] 冇 code / config / DB / wiki content / git commit / push / deploy mutation
+- [x] Context B → 冇自行 send Telegram
+- [ ] New triples：**0**（Bug A / permanent idle）
 
-## 5. Actionable Next-Step Options
+## 5️⃣ Actionable Next Steps（需老闆批准，今次冇執行）
 
-**長期 fix（要老闆批准先）：**
+修復順序維持 **P → F → A′ → E**（詳見 2026-12-19 report §5 全文）：
 
-| Option | Effort | Impact |
-|--------|--------|--------|
-| **A. Redirect scanner 去 `wiki/series/` populated layer** | 中 | 🔥 HIGH — 解決 idle trap root cause，109 files 突然可 parse |
-| **B. 改 `os.path.isdir()` 做 `os.path.isfile()` 兼容 single-file brand** | 細 | 將 `audi/bmw/jaguar.md` 納入（每個最少 1 brand folder 神陪 parseable nodes） |
-| **C. 用 `sqlite3.Row` factory + full 8 predicates** | 中 | 結構化HP/引擎/平台 categorization |
-| **D. Stage HP 值比拆 range** — 改 `"248-288 hp"` 做 `max_hp="288"` + `min_hp="248"` | 細 | 解除下游 numeric aggregation |
-| **E. 補 cron idle-path write-report 邏輯** | 細 | 環保 record，唔使 operator 手動補 |
+1. **P（低風險先做）**：年份 regex 支援 `present`；HP regex comma-aware；hashnum 支援 ALPHA；per-predicate dedup「已有 HP row 永不覆寫」護欄；統一 `tesla-semi` predicate 名。
+2. **F（資料手術，需拍板）**：清理 series 78 + generations 29 個不可能 year_end、37 檔虛構 URL、generic-word node title；每批 ≤20。
+3. **A′（scanner rewrite）**：redirect 去 `wiki/series/` + `rglob` + 4 種 marker format 支援；必須先完成 P。
+4. **E**：補 primary_engine / platform / available_in_market / successor_of；HP range 拆 min/max。
+5. **Bug #2**：script idle branch 都寫 report，operator 唔使每日手寫。
+6. **Census tool line 192 label bug** 修正。
 
-**本次 cron run 採取嘅行動：**
-- ✅ Operator 手動寫咗呢份 report（補 bug #2）
-- ✅ 記錄 census data
-- ⏸️ 沒改 script 或 DB（要老闆批准）
-- ⏸️ 沒執行 `sync_memory_cache.py` 手動同步（triples flat 嘅 root cause 係 scanner bugs，唔係 sync 工具唔運作）
+━━━━
 
-**老闆下次 interactive session 可以考慮：**
-1. 批准 Option A + B 一次過做（最大效益 minimal effort）
-2. 或者行 `python3 scripts/sync_memory_cache.py --all` 做臨時手動同步
-3. 都唔做→現狀冇變化但確認本系統運作正常
+## 6️⃣ Step Log
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-*Generated by Hermes cron operator @ 2026-08-09 02:05 HKT*
-*Skill: car-evolution | Cron job: Auto-fill triples from wiki (id 3a6c0a84e726)*
+- 2026-12-22 02:02 — Pre-flight：script / report / triples pre-run mtime、jobs.json 確認 deliver=origin
+- 2026-12-22 02:02 — Run script：`.venv/bin/python3 /home/hermes/.hermes/scripts/triples_auto_fill.py` → exit 0 / `✅ No new triples to add`
+- 2026-12-22 02:02 — Post-run mtime / md5 / line count → triples 無變；report 無變（Bug #2 第四日）
+- 2026-12-22 02:03 — Census probe：144 rows / 51 subjects / 189d stagnation；24h wiki delta = 0 檔；DB 4/9/16
+- 2026-12-22 02:03 — log.md sibling check：01:00 TREND-V3 → append skipped（race doctrine）
+- 2026-12-22 02:03 — Write `triples-report.md`（operator 補 idle-path report）

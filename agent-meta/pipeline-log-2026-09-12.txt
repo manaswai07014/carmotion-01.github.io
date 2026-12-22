@@ -1,0 +1,139 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 102 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-12 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-12
+============================================================
+📰 news_to_website.py v3 — 2026-09-12
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • are-garbage-trucks-the-next-frontier-of-public-surveillance — Are Garbage Trucks the Next Frontier of Public Surveillance?
+     • mclaren-x-1-the-one-off-supercar-that-ignored-everything-mclaren-stood — McLaren X-1: The One-Off Supercar That Ignored Everything Mc
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] Stellantis Recalls 200,000 Jeeps Over Faulty Tire Monitors
+       slug: stellantis-recalls-200000-jeeps-over-faulty-tire-monitors | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (583 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Weirdest Non-Car Stuff Made by American Car Compani' → 'The Weirdest Non-Car Stuff Made by American Car Compani'
+  [ 4] The Weirdest Non-Car Stuff Made by American Car Companies
+       slug: the-weirdest-non-car-stuff-made-by-american-car-companies | tags: Industry
+       [body] ✓ 31 paragraphs fetched
+       [body] 2296 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWxRakV... → https://www.motortrend.com/features/weird-non-car-stuff-from-american-car-companies
+  [download] ✓ the-weirdest-non-car-stuff-made-by-american-car-companies-1.jpg (428KB) via og:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-12-the-weirdest-non-car-stuff-made-by-american-car-companies.md
+       [Q3] title cleaned: 'How to buy a bargain BMW sports car with McLaren doors ' → 'How to buy a bargain BMW sports car with McLaren doors '
+  [ 5] How to buy a bargain BMW sports car with McLaren doors and a Mini engi
+       slug: how-to-buy-a-bargain-bmw-sports-car-with-mclaren-doors-and-a-mini-engi | tags: McLaren
+       [body] ✓ 41 paragraphs fetched
+       [body] 3005 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFNERHl... → https://www.evo.co.uk/bmw/i8/209084/bmw-i8-2014-2020-review-futuristic-hybrid-sports-car-now-looks-a-bargain
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--JQI0BFoF--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--9PxNGH5d--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--NnXmR5En--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--ZtNHZtfl--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--Ug1cc9IA--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--Y8hDE3uu--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--3hfD-9gi--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--snQ4xv3L--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--JQI0BFoF--/f_auto,t_card-mobile@1/v1738...)
+  [IMG] Wikipedia fallback: no relevant images found (searched 'McLaren buy bargain BMW')
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-12-how-to-buy-a-bargain-bmw-sports-car-with-mclaren-doors-and-a-mini-engi.md
+  [ 6] Which Car Has The Greatest Rear Wing Of All Time?
+       slug: which-car-has-the-greatest-rear-wing-of-all-time | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (423 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Tesla Cybercab—Which ‘Doesn’t Need Manual Controls’' → 'The Tesla Cybercab—Which ‘Doesn’t Need Manual Controls’'
+  [ 7] The Tesla Cybercab—Which ‘Doesn’t Need Manual Controls’— Has Secret Ma
+       slug: the-tesla-cybercabwhich-doesnt-need-manual-controls-has-secret-manual- | tags: Tesla
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (403 words < 800 min) — skipping
+       [Q3] title cleaned: 'Tesla Cybercab First Ride: What It’s Really Like to Use' → 'Tesla Cybercab First Ride: What It’s Really Like to Use'
+  [ 8] Tesla Cybercab First Ride: What It’s Really Like to Use Tesla’s New Au
+       slug: tesla-cybercab-first-ride-what-its-really-like-to-use-teslas-new-auton | tags: Tesla
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (366 words < 800 min) — skipping
+  [ 9] EV batteries last longer than drivers feared
+       slug: ev-batteries-last-longer-than-drivers-feared | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] Here's The Unimaginably Huge Number Of Pictures Taken By Flock Cameras
+       slug: heres-the-unimaginably-huge-number-of-pictures-taken-by-flock-cameras- | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (441 words < 800 min) — skipping
+  [11] Flock Cameras Are Under Fire, But The Private Networks You Can’t See M
+       slug: flock-cameras-are-under-fire-but-the-private-networks-you-cant-see-may | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] Mini 1998 GT Edition Gets JCW Brakes And Looks, But It Has Nothing To 
+       slug: mini-1998-gt-edition-gets-jcw-brakes-and-looks-but-it-has-nothing-to-d | tags: Mini
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (438 words < 800 min) — skipping
+  [13] Our Silly Trade War With Canada Bans Can-Am Spyder And Canyon
+       slug: our-silly-trade-war-with-canada-bans-can-am-spyder-and-canyon | tags: Spy Shots
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (501 words < 800 min) — skipping
+  [14] Mercedes-AMG Brings Back the V-8 Sports Coupe with the CLE 646
+       slug: mercedes-amg-brings-back-the-v-8-sports-coupe-with-the-cle-646 | tags: Mercedes
+       [body] ✓ 13 paragraphs fetched
+       [body] 818 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/news/a73674190/mercedes-amg-cle... → https://www.caranddriver.com/news/a73674190/mercedes-amg-cle-646-spezialanfertigung-revealed/
+  [download] ✓ mercedes-amg-brings-back-the-v-8-sports-coupe-with-the-cle-646-1.jpg (482KB) via og:image
+  [download] ✓ mercedes-amg-brings-back-the-v-8-sports-coupe-with-the-cle-646-2.jpg (482KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-12-mercedes-amg-brings-back-the-v-8-sports-coupe-with-the-cle-646.md
+
+  ℹ 9 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-12 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 3 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-12
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

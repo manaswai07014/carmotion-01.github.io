@@ -1,0 +1,141 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:00] LLM returned 18/20 translations — using glossary fallback
+[00:00] [DEBUG] raw LLM response (501 chars): '特斯拉Cybertruck係美國最暢銷二手貨車\n第三十八卷 八月號\n男子涉嫌淨係問人攞車匙就偷走價值15萬美元嘅平治G級\n汽車仍然係美加貿易爭端嘅爭議焦點\n寶馬紅燈停停走走功能將於12月率先喺美國汽車出現\n最佳雪地車\n邊款車係你慶幸已經停產？\n奧迪申請觸控屏後面摺疊出嚟嘅實體按鈕專利\n珍貴水晶金Lexus LFA喺差唔多13年後再次被發現！\n售價7,999美元，呢架2017 Alfa Romeo Giulia係咪平靚正？\n冬季天氣嚴重影響電動車續航距離，有一間車廠嘅表現比特斯拉好\n現代新款Tucson終於推出混能越野版本\n2027年豐田GRMN Corolla真係值得你迫自己買\n賓利Bentayga X越野SUV獲批推出\nVolkswagen為ID. Cross加入運動R-Line造型\n新款Suzuki Ignis係另一款歐洲有售、美國冇嘅平價電動車\n福特勒芒Hypercar完成首次艱苦嘅'
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-26 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-26
+============================================================
+📰 news_to_website.py v3 — 2026-11-26
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] The Tesla Cybertruck Is America’s Fastest-Selling Used Truck
+       slug: the-tesla-cybertruck-is-americas-fastest-selling-used-truck | tags: Tesla
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (143 words < 800 min) — skipping
+  [ 2] Volume 38 Augths
+       slug: volume-38-augths | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (113 words < 800 min) — skipping
+  [ 3] Man Allegedly Steals $150,000 Mercedes-Benz G-Wagen By Simply Asking f
+       slug: man-allegedly-steals-150000-mercedes-benz-g-wagen-by-simply-asking-for | tags: Mercedes
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (344 words < 800 min) — skipping
+  [ 4] Autos Are Still The Sticking Point In The U.S.-Canada Trade War
+       slug: autos-are-still-the-sticking-point-in-the-us-canada-trade-war | tags: Industry
+       [body] ✓ 45 paragraphs fetched
+       [body] 2050 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2328041/autos-still-sticking-point-... → https://www.jalopnik.com/2328041/autos-still-sticking-point-u-s-canada-trade-war/
+  [download] ✓ autos-are-still-the-sticking-point-in-the-us-canada-trade-war-1.jpg (244KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/autos-are-still-the-sticking-point-in-the-u...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-26-autos-are-still-the-sticking-point-in-the-us-canada-trade-war.md
+  [ 5] BMW's Red-Light Stop-And-Go Hits U.S. Cars in December
+       slug: bmws-red-light-stop-and-go-hits-us-cars-in-december | tags: BMW
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (447 words < 800 min) — skipping
+  [ 6] Best Cars for Snow
+       slug: best-cars-for-snow | tags: Industry
+       [body] ✓ 21 paragraphs fetched
+       [body] 910 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/features/a74466080/best-cars-fo... → https://www.caranddriver.com/features/a74466080/best-cars-for-snow/
+  [download] ✓ best-cars-for-snow-1.jpg (205KB) via og:image
+  [download] ✓ best-cars-for-snow-2.jpg (205KB) via twitter:image
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-26-best-cars-for-snow.md
+  [ 7] What Car Are You Glad Is Dead?
+       slug: what-car-are-you-glad-is-dead | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (427 words < 800 min) — skipping
+  [ 8] Audi Patents Physical Buttons That Fold Out from Behind a Touchscreen
+       slug: audi-patents-physical-buttons-that-fold-out-from-behind-a-touchscreen | tags: Audi
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (412 words < 800 min) — skipping
+  [ 9] Rare Crystal Gold Lexus LFA spotted after nearly 13 years!
+       slug: rare-crystal-gold-lexus-lfa-spotted-after-nearly-13-years | tags: Lexus
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (209 words < 800 min) — skipping
+  [10] At $7,999, Is This 2017 Alfa Romeo Giulia A Beautiful Bargain?
+       slug: at-7999-is-this-2017-alfa-romeo-giulia-a-beautiful-bargain | tags: Alfa Romeo
+       [body] ✓ 18 paragraphs fetched
+       [body] 946 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2326777/2017-alfa-romeo-giulia-for-... → https://www.jalopnik.com/2326777/2017-alfa-romeo-giulia-for-sale-7999/
+  [download] ✓ at-7999-is-this-2017-alfa-romeo-giulia-a-beautiful-bargain-1.jpg (342KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-7999-is-this-2017-alfa-romeo-giulia-a-be...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-26-at-7999-is-this-2017-alfa-romeo-giulia-a-beautiful-bargain.md
+
+  ℹ 7 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-26 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 3 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-26
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

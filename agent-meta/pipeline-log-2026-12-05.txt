@@ -1,0 +1,279 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Retry 1/3 for TTAC: <urlopen error [Errno 101] Network is unreachable>
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 104 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-05 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-05
+============================================================
+📰 news_to_website.py v3 — 2026-12-05
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • us-plots-legislation-banning-sale-of-chinese-vehicles — U.S. Plots Legislation Banning Sale of Chinese Vehicles
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to' → 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to'
+  [ 1] Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to Catch One
+       slug: ioniq-5-robotaxis-are-now-loose-in-vegas-heres-how-to-catch-one | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (488 words < 1000 min) — skipping
+       [Q3] title cleaned: 'McLaren’s next Ferrari-fighting supercar is getting an ' → 'McLaren’s next Ferrari-fighting supercar is getting an '
+  [ 3] McLaren’s next Ferrari-fighting supercar is getting an engine downgrad
+       slug: mclarens-next-ferrari-fighting-supercar-is-getting-an-engine-downgrade | tags: Ferrari
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (553 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ford to End Car Production in Germany After Nearly 100 ' → 'Ford to End Car Production in Germany After Nearly 100 '
+  [ 4] Ford to End Car Production in Germany After Nearly 100 Years
+       slug: ford-to-end-car-production-in-germany-after-nearly-100-years | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (388 words < 1000 min) — skipping
+  [ 5] 1982 DeLorean DMC-12: Driving the Car of 1980s Dreams
+       slug: 1982-delorean-dmc-12-driving-the-car-of-1980s-dreams | tags: Industry
+       [body] ✓ 32 paragraphs fetched
+       [body] 1151 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/1982-delore... → https://www.thetruthaboutcars.com/cars/news-blog/1982-delorean-dmc-12-driving-the-car-of-1980s-dreams-45137296?utm_mediu
+  [download] ✓ 1982-delorean-dmc-12-driving-the-car-of-1980s-dreams-1.jpg (106KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x234 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/10101/1982-delorean-dm...)
+  [download] ✓ 1982-delorean-dmc-12-driving-the-car-of-1980s-dreams-2.jpg (47KB) via picture
+  [download] ✓ 1982-delorean-dmc-12-driving-the-car-of-1980s-dreams-3.jpg (54KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/03/10192/worthy-of-the-na...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15221/a-week-with-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/27/11451/honda-civic-hatc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/24/09471/electric-is-here...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/23/10081/the-new-2027-lex...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/16/01341/the-second-time-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/11/16381/acura-integra-ty...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/21/21311/ford-bronco-rece...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/16/15131/reviving-our-sup...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/05/13081/tesla-model-3-ge...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/13162/question-of-the-...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/18/09581/how-to-fix-a-stu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/21/15341/volvo-poaches-sk...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/21/10061/the-14-pivots-th...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/10171/acura-nexera-vis...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/02/09321/stellantis-sets-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/23/09501/question-of-the-...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/23/03281/prime-day-upgrad...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15073/saving-this-300-...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/20/15141/toyota-building-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/13/14391/gas-war-we-alleg...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/27/10231/tales-from-the-b...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/04/18/17061/qotd-is-an-elect...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/07/29/14301/lawsuits-mount-o...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9435 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-05-1982-delorean-dmc-12-driving-the-car-of-1980s-dreams.md
+  [ 6] Tesla Superchargers Hit a Thanksgiving Record, Waits Fell
+       slug: tesla-superchargers-hit-a-thanksgiving-record-waits-fell | tags: Tesla
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (526 words < 1000 min) — skipping
+  [ 7] Why It’s So Easy for NASCAR Drivers to Speed on Pit Lane
+       slug: why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane | tags: Industry
+       [body] ✓ 30 paragraphs fetched
+       [body] 1217 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/why-its-so-... → https://www.thetruthaboutcars.com/cars/news-blog/why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane-45137293?utm_me
+  [download] ✓ why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane-1.jpg (122KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x230 (27KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/09501/why-its-so-easy-...)
+  [download] ✓ why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane-2.jpg (54KB) via picture
+  [download] ✓ why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane-3.jpg (61KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/03/10192/worthy-of-the-na...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/10101/1982-delorean-dm...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15221/a-week-with-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/27/11451/honda-civic-hatc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/24/09471/electric-is-here...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/23/10081/the-new-2027-lex...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/16/01341/the-second-time-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/10/10061/barra-sticks-to-...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/12571/the-ford-probe-1...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/13/08071/chilly-cars-coff...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/04/15032/question-of-the-...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/30/15511/2027-bmw-3-serie...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/22/16091/toyota-begins-u-...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/07/15381/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/09/15241/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/24/10232/ford-dangles-60-...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/08/12541/rumor-claims-the...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/30/14203/used-car-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/21/15162/gm-teases-8-3-li...)
+  [filter] skipped small image 350x220 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/29/13241/question-of-the-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/20/10131/tales-from-the-b...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/10351/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/25/19331/how-did-volvo-ge...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/09571/ford-may-bring-b...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/10/08441/boston-dynamics-...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] thinking-off transient error (attempt 1/3): Request timed out. — retrying in 10s
+  [LLM] thinking-off transient error (attempt 2/3): Request timed out. — retrying in 20s
+  [LLM] + rewrite generated (8168 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-05-why-its-so-easy-for-nascar-drivers-to-speed-on-pit-lane.md
+       [Q3] title cleaned: 'A brand new Cupra Leon for over 25 per cent off - Evo' → 'A brand new Cupra Leon for over 25 per cent off'
+  [ 8] A brand new Cupra Leon for over 25 per cent off
+       slug: a-brand-new-cupra-leon-for-over-25-per-cent-off | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (305 words < 1000 min) — skipping
+  [ 9] Save 15% on F-150 and Bronco Accessories With This Ford Discount Code
+       slug: save-15-on-f-150-and-bronco-accessories-with-this-ford-discount-code | tags: Ford
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (124 words < 1000 min) — skipping
+  [10] You can now hail a robotaxi through Uber in Las Vegas
+       slug: you-can-now-hail-a-robotaxi-through-uber-in-las-vegas | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'This is the first production version of JAS’s new ‘Tens' → 'This is the first production version of JAS’s new ‘Tens'
+  [11] This is the first production version of JAS’s new ‘Tensei’, and it’s a
+       slug: this-is-the-first-production-version-of-jass-new-tensei-and-its-a-carb | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (270 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Opinion: Ford should stop blaming everything else for i' → 'Opinion: Ford should stop blaming everything else for i'
+  [12] Opinion: Ford should stop blaming everything else for its Euro failure
+       slug: opinion-ford-should-stop-blaming-everything-else-for-its-euro-failures | tags: Ford, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (595 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ford is killing off the Capri and Explorer because it’s' → 'Ford is killing off the Capri and Explorer because it’s'
+  [13] Ford is killing off the Capri and Explorer because it’s closing its Co
+       slug: ford-is-killing-off-the-capri-and-explorer-because-its-closing-its-col | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (344 words < 1000 min) — skipping
+       [Q3] title cleaned: 'From Aston Martin Valhalla to VW Golf GTI Edition 50 – ' → 'From Aston Martin Valhalla to VW Golf GTI Edition 50 – '
+  [14] From Aston Martin Valhalla to VW Golf GTI Edition 50 – our Car of the 
+       slug: from-aston-martin-valhalla-to-vw-golf-gti-edition-50-our-car-of-the-ye | tags: Aston Martin
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (423 words < 1000 min) — skipping
+       [Q3] title cleaned: '2027 Toyota Cars Lineup: Paving the Way for More Sports' → '2027 Toyota Cars Lineup: Paving the Way for More Sports'
+  [15] 2027 Toyota Cars Lineup: Paving the Way for More Sports Cars
+       slug: 2027-toyota-cars-lineup-paving-the-way-for-more-sports-cars | tags: Toyota
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (92 words < 1000 min) — skipping
+  [16] America Is Getting Closer To Banning Chinese Cars Until At Least 2042
+       slug: america-is-getting-closer-to-banning-chinese-cars-until-at-least-2042 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [17] Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says
+       slug: tesla-will-sell-a-few-cybercabs-this-month-elon-musk-says | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [18] This One-Off Porsche 911 GT3 Pays Tribute To A Racing Icon
+       slug: this-one-off-porsche-911-gt3-pays-tribute-to-a-racing-icon | tags: Porsche, Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (583 words < 1000 min) — skipping
+  [19] Hyundai Santa Fe Being Prepped for Facelift
+       slug: hyundai-santa-fe-being-prepped-for-facelift | tags: Hyundai
+       [body] ✓ 21 paragraphs fetched
+       [SKIP] body too short (959 words < 1000 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 1000 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-05 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-05 00:17 HKT
+   post : 1982-delorean-dmc-12-driving-the-car-of-1980s-dreams
+   url  : https://carmotion-daily.pages.dev/news/2026/12/05/1982-delorean-dmc-12-driving-the-car-of-1980s-dreams/
+   sha  : dbff9449
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for dbff9449 (deployment 153cda6f queued)
+Traceback (most recent call last):
+  File "/home/hermes/car-evolution-project/scripts/verify_live_deploy.py", line 293, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hermes/car-evolution-project/scripts/verify_live_deploy.py", line 270, in main
+    if not dep_id:
+           ^^^^^^
+UnboundLocalError: cannot access local variable 'dep_id' where it is not associated with a value
+⚠️ Step 4/4: Verify live site serves today's post (+ self-heal deploy) exited with code 1
+
+============================================================
+📋 Pipeline Summary — 2026-12-05
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ❌ STALE
+  LLM rephrased: 2
+  LLM fallback: 0
+  LLM disabled: False

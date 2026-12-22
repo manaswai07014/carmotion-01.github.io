@@ -1,0 +1,167 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 3 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 101 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-03 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-03
+============================================================
+📰 news_to_website.py v3 — 2026-12-03
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Nissan's Cost-Cutting Is Over, Now Is The Time Of Growth
+       slug: nissans-cost-cutting-is-over-now-is-the-time-of-growth | tags: Nissan
+       [body] ✓ 25 paragraphs fetched
+       [body] 1072 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2333472/nissan-cost-cutting-over-ti... → https://www.jalopnik.com/2333472/nissan-cost-cutting-over-time-growth/
+  [download] ✓ nissans-cost-cutting-is-over-now-is-the-time-of-growth-1.jpg (338KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/nissans-cost-cutting-is-over-now-is-the-tim...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-03-nissans-cost-cutting-is-over-now-is-the-time-of-growth.md
+  [ 2] These Are Our Readers' Favorite Toyotas
+       slug: these-are-our-readers-favorite-toyotas | tags: Toyota
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (783 words < 1000 min) — skipping
+  [ 3] An NBA Star Built The Ultimate Mercedes 600 SEC
+       slug: an-nba-star-built-the-ultimate-mercedes-600-sec | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 4] The TVR Griffith Is Finally Happening, 9 Years After Its Unveiling
+       slug: the-tvr-griffith-is-finally-happening-9-years-after-its-unveiling | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (513 words < 1000 min) — skipping
+  [ 5] Ford Recalls 704,152 Escapes, Bronco Sports Over Exhaust Leak
+       slug: ford-recalls-704152-escapes-bronco-sports-over-exhaust-leak | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (457 words < 1000 min) — skipping
+  [ 6] Which Natural Feature Should A New Car Be Named After?
+       slug: which-natural-feature-should-a-new-car-be-named-after | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (542 words < 1000 min) — skipping
+  [ 7] BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get
+       slug: bmws-cheapest-i3-in-china-has-a-battery-europe-doesnt-get | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 8] 4 Automakers Say Their Own Dealers Are Overcharging Them For Repairs
+       slug: 4-automakers-say-their-own-dealers-are-overcharging-them-for-repairs | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (498 words < 1000 min) — skipping
+  [ 9] First Honda NSX Restomod Looks Crazy Good In Carbon Fiber
+       slug: first-honda-nsx-restomod-looks-crazy-good-in-carbon-fiber | tags: Honda
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [10] 2027 Acura MDX Maintains Its Base Price, but the Type S Is Missing
+       slug: 2027-acura-mdx-maintains-its-base-price-but-the-type-s-is-missing | tags: Acura
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (699 words < 1000 min) — skipping
+  [11] 2027 Acura MDX Drops Zesty Type S, But Lesser Trims Benefit
+       slug: 2027-acura-mdx-drops-zesty-type-s-but-lesser-trims-benefit | tags: Acura
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (369 words < 1000 min) — skipping
+  [12] Way More EV Drivers In Texas Can Now Charge At Home For Free. Here's H
+       slug: way-more-ev-drivers-in-texas-can-now-charge-at-home-for-free-heres-how | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'Alpina’s return will rest on its Bentley and Range Rove' → 'Alpina’s return will rest on its Bentley and Range Rove'
+  [13] Alpina’s return will rest on its Bentley and Range Rover rivals
+       slug: alpinas-return-will-rest-on-its-bentley-and-range-rover-rivals | tags: Bentley
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (646 words < 1000 min) — skipping
+  [14] Used EVs Were More Likely To Have Problems. Gas Cars Had Worse Ones
+       slug: used-evs-were-more-likely-to-have-problems-gas-cars-had-worse-ones | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [15] At $3,800, Is This 5.9-Converted 1997 Jeep Grand Cherokee A Grand Barg
+       slug: at-3800-is-this-59-converted-1997-jeep-grand-cherokee-a-grand-bargain | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [body] 1002 words (≥1000 ✓)
+  [decoder] https://www.jalopnik.com/2332438/1997-jeep-grand-cherokee-v8... → https://www.jalopnik.com/2332438/1997-jeep-grand-cherokee-v8-for-sale-3800/
+  [download] ✓ at-3800-is-this-59-converted-1997-jeep-grand-cherokee-a-grand-bargain-1.jpg (365KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/at-3800-is-this-5-9-converted-1997-jeep-gra...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-03-at-3800-is-this-59-converted-1997-jeep-grand-cherokee-a-grand-bargain.md
+  [16] BMW's Next iX1 Is Going Back To Basics In One Surprising Way
+       slug: bmws-next-ix1-is-going-back-to-basics-in-one-surprising-way | tags: BMW
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (569 words < 1000 min) — skipping
+  [17] You can now hail a robotaxi through Uber in Las Vegas
+       slug: you-can-now-hail-a-robotaxi-through-uber-in-las-vegas | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [18] Of Mice and Mammoths: Mini, Hummer, And the Profits (And Perils) of No
+       slug: of-mice-and-mammoths-mini-hummer-and-the-profits-and-perils-of-nostalg | tags: Mini
+       [body] ✓ 16 paragraphs fetched
+       [body] 1876 words (≥1000 ✓)
+  [decoder] https://www.roadandtrack.com/car-culture/a74313262/of-mice-a... → https://www.roadandtrack.com/car-culture/a74313262/of-mice-and-mammoths-mini-hummer-volume-38/
+  [download] ✓ of-mice-and-mammoths-mini-hummer-and-the-profits-and-perils-of-nostalg-1.jpg (381KB) via og:image
+  [download] ✓ of-mice-and-mammoths-mini-hummer-and-the-profits-and-perils-of-nostalg-2.jpg (381KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-12-03-of-mice-and-mammoths-mini-hummer-and-the-profits-and-perils-of-nostalg.md
+
+  ℹ 15 article(s) skipped (body < 1000 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-03 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 4 generated, 2 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-03
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

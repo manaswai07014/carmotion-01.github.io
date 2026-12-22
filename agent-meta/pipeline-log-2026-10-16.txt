@@ -1,0 +1,143 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 4 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 94 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-16 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-16
+============================================================
+📰 news_to_website.py v3 — 2026-10-16
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Xpeng Thinks It Can Outsell Ford In Europe
+       slug: xpeng-thinks-it-can-outsell-ford-in-europe | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 2] Used Ford F-150 Lightning EV Pickup Trucks Are A Hot Commodity At 50% 
+       slug: used-ford-f-150-lightning-ev-pickup-trucks-are-a-hot-commodity-at-50-o | tags: Ford, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (636 words < 800 min) — skipping
+  [ 3] VW Boss Says U.S. Will Get a New ID.Buzz That’ll Cost Less Too
+       slug: vw-boss-says-us-will-get-a-new-idbuzz-thatll-cost-less-too | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (606 words < 800 min) — skipping
+  [ 4] Maserati CEO Teases a New EV SUV and a Wagon-Like Crossover
+       slug: maserati-ceo-teases-a-new-ev-suv-and-a-wagon-like-crossover | tags: Maserati, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (121 words < 800 min) — skipping
+  [ 5] The Wrangler Switchback Is Jeep's Answer To The Ford Bronco RTR
+       slug: the-wrangler-switchback-is-jeeps-answer-to-the-ford-bronco-rtr | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (386 words < 800 min) — skipping
+  [ 6] Worldwide Boom In Solar Power Might Just Bring Hope To Your Coal-Black
+       slug: worldwide-boom-in-solar-power-might-just-bring-hope-to-your-coal-black | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [body] 1100 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2287047/worldwide-boom-in-solar-pow... → https://www.jalopnik.com/2287047/worldwide-boom-in-solar-power-brings-hope/
+  [download] ✓ worldwide-boom-in-solar-power-might-just-bring-hope-to-your-coal-black-1.jpg (920KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/worldwide-boom-in-solar-power-might-just-br...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-16-worldwide-boom-in-solar-power-might-just-bring-hope-to-your-coal-black.md
+  [ 7] ‘Left! Left! Left!’ Brings Rally Co-Driving to the Video Game World
+       slug: left-left-left-brings-rally-co-driving-to-the-video-game-world | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (667 words < 800 min) — skipping
+  [ 8] Tested: 2027 Mercedes-Benz GLC400 Electric Shouts Through a Closed Mou
+       slug: tested-2027-mercedes-benz-glc400-electric-shouts-through-a-closed-mout | tags: Mercedes, Electric
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (241 words < 800 min) — skipping
+  [ 9] View Interior Photos of the 2027 Mercedes-Benz GLC EV
+       slug: view-interior-photos-of-the-2027-mercedes-benz-glc-ev | tags: Mercedes, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (232 words < 800 min) — skipping
+  [10] GM Once Tried To Scrap This Cadillac 'Dream Car' That Just Sold For $4
+       slug: gm-once-tried-to-scrap-this-cadillac-dream-car-that-just-sold-for-4945 | tags: Cadillac
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (560 words < 800 min) — skipping
+  [11] Software development and rules stability: Prototype racing in 2030
+       slug: software-development-and-rules-stability-prototype-racing-in-2030 | tags: Electric, Spy Shots, Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] Porsche's Gas-Powered Macan Replacement Is Hiding Under This Widebody 
+       slug: porsches-gas-powered-macan-replacement-is-hiding-under-this-widebody-a | tags: Porsche
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (463 words < 800 min) — skipping
+  [13] The Bugatti Tourbillon Isn't A Track Car, But It Sure Performs Like On
+       slug: the-bugatti-tourbillon-isnt-a-track-car-but-it-sure-performs-like-one | tags: Bugatti
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (414 words < 800 min) — skipping
+  [14] Tom Cruise Wants to Race in ARCA for ‘Days of Thunder 2’ Prep, NASCAR 
+       slug: tom-cruise-wants-to-race-in-arca-for-days-of-thunder-2-prep-nascar-ceo | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (273 words < 800 min) — skipping
+  [15] Kawasaki Versys 900 Presages A New Age Of The Sport Tourer
+       slug: kawasaki-versys-900-presages-a-new-age-of-the-sport-tourer | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (418 words < 800 min) — skipping
+  [16] Teen Stole Corvette From Relative Who’d Paid His Bail, Police Say, The
+       slug: teen-stole-corvette-from-relative-whod-paid-his-bail-police-say-then-l | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+  [17] Less-Extreme Ford Broncos Score the Bronco Raptor’s V-6 for 2027, Minu
+       slug: less-extreme-ford-broncos-score-the-bronco-raptors-v-6-for-2027-minus- | tags: Ford
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (283 words < 800 min) — skipping
+  [18] Maserati Isn't for Sale, Stellantis CEO Says; Concepts That Speak to F
+       slug: maserati-isnt-for-sale-stellantis-ceo-says-concepts-that-speak-to-futu | tags: Maserati
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (264 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-16 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 1 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-16
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

@@ -1,0 +1,279 @@
+{
+  "probe_ts": "2026-12-05 07:22:34",
+  "method": "script calc_velocity, today's earlier RSS runs excluded from baseline",
+  "spikes_ge_70": [],
+  "rows": [
+    {
+      "keyword": "Porsche 911",
+      "velocity_excl_today": 2.0,
+      "score_recomputed": 55,
+      "script_score_incl_today": 55,
+      "sources_count": 38,
+      "recent_articles": 22,
+      "weighted_count": 17.7,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 6.94,
+      "rank": 1
+    },
+    {
+      "keyword": "hypercar",
+      "velocity_excl_today": 1.55,
+      "score_recomputed": 37,
+      "script_score_incl_today": 36,
+      "sources_count": 46,
+      "recent_articles": 15,
+      "weighted_count": 11.3,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 7.3,
+      "rank": 2
+    },
+    {
+      "keyword": "Tesla Model 3",
+      "velocity_excl_today": 1.22,
+      "score_recomputed": 33,
+      "script_score_incl_today": 31,
+      "sources_count": 40,
+      "recent_articles": 13,
+      "weighted_count": 10.7,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 8.74,
+      "rank": 3
+    },
+    {
+      "keyword": "Ferrari",
+      "velocity_excl_today": 2.0,
+      "score_recomputed": 28,
+      "script_score_incl_today": 28,
+      "sources_count": 50,
+      "recent_articles": 6,
+      "weighted_count": 4.2,
+      "baseline_rows_used": 6,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.03,
+      "rank": 4
+    },
+    {
+      "keyword": "BMW M3",
+      "velocity_excl_today": 1.01,
+      "score_recomputed": 24,
+      "script_score_incl_today": 24,
+      "sources_count": 36,
+      "recent_articles": 6,
+      "weighted_count": 4.4,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 4.34,
+      "rank": 5
+    },
+    {
+      "keyword": "Mercedes AMG",
+      "velocity_excl_today": 1.01,
+      "score_recomputed": 23,
+      "script_score_incl_today": 23,
+      "sources_count": 35,
+      "recent_articles": 5,
+      "weighted_count": 3.4,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 3.36,
+      "rank": 6
+    },
+    {
+      "keyword": "drift car",
+      "velocity_excl_today": 2.0,
+      "score_recomputed": 23,
+      "script_score_incl_today": 23,
+      "sources_count": 54,
+      "recent_articles": 2,
+      "weighted_count": 1.8,
+      "baseline_rows_used": 4,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 0.57,
+      "rank": 7
+    },
+    {
+      "keyword": "Honda NSX",
+      "velocity_excl_today": 0.88,
+      "score_recomputed": 21,
+      "script_score_incl_today": 21,
+      "sources_count": 40,
+      "recent_articles": 2,
+      "weighted_count": 1.5,
+      "baseline_rows_used": 3,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.7,
+      "rank": 8
+    },
+    {
+      "keyword": "Toyota Supra",
+      "velocity_excl_today": 0.76,
+      "score_recomputed": 21,
+      "script_score_incl_today": 21,
+      "sources_count": 38,
+      "recent_articles": 3,
+      "weighted_count": 1.8,
+      "baseline_rows_used": 6,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 2.37,
+      "rank": 9
+    },
+    {
+      "keyword": "GR Supra",
+      "velocity_excl_today": 0.3,
+      "score_recomputed": 20,
+      "script_score_incl_today": 20,
+      "sources_count": 41,
+      "recent_articles": 1,
+      "weighted_count": 0.5,
+      "baseline_rows_used": 6,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.65,
+      "rank": 10
+    },
+    {
+      "keyword": "GTR R35",
+      "velocity_excl_today": 0.77,
+      "score_recomputed": 20,
+      "script_score_incl_today": 20,
+      "sources_count": 38,
+      "recent_articles": 1,
+      "weighted_count": 0.8,
+      "baseline_rows_used": 5,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.04,
+      "rank": 11
+    },
+    {
+      "keyword": "JDM",
+      "velocity_excl_today": 0.3,
+      "score_recomputed": 20,
+      "script_score_incl_today": 0,
+      "sources_count": 48,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "baseline_rows_used": 3,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.43,
+      "rank": 12
+    },
+    {
+      "keyword": "Lamborghini",
+      "velocity_excl_today": 0.48,
+      "score_recomputed": 20,
+      "script_score_incl_today": 20,
+      "sources_count": 40,
+      "recent_articles": 2,
+      "weighted_count": 1.0,
+      "baseline_rows_used": 4,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 2.08,
+      "rank": 13
+    },
+    {
+      "keyword": "Mazda RX-7",
+      "velocity_excl_today": 0.3,
+      "score_recomputed": 20,
+      "script_score_incl_today": 0,
+      "sources_count": 36,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "baseline_rows_used": 3,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 0.93,
+      "rank": 14
+    },
+    {
+      "keyword": "Nissan GT-R",
+      "velocity_excl_today": 0.4,
+      "score_recomputed": 20,
+      "script_score_incl_today": 20,
+      "sources_count": 36,
+      "recent_articles": 1,
+      "weighted_count": 0.8,
+      "baseline_rows_used": 7,
+      "baseline_distinct_days": 6,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 1.99,
+      "rank": 15
+    },
+    {
+      "keyword": "electric supercar",
+      "velocity_excl_today": 0.3,
+      "score_recomputed": 20,
+      "script_score_incl_today": 0,
+      "sources_count": 56,
+      "recent_articles": 0,
+      "weighted_count": 0.0,
+      "baseline_rows_used": 3,
+      "baseline_distinct_days": 7,
+      "baseline_day_span": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "baseline_avg_wc": 0.67,
+      "rank": 16
+    }
+  ]
+}

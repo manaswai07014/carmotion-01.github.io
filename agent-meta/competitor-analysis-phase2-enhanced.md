@@ -1,28 +1,31 @@
-# 📊 Daily Competitor Report — 2026-12-15 09:02 HKT
+# 📊 Daily Competitor Report — 2026-12-22 09:02 HKT
 
 ## ⚠️ DATA FRESHNESS
 - **Status:** ✅ LIVE
-- **Generated:** 2026-12-15 09:02 HKT
+- **Generated:** 2026-12-22 09:02 HKT
 - **API Status:** ✅ Successful
 
 ## 📱 Channel Overview
 | Channel | Subscribers | Shorts | Viral |
 |---------|------------|--------|-------|
-| @kizzombie | 1,080,000 | 682 | 217 |
-| @motomorfosis | 287,000 | 84 | 5 |
+| @kizzombie | 1,080,000 | 684 | 217 |
+| @motomorfosis | 287,000 | 90 | 5 |
 
 ## 🚨 Early Warning (Past 7 Days)
 | Channel | New Shorts | New Viral |
 |---------|-----------|----------|
 | @kizzombie | 2 | 0 |
-| @motomorfosis | 2 | 0 |
+| @motomorfosis | 6 | 0 |
 **@kizzombie recent uploads:**
-  • Pontiac Record Holders (2026-12-09) | 11,437 views
-  • Ford in NASCAR: All 7 Generations (2026-12-08) | 135,259 views
+  • Cars We Lost in 2026 (2026-12-21) | 4,731 views
+  • Nissan Skyline Evolution (1957–2027) | All 14 Generations (2026-12-20) | 8,351 views
 
 **@motomorfosis recent uploads:**
-  • The Birth of the Motorcycle: 1867–1903 (2026-12-12) | 4,407 views
-  • The Strange Bicycle That Started It All | Bicycle Evolution (2026-12-10) | 10,961 views
+  • How Honda Super Cub Changed America's View of Motorcycles (2026-12-21) | 1,297 views
+  • Ketika Vespa Menjadi Raksasa Skuter di Indonesia (2026-12-20) | 1,062 views
+  • Toyota Rush dan Ledakan Popularitas SUV di Indonesia (2026-12-19) | 551 views
+  • Suzuki Satria: Desain Boleh Dikritik, Penjualan Tetap Berbic (2026-12-18) | 751 views
+  • Yamaha R15: Born in India, 2008! (2026-12-17) | 797 views
 
 | Brand | kizzombie | motomorfosis | Opportunity |
 |-------|----------|--------------|-------------|
@@ -37,9 +40,9 @@
 | Rolls-Royce | 1 | 2 | 🌊 MEDIUM |
 | BMW | 21 | 8 | 🔴 CROWDED |
 | Mercedes | 28 | 6 | 🔴 CROWDED |
-| Nissan | 21 | 4 | 🔴 CROWDED |
-| Toyota | 40 | 8 | 🔴 CROWDED |
-| Honda | 24 | 6 | 🔴 CROWDED |
+| Nissan | 22 | 4 | 🔴 CROWDED |
+| Toyota | 40 | 9 | 🔴 CROWDED |
+| Honda | 24 | 7 | 🔴 CROWDED |
 
 ## 📡 Data Source
 - **Source:** YouTube Data API v3 (live) OR cached data

@@ -1,0 +1,160 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 9 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-07 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-07
+============================================================
+📰 news_to_website.py v3 — 2026-12-07
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to' → 'Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to'
+  [ 1] Ioniq 5 Robotaxis Are Now Loose in Vegas. Here’s How to Catch One
+       slug: ioniq-5-robotaxis-are-now-loose-in-vegas-heres-how-to-catch-one | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (488 words < 1000 min) — skipping
+       [Q3] title cleaned: 'McLaren’s next Ferrari-fighting supercar is getting an ' → 'McLaren’s next Ferrari-fighting supercar is getting an '
+  [ 2] McLaren’s next Ferrari-fighting supercar is getting an engine downgrad
+       slug: mclarens-next-ferrari-fighting-supercar-is-getting-an-engine-downgrade | tags: Ferrari
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (553 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ford to End Car Production in Germany After Nearly 100 ' → 'Ford to End Car Production in Germany After Nearly 100 '
+  [ 3] Ford to End Car Production in Germany After Nearly 100 Years
+       slug: ford-to-end-car-production-in-germany-after-nearly-100-years | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (388 words < 1000 min) — skipping
+       [Q3] title cleaned: 'A brand new Cupra Leon for over 25 per cent off - Evo' → 'A brand new Cupra Leon for over 25 per cent off'
+  [ 4] A brand new Cupra Leon for over 25 per cent off
+       slug: a-brand-new-cupra-leon-for-over-25-per-cent-off | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (305 words < 1000 min) — skipping
+  [ 5] You can now hail a robotaxi through Uber in Las Vegas
+       slug: you-can-now-hail-a-robotaxi-through-uber-in-las-vegas | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'This is the first production version of JAS’s new ‘Tens' → 'This is the first production version of JAS’s new ‘Tens'
+  [ 6] This is the first production version of JAS’s new ‘Tensei’, and it’s a
+       slug: this-is-the-first-production-version-of-jass-new-tensei-and-its-a-carb | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (270 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Opinion: Ford should stop blaming everything else for i' → 'Opinion: Ford should stop blaming everything else for i'
+  [ 7] Opinion: Ford should stop blaming everything else for its Euro failure
+       slug: opinion-ford-should-stop-blaming-everything-else-for-its-euro-failures | tags: Ford, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (586 words < 1000 min) — skipping
+  [ 8] America Is Getting Closer To Banning Chinese Cars Until At Least 2042
+       slug: america-is-getting-closer-to-banning-chinese-cars-until-at-least-2042 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 9] Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says
+       slug: tesla-will-sell-a-few-cybercabs-this-month-elon-musk-says | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [10] Hyundai Santa Fe Being Prepped for Facelift
+       slug: hyundai-santa-fe-being-prepped-for-facelift | tags: Hyundai
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (830 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Next Honda CR-V, Accord, Passport, and Ridgeline Will G' → 'Next Honda CR-V, Accord, Passport, and Ridgeline Will G'
+  [11] Next Honda CR-V, Accord, Passport, and Ridgeline Will Go Hybrid-Only
+       slug: next-honda-cr-v-accord-passport-and-ridgeline-will-go-hybrid-only | tags: Honda
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (383 words < 1000 min) — skipping
+  [13] Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Mi
+       slug: toyota-could-walk-away-from-a-self-driving-chip-its-suppliers-spent-mi | tags: Toyota, Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [14] Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months
+       slug: some-guy-in-denver-has-been-egging-waymos-robotaxis-for-months | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [15] How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say
+       slug: how-much-range-does-a-7-year-old-ev-lose-heres-what-owners-say | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'The 197mph Aston Martin DBX707 is one of the best SUVs ' → 'The 197mph Aston Martin DBX707 is one of the best SUVs '
+  [16] The 197mph Aston Martin DBX707 is one of the best SUVs on sale
+       slug: the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale | tags: Aston Martin
+       [body] ✓ 34 paragraphs fetched
+       [body] 2481 words (≥1000 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlQ3eS1... → https://www.evo.co.uk/aston-martin/dbx/206853/aston-martin-dbx707-2022-2026-review-one-of-the-finest-super-suvs-weve
+  [IMG] real extractor error: [Errno 2] No such file or directory: '/home/hermes/car-evolution-project/website/static/images/news/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale-1.jpg' -> '/home/hermes/car-evolution-project/website/static/images/news/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale-1.png'
+  [IMG] Wikipedia fallback: no relevant images found (searched 'Aston Martin 197mph Aston Martin')
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (10159 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-07-the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale.md
+       [Q3] title cleaned: 'Ford Recalls More Than 700,000 Bronco Sport and Escape ' → 'Ford Recalls More Than 700,000 Bronco Sport and Escape '
+  [17] Ford Recalls More Than 700,000 Bronco Sport and Escape Models After Tw
+       slug: ford-recalls-more-than-700000-bronco-sport-and-escape-models-after-two | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (297 words < 1000 min) — skipping
+  [18] Ford issues massive recall after exhaust leaks kill two
+       slug: ford-issues-massive-recall-after-exhaust-leaks-kill-two | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [19] Cheaper, better, more efficient? Ford’s next hands-free assist.
+       slug: cheaper-better-more-efficient-fords-next-hands-free-assist | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+
+  ℹ 17 article(s) skipped (body < 1000 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-07 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-07 00:05 HKT
+   post : the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale
+   url  : https://carmotion-daily.pages.dev/news/2026/12/07/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale/
+   sha  : 5175c322
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for 5175c322 (deployment cd810d5b queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment deploy/active
+    ⏳ CF Pages deployment deploy/success
+✅ CF Pages deployment succeeded (deploy/success)
+✅ Live verified after deploy — https://carmotion-daily.pages.dev/news/2026/12/07/the-197mph-aston-martin-dbx707-is-one-of-the-best-suvs-on-sale/ (title present)
+✓ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — OK
+
+============================================================
+📋 Pipeline Summary — 2026-12-07
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ✅
+  LLM rephrased: 1
+  LLM fallback: 0
+  LLM disabled: False

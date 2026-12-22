@@ -1,0 +1,163 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 5 articles
+[00:04] LLM returned 19/20 translations — using glossary fallback
+[00:04] [DEBUG] raw LLM response (479 chars): '美國二手電動車市場而家比二手油車市場仲要熱\n豐田Snowhunter概念車準備征服無可避免嘅AI引發核冬天\n2027凌志TX混能\n日產帶住300匹Sentra SE-R致敬版棍波去SEMA\n啲騎呢特斯拉輪冚係咪真係可以增加續航？\n2027起亞EV9多咗標準配備但加價極少\n奧迪數碼矩陣LED燈點樣將自適應駕駛遠光燈帶到美國\n如果你吊銷駕照期間揸車，或者唔好喺呢部特別嘅雪佛蘭Camaro度踩到105英里\n絕對最適合送禮嘅樂高車仔套裝\n幫特斯拉Roadster推進器補充燃料唔會好似充電咁簡單\nMini唔會放棄佢嘅圓形屏幕，就算難用都好\n通用汽車終於會出混能跨界車\n前車主喺我哋讀者架車度做嘅蠢決定\n越野路華召回近94,000部攬勝SUV\n攬勝GT真係一架車，唔係SUV？越野路華披露更多佢低矮嘅豪華旅行車\n奧迪嘅電動跑車會同保時捷718共用平台\n吉普Shortcut概念車就係品牌嘅化身\n邊架車係你永'
+[00:04] Using API key for 20 titles
+[00:04] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:04] Done. Fetched 95 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-29 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-29
+============================================================
+📰 news_to_website.py v3 — 2026-10-29
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] The Used EV Market Is Now Hotter than the Used Gas Car Market in Ameri
+       slug: the-used-ev-market-is-now-hotter-than-the-used-gas-car-market-in-ameri | tags: Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (596 words < 800 min) — skipping
+  [ 2] Toyota Snowhunter Concepts Ready To Conquer The Inevitable A.I.-Induce
+       slug: toyota-snowhunter-concepts-ready-to-conquer-the-inevitable-ai-induced- | tags: Toyota, Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (399 words < 800 min) — skipping
+  [ 3] 2027 Lexus TX Hybrid
+       slug: 2027-lexus-tx-hybrid | tags: Lexus
+       [body] ✓ 37 paragraphs fetched
+       [body] 1395 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/lexus/tx-hybrid-2027... → https://www.caranddriver.com/lexus/tx-hybrid-2027
+  [download] ✓ 2027-lexus-tx-hybrid-1.jpg (231KB) via og:image
+  [download] ✓ 2027-lexus-tx-hybrid-2.jpg (231KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-29-2027-lexus-tx-hybrid.md
+  [ 4] Nissan Is Bringing a 300-HP Sentra SE-R Tribute With a Stick Shift to 
+       slug: nissan-is-bringing-a-300-hp-sentra-se-r-tribute-with-a-stick-shift-to- | tags: Nissan
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (331 words < 800 min) — skipping
+  [ 5] Do Those Funky Tesla Wheel Covers Actually Boost Range?
+       slug: do-those-funky-tesla-wheel-covers-actually-boost-range | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] 2027 Kia EV9 Gets More Standard Features with Minimal Price Increases
+       slug: 2027-kia-ev9-gets-more-standard-features-with-minimal-price-increases | tags: Kia, Electric
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (521 words < 800 min) — skipping
+  [ 7] How Audi’s Digital Matrix LED Lights Bring Adaptive Driving Beams to t
+       slug: how-audis-digital-matrix-led-lights-bring-adaptive-driving-beams-to-th | tags: Audi
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (265 words < 800 min) — skipping
+  [ 8] If You're Driving With a Suspended License, Maybe Don't Do 105 MPH in 
+       slug: if-youre-driving-with-a-suspended-license-maybe-dont-do-105-mph-in-thi | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (343 words < 800 min) — skipping
+  [ 9] The Absolute Best Lego Car Sets for Gifting
+       slug: the-absolute-best-lego-car-sets-for-gifting | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (150 words < 800 min) — skipping
+  [10] Refilling Tesla Roadster thrusters won’t be as simple as charging
+       slug: refilling-tesla-roadster-thrusters-wont-be-as-simple-as-charging | tags: Tesla
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (179 words < 800 min) — skipping
+  [11] Mini Won't Give Up Its Round Screens, Even If They're Hard To Use
+       slug: mini-wont-give-up-its-round-screens-even-if-theyre-hard-to-use | tags: Mini, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] GM Will Finally Make Hybrid Crossovers
+       slug: gm-will-finally-make-hybrid-crossovers | tags: Industry
+       [body] ✓ 24 paragraphs fetched
+       [body] 1077 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2299494/gm-finally-making-hybrid-cr... → https://www.jalopnik.com/2299494/gm-finally-making-hybrid-crossovers/
+  [download] ✓ gm-will-finally-make-hybrid-crossovers-1.jpg (373KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/intr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/intr...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/1st-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/1st-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/2nd-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/2nd-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/3rd-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/3rd-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/4th-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/4th-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/the-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/gm-will-finally-make-hybrid-crossovers/the-...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-29-gm-will-finally-make-hybrid-crossovers.md
+  [13] The Dumb Decisions Previous Owners Made With Our Readers' Cars
+       slug: the-dumb-decisions-previous-owners-made-with-our-readers-cars | tags: Electric
+       [body] ✓ 19 paragraphs fetched
+       [body] 1189 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2299329/terrible-decisions-previous... → https://www.jalopnik.com/2299329/terrible-decisions-previous-owners-made-with-readers-cars/
+  [download] ✓ the-dumb-decisions-previous-owners-made-with-our-readers-cars-1.jpg (343KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/the-dumb-decisions-previous-owners-made-wit...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-29-the-dumb-decisions-previous-owners-made-with-our-readers-cars.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-29 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 10 posts
+[OG] done. 3 generated, 7 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-29
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

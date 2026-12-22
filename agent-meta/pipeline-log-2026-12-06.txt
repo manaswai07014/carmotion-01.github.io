@@ -1,0 +1,221 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:02] Translated 20 titles via llm_client (NVIDIA primary)
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 104 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-06 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-06
+============================================================
+📰 news_to_website.py v3 — 2026-12-06
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'McLaren’s next Ferrari-fighting supercar is getting an ' → 'McLaren’s next Ferrari-fighting supercar is getting an '
+  [ 1] McLaren’s next Ferrari-fighting supercar is getting an engine downgrad
+       slug: mclarens-next-ferrari-fighting-supercar-is-getting-an-engine-downgrade | tags: Ferrari
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (553 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ford to End Car Production in Germany After Nearly 100 ' → 'Ford to End Car Production in Germany After Nearly 100 '
+  [ 2] Ford to End Car Production in Germany After Nearly 100 Years
+       slug: ford-to-end-car-production-in-germany-after-nearly-100-years | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (388 words < 1000 min) — skipping
+  [ 3] You can now hail a robotaxi through Uber in Las Vegas
+       slug: you-can-now-hail-a-robotaxi-through-uber-in-las-vegas | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'This is the first production version of JAS’s new ‘Tens' → 'This is the first production version of JAS’s new ‘Tens'
+  [ 4] This is the first production version of JAS’s new ‘Tensei’, and it’s a
+       slug: this-is-the-first-production-version-of-jass-new-tensei-and-its-a-carb | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (270 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Opinion: Ford should stop blaming everything else for i' → 'Opinion: Ford should stop blaming everything else for i'
+  [ 5] Opinion: Ford should stop blaming everything else for its Euro failure
+       slug: opinion-ford-should-stop-blaming-everything-else-for-its-euro-failures | tags: Ford, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (592 words < 1000 min) — skipping
+  [ 6] America Is Getting Closer To Banning Chinese Cars Until At Least 2042
+       slug: america-is-getting-closer-to-banning-chinese-cars-until-at-least-2042 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 7] Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says
+       slug: tesla-will-sell-a-few-cybercabs-this-month-elon-musk-says | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 8] Hyundai Santa Fe Being Prepped for Facelift
+       slug: hyundai-santa-fe-being-prepped-for-facelift | tags: Hyundai
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (830 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Next Honda CR-V, Accord, Passport, and Ridgeline Will G' → 'Next Honda CR-V, Accord, Passport, and Ridgeline Will G'
+  [ 9] Next Honda CR-V, Accord, Passport, and Ridgeline Will Go Hybrid-Only
+       slug: next-honda-cr-v-accord-passport-and-ridgeline-will-go-hybrid-only | tags: Honda
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (383 words < 1000 min) — skipping
+  [10] Worthy of the Name? The 2026 Honda Prelude is a Hybrid and Surprisingl
+       slug: worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly | tags: Honda
+       [body] ✓ 36 paragraphs fetched
+       [body] 1340 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/worthy-of-t... → https://www.thetruthaboutcars.com/cars/news-blog/worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly-
+  [download] ✓ worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly-1.jpg (114KB) via og:image
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/20/12063/junkyard-find-19...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x231 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/03/10192/worthy-of-the-na...)
+  [download] ✓ worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly-2.jpg (46KB) via picture
+  [download] ✓ worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly-3.jpg (53KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/02/10101/1982-delorean-dm...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/30/15221/a-week-with-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/27/11451/honda-civic-hatc...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/24/09471/electric-is-here...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/23/10081/the-new-2027-lex...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/16/01341/the-second-time-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/11/16381/acura-integra-ty...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/27/16371/2027-ford-maveri...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/31/16071/evs-after-the-7-...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/17/09581/why-he-bought-a-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/06/10/16356/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/23/15531/extreme-haulers-...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/09/18101/jeep-recalling-o...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/17/16141/volvo-bets-its-9...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/09/15241/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/26/00481/porsche-tells-54...)
+  [filter] skipped small image 350x220 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/21/00461/gr-sport-rav4-ye...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/02/15421/acura-nsx-nc1-is...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/19/10391/red-e-charge-add...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/02/20/07401/tesla-looking-to...)
+  [filter] skipped small image 350x220 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/14471/tesla-buys-out-i...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/13/01291/the-attachment-t...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/30/14203/used-car-of-the-...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/19/14311/temerario-spyder...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8821 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-06-worthy-of-the-name-the-2026-honda-prelude-is-a-hybrid-and-surprisingly.md
+  [11] Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Mi
+       slug: toyota-could-walk-away-from-a-self-driving-chip-its-suppliers-spent-mi | tags: Toyota, Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [12] Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months
+       slug: some-guy-in-denver-has-been-egging-waymos-robotaxis-for-months | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [13] How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say
+       slug: how-much-range-does-a-7-year-old-ev-lose-heres-what-owners-say | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'If the Ford Fiesta's dead, what small car do you buy in' → 'If the Ford Fiesta's dead, what small car do you buy in'
+  [14] If the Ford Fiesta's dead, what small car do you buy instead?
+       slug: if-the-ford-fiestas-dead-what-small-car-do-you-buy-instead | tags: Ford
+       [body] ✓ 49 paragraphs fetched
+       [body] 3135 words (≥1000 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiakFVX3lxTFBQbGZjX3R... → https://www.evo.co.uk/best-cars/17942/best-small-cars-2027
+  [download] ✓ if-the-ford-fiestas-dead-what-small-car-do-you-buy-instead-1.jpg (213KB) via og:image
+  [filter] skipped small image 375x211 (31KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/12/best-small-cars-2026.jpg?w=375&amp;h=210&am...)
+  [filter] skipped small image 375x211 (18KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2025/08%20Aug/Renault_5_evo_01_trytl9.jpg?w=375&amp...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (9987 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-06-if-the-ford-fiestas-dead-what-small-car-do-you-buy-instead.md
+  [15] Question of the Day: Can We Harness the Sun?
+       slug: question-of-the-day-can-we-harness-the-sun | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (458 words < 1000 min) — skipping
+  [16] Building a Dream Spec Honda S2000
+       slug: building-a-dream-spec-honda-s2000 | tags: Honda
+       [body] ✓ 20 paragraphs fetched
+       [SKIP] body too short (849 words < 1000 min) — skipping
+  [17] LS-Swapped 1987 Chevy Monte Carlo SS Doubles the Power, Cuts Emissions
+       slug: ls-swapped-1987-chevy-monte-carlo-ss-doubles-the-power-cuts-emissions- | tags: Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (602 words < 1000 min) — skipping
+       [Q3] title cleaned: 'Ford Recalls More Than 700,000 Bronco Sport and Escape ' → 'Ford Recalls More Than 700,000 Bronco Sport and Escape '
+  [18] Ford Recalls More Than 700,000 Bronco Sport and Escape Models After Tw
+       slug: ford-recalls-more-than-700000-bronco-sport-and-escape-models-after-two | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (297 words < 1000 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 1000 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-06 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 2 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-06 00:08 HKT
+   post : if-the-ford-fiestas-dead-what-small-car-do-you-buy-instead
+   url  : https://carmotion-daily.pages.dev/news/2026/12/06/if-the-ford-fiestas-dead-what-small-car-do-you-buy-instead/
+   sha  : c8b60a7f
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for c8b60a7f (deployment e6d3f291 queued)
+Traceback (most recent call last):
+  File "/home/hermes/car-evolution-project/scripts/verify_live_deploy.py", line 293, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hermes/car-evolution-project/scripts/verify_live_deploy.py", line 270, in main
+    if not dep_id:
+           ^^^^^^
+UnboundLocalError: cannot access local variable 'dep_id' where it is not associated with a value
+⚠️ Step 4/4: Verify live site serves today's post (+ self-heal deploy) exited with code 1
+
+============================================================
+📋 Pipeline Summary — 2026-12-06
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ❌ STALE
+  LLM rephrased: 2
+  LLM fallback: 0
+  LLM disabled: False

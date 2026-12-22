@@ -1,0 +1,150 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 5 articles
+[00:00] Translated 20 titles via llm_client (NVIDIA primary)
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 95 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-05 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-05
+============================================================
+📰 news_to_website.py v3 — 2026-11-05
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Democrats Win Big Could Complicate Trump's Emissions Plans
+       slug: democrats-win-big-could-complicate-trumps-emissions-plans | tags: Industry
+       [body] ✓ 25 paragraphs fetched
+       [body] 1114 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2306546/democrats-win-big-trump-emi... → https://www.jalopnik.com/2306546/democrats-win-big-trump-emissions-plans/
+  [download] ✓ democrats-win-big-could-complicate-trumps-emissions-plans-1.jpg (306KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/democrats-win-big-complicating-trumps-emiss...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-05-democrats-win-big-could-complicate-trumps-emissions-plans.md
+  [ 2] These Automakers Have The Coolest Model Names According To Our Readers
+       slug: these-automakers-have-the-coolest-model-names-according-to-our-readers | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (534 words < 800 min) — skipping
+  [ 3] 1966 Ford Mustang R125 Honors 125 Years Of Racing Heritage
+       slug: 1966-ford-mustang-r125-honors-125-years-of-racing-heritage | tags: Ford, Motorsport
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (404 words < 800 min) — skipping
+  [ 4] China's BMW 3 Series Is As Big As An American 5 Series
+       slug: chinas-bmw-3-series-is-as-big-as-an-american-5-series | tags: BMW
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (509 words < 800 min) — skipping
+  [ 5] This V-16 Resurrects a Forgotten Engine Architecture for a Custom Buil
+       slug: this-v-16-resurrects-a-forgotten-engine-architecture-for-a-custom-buil | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (614 words < 800 min) — skipping
+  [ 6] 2026 Tesla Model Y Performance vs. 2027 Rivian R2 Performance Comparis
+       slug: 2026-tesla-model-y-performance-vs-2027-rivian-r2-performance-compariso | tags: Tesla
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (187 words < 800 min) — skipping
+  [ 7] View Interior Photos of the 2027 Rivian R2 Performance
+       slug: view-interior-photos-of-the-2027-rivian-r2-performance | tags: Rivian
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (252 words < 800 min) — skipping
+  [ 8] View Exterior Photos of the 2027 Rivian R2 Performance
+       slug: view-exterior-photos-of-the-2027-rivian-r2-performance | tags: Rivian
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (275 words < 800 min) — skipping
+  [ 9] View Interior Photos of the 2026 Tesla Model Y Performance
+       slug: view-interior-photos-of-the-2026-tesla-model-y-performance | tags: Tesla
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (275 words < 800 min) — skipping
+  [10] View Exterior Photos of the 2026 Tesla Model Y Performance
+       slug: view-exterior-photos-of-the-2026-tesla-model-y-performance | tags: Tesla
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (292 words < 800 min) — skipping
+  [11] 2027 Honda Africa Twin Offers More Displacement, Skyhook Suspension, A
+       slug: 2027-honda-africa-twin-offers-more-displacement-skyhook-suspension-and | tags: Honda, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (712 words < 800 min) — skipping
+  [12] This Slammed ’55 Chevy Bel Air Restomod Packs a 741-HP V-8
+       slug: this-slammed-55-chevy-bel-air-restomod-packs-a-741-hp-v-8 | tags: Electric
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (392 words < 800 min) — skipping
+  [13] What Risky Car Purchase Ended Up More Reliable Than People Usually Ass
+       slug: what-risky-car-purchase-ended-up-more-reliable-than-people-usually-ass | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+  [14] This Startup Is Turning Used E-Bike Batteries Into Affordable Energy S
+       slug: this-startup-is-turning-used-e-bike-batteries-into-affordable-energy-s | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'evo magazine issue 352 December 2026 – on sale now - Ev' → 'evo magazine issue 352 December 2026 – on sale now'
+  [15] evo magazine issue 352 December 2026 – on sale now
+       slug: evo-magazine-issue-352-december-2026-on-sale-now | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (293 words < 800 min) — skipping
+  [16] Ayrton Senna's Legendary Honda NSX Just Set An Auction Record: $1.7 Mi
+       slug: ayrton-sennas-legendary-honda-nsx-just-set-an-auction-record-17-millio | tags: Honda
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] This Tacoma-Based Lexus Pickup Makes A Strong Case For An Official Lux
+       slug: this-tacoma-based-lexus-pickup-makes-a-strong-case-for-an-official-lux | tags: Lexus
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (489 words < 800 min) — skipping
+  [18] What If Alfa Romeo Actually Built A Production Cuorerosso Sedan?
+       slug: what-if-alfa-romeo-actually-built-a-production-cuorerosso-sedan | tags: Alfa Romeo
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (639 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-05 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 5 posts
+[OG] done. 1 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-05
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

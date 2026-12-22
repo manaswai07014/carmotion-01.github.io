@@ -1,0 +1,232 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 8 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-12 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-12
+============================================================
+📰 news_to_website.py v3 — 2026-10-12
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'BMW adds fiery M Performance M60 versions of iX3 and ne' → 'BMW adds fiery M Performance M60 versions of iX3 and ne'
+  [ 1] BMW adds fiery M Performance M60 versions of iX3 and new iX4 coupe SUV
+       slug: bmw-adds-fiery-m-performance-m60-versions-of-ix3-and-new-ix4-coupe-suv | tags: BMW
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (622 words < 800 min) — skipping
+  [ 2] Jaguar Type 01 debuts; now, no one remembers the electric Ferrari
+       slug: jaguar-type-01-debuts-now-no-one-remembers-the-electric-ferrari | tags: Ferrari, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] AI/ML is becoming a performance factor in motorsport
+       slug: aiml-is-becoming-a-performance-factor-in-motorsport | tags: Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Porsche wants to beat Ferrari and is building a superca' → 'Porsche wants to beat Ferrari and is building a superca'
+  [ 4] Porsche wants to beat Ferrari and is building a supercar for the job
+       slug: porsche-wants-to-beat-ferrari-and-is-building-a-supercar-for-the-job | tags: Ferrari
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (509 words < 800 min) — skipping
+       [Q3] title cleaned: '2027 Jaguar Type 01 First Look: It’s Finally Here, and ' → '2027 Jaguar Type 01 First Look: It’s Finally Here, and '
+  [ 5] 2027 Jaguar Type 01 First Look: It’s Finally Here, and the 1,016-HP El
+       slug: 2027-jaguar-type-01-first-look-its-finally-here-and-the-1016-hp-electr | tags: Jaguar, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (700 words < 800 min) — skipping
+       [Q3] title cleaned: '16 things you need to know about the new Jaguar Type 01' → '16 things you need to know about the new Jaguar Type 01'
+  [ 6] 16 things you need to know about the new Jaguar Type 01
+       slug: 16-things-you-need-to-know-about-the-new-jaguar-type-01 | tags: Jaguar
+       [body] ✓ 17 paragraphs fetched
+       [body] 1021 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUdjMzh... → https://www.topgear.com/car-news/electric/16-things-you-need-know-about-new-jaguar-type-01
+  [download] ✓ 16-things-you-need-to-know-about-the-new-jaguar-type-01-1.jpg (132KB) via og:image
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/10/7%20Jag....)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/1%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/2%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/3%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/4%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/5%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/6%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/7%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/8%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/9%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/10%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/11%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/12%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/13%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/14%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/15%20Jag.jpg?w=424&amp;h=239...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/16%20Jag.jpg?w=424&amp;h=239...)
+  [filter] skipped small image 405x228 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/10%20-%2...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/20%20-%2...)
+  [filter] skipped small image 405x228 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/access-1...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/09/6e6ad1c7...)
+  [filter] skipped small image 405x228 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/Jeep%20C...)
+  [filter] skipped small image 405x228 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-12-16-things-you-need-to-know-about-the-new-jaguar-type-01.md
+  [ 9] All-electric camping gets a solar upgrade: The 2027 Pebble Flow
+       slug: all-electric-camping-gets-a-solar-upgrade-the-2027-pebble-flow | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Range anxiety? Here are 26 range-extender EVs on sale n' → 'Range anxiety? Here are 26 range-extender EVs on sale n'
+  [10] Range anxiety? Here are 26 range-extender EVs on sale now (or coming s
+       slug: range-anxiety-here-are-26-range-extender-evs-on-sale-now-or-coming-soo | tags: Electric
+       [body] ✓ 29 paragraphs fetched
+       [body] 2064 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1lSNXk... → https://www.topgear.com/car-news/hybrid/range-anxiety-here-are-26-range-extender-evs-sale-now-or-coming-soon
+  [download] ✓ range-anxiety-here-are-26-range-extender-evs-on-sale-now-or-coming-soo-1.jpg (98KB) via og:image
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/10/19-Lotus...)
+  [filter] skipped small image 424x239 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/1%20-%20Ford%20F-150%20Light...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/2%20-%20Freelander%208.jpg?w...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/3%20-%20Genesis%20EREV.jpg?w...)
+  [filter] skipped small image 424x238 (35KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/4%20-%20Hyundai%20Santa%20Fe...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/5%20-%20Ineos%20Fusilier.jpg...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/6%20-%20Jeep%20Grand%20Wagon...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/7%20-%20Karma%20Amaris.jpg?w...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/8%20-%20Karma%20Gyesera.jpg?...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/9%20-%20Kia%20Telluride%20ER...)
+  [filter] skipped small image 424x238 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/10%20-%20Kia%20Telluride%20E...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/11%20-%20Leapmotor%20B10%20R...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/12%20-%20Leapmotor%20C10%20R...)
+  [filter] skipped small image 424x238 (23KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/13%20-%20LEVC%20TX.jpg?w=424...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/14%20-%20Ram%201500%20REV.jp...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/15%20-%20Renault%20range%20e...)
+  [filter] skipped small image 424x238 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/16%20-%20Scout%20Terra%20Har...)
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/17%20-%20Scout%20Traveler%20...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/18%20-%20Xpeng%20L03.jpg?w=4...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/19%20-%20Yangwang%20U8.jpg?w...)
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/20%20-%20Horse%20X-Range%20C...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/21%20-%20BYD%20Super%20DM%20...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/22%20-%20Chery%20Super%20Hyb...)
+  [filter] skipped small image 424x239 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/23%20-%20Lotus%20Eletre%20X....)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/24%20-%20Qashqai%20hybrid.jp...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/25%20-%20XC60%20PHEV%20.jpg?...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/10/26%20-%20Zeekr%209X.jpg?w=42...)
+  [filter] skipped small image 405x228 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/10/10%20row...)
+  [filter] skipped small image 405x228 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/10/4%20F355...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/10/7%20Jag....)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/09/e1003982...)
+  [filter] skipped small image 405x228 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/09/Jeep%20C...)
+  [filter] skipped small image 405x228 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-12-range-anxiety-here-are-26-range-extender-evs-on-sale-now-or-coming-soo.md
+       [Q3] title cleaned: 'evo magazine issue 351 – pictures - www.evo.co.uk' → 'evo magazine issue 351'
+  [11] evo magazine issue 351
+       slug: evo-magazine-issue-351 | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (39 words < 800 min) — skipping
+       [Q3] title cleaned: 'The 2027 Honda Civic Gets a New Sport-L Trim, Mild Pric' → 'The 2027 Honda Civic Gets a New Sport-L Trim, Mild Pric'
+  [12] The 2027 Honda Civic Gets a New Sport-L Trim, Mild Price Hike, and the
+       slug: the-2027-honda-civic-gets-a-new-sport-l-trim-mild-price-hike-and-the-p | tags: Honda
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (384 words < 800 min) — skipping
+  [13] Feds get ready to rewrite car headlight rules
+       slug: feds-get-ready-to-rewrite-car-headlight-rules | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] Honda's Wireless Charging Road Hits 150 kW, Tests in 2027
+       slug: hondas-wireless-charging-road-hits-150-kw-tests-in-2027 | tags: Honda
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (477 words < 800 min) — skipping
+  [15] Question of the Day: What Kind of Vehicle Are You Buying?
+       slug: question-of-the-day-what-kind-of-vehicle-are-you-buying | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (753 words < 800 min) — skipping
+       [Q3] title cleaned: 'evo magazine issue 351 November 2026 – on sale now - Ev' → 'evo magazine issue 351 November 2026 – on sale now'
+  [16] evo magazine issue 351 November 2026 – on sale now
+       slug: evo-magazine-issue-351-november-2026-on-sale-now | tags: Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (419 words < 800 min) — skipping
+  [17] Samson Switchblade: A 200-mph Flying Car You Can Build
+       slug: samson-switchblade-a-200-mph-flying-car-you-can-build | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (401 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Honda NSX has returned: meet the finished V6-engine' → 'The Honda NSX has returned: meet the finished V6-engine'
+  [18] The Honda NSX has returned: meet the finished V6-engined JAS Tensei
+       slug: the-honda-nsx-has-returned-meet-the-finished-v6-engined-jas-tensei | tags: Honda
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (652 words < 800 min) — skipping
+       [Q3] title cleaned: 'Honda Super-N vs Abarth 500e: which baby electric hot h' → 'Honda Super-N vs Abarth 500e: which baby electric hot h'
+  [19] Honda Super-N vs Abarth 500e: which baby electric hot hatch is best?
+       slug: honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best | tags: Honda, Electric
+       [body] ✓ 35 paragraphs fetched
+       [body] 2006 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzhRQnl... → https://www.topgear.com/car-news/big-reads/honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-best
+  [download] ✓ honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best-1.jpg (215KB) via img
+  [download] ✓ honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best-2.jpg (139KB) via img
+  [download] ✓ honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best-3.jpg (729KB) via img
+  [download] ✓ honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best-4.jpg (270KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-12-honda-super-n-vs-abarth-500e-which-baby-electric-hot-hatch-is-best.md
+
+  ℹ 14 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-12 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 3 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-12
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

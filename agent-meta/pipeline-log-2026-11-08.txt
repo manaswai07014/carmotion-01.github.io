@@ -1,0 +1,183 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 7 articles
+[00:02] LLM returned 19/20 translations — using glossary fallback
+[00:02] [DEBUG] raw LLM response (530 chars): '我試駕Slate電動貨車原型車學到啲乜\n雷諾一架超跑價錢嘅揭背車點樣先算合理 - Evo\n車廂設計回歸按鈕 儲物空間至係王道\n豐田Celica正式回歸 但係你仲未買到 - Evo\n超越屏幕：平治全新全息抬頭顯示器\n2027萬事得3價格企穩 揭背版配置大執位 - MotorTrend\n油價貴到喊？呢架261-MPG福士幫到你——盛惠14萬美金\n寶馬升級電池更上一層樓：2027 i7 60 xDrive試駕\n寶馬送新電動車買家500美金免費充電\n點解凌志RX咁受歡迎？賣到癲咗 - MotorTrend\nGran Turismo 3，PS2最具代表性賽車遊戲，竟然喺Sega Dreamcast度行到\n新Celica就快嚟喇！仲有WRC版本明年參賽 - Top Gear\n平治AMG GT四門轎跑首次試駕：科技與樂趣嘅交匯點\n1992 Schuppan保時捷962R：一個人將Group C賽車開上街'
+[00:02] Using API key for 20 titles
+[00:02] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:02] Done. Fetched 97 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-08 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-08
+============================================================
+📰 news_to_website.py v3 — 2026-11-08
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • how-a-renaults-hatchback-with-a-supercar-price-can-make-any-sense — How a Renault's hatchback with a supercar price can make any
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] What I learned driving the Slate electric truck prototype
+       slug: what-i-learned-driving-the-slate-electric-truck-prototype | tags: Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Buttons are back and storage is king when it comes to car interiors
+       slug: buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The Toyota Celica is officially making a return, but yo' → 'The Toyota Celica is officially making a return, but yo'
+  [ 4] The Toyota Celica is officially making a return, but you can't buy it.
+       slug: the-toyota-celica-is-officially-making-a-return-but-you-cant-buy-it-ye | tags: Toyota
+       [body] ✓ 25 paragraphs fetched
+       [body] 1524 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMitwFBVV95cUxPeC1KbVk... → https://www.evo.co.uk/toyota/gr-yaris/207520/the-toyota-celica-is-officially-making-a-return-but-you-cant-buy-it-yet
+  [download] ✓ the-toyota-celica-is-officially-making-a-return-but-you-cant-buy-it-ye-1.jpg (101KB) via og:image
+  [filter] skipped small image 375x211 (18KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Toyota%20Celica%20mule%2001_tvetk...)
+  [filter] skipped small image 375x211 (19KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Toyota%20Celica%20mule%2002_tl0dr...)
+  [filter] skipped small image 375x211 (31KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20M%2009_wam40k....)
+  [filter] skipped small image 375x211 (26KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20M%2002_hxywut....)
+  [filter] skipped small image 375x211 (23KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20M%2005_feiuac....)
+  [filter] skipped small image 375x211 (15KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20M%2011_crhbva....)
+  [filter] skipped small image 321x181 (16KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20Aero%20Perform...)
+  [filter] skipped small image 321x181 (111KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2024/7/Toyota%20GR%20Yaris%20Gen%202%20UK.png?w=321...)
+  [filter] skipped small image 321x181 (16KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2025/01%20Jan/evo%20Fast%20Fleet%20Toyota%20GR%20Ya...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/03%20March/Toyota%20GR%20Yaris%202026%2001_vjk...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/07%20July/Toyota%20GR%20Yaris%20Aero%20Perform...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-08-the-toyota-celica-is-officially-making-a-return-but-you-cant-buy-it-ye.md
+  [ 5] Beyond screens: Mercedes-Benz's new holographic heads-up display
+       slug: beyond-screens-mercedes-benzs-new-holographic-heads-up-display | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get ' → '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get '
+  [ 6] 2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get a Shake-Up
+       slug: 2027-mazda-3-prices-hold-steady-as-hatchback-trims-get-a-shake-up | tags: Mazda
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (504 words < 800 min) — skipping
+  [ 7] Gas Prices Got You Down? This 261-MPG Volkswagen Solves That—For $140,
+       slug: gas-prices-got-you-down-this-261-mpg-volkswagen-solves-thatfor-140000 | tags: Volkswagen
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] BMW bumps battery for the better: The 2027 i7 60 xDrive, driven
+       slug: bmw-bumps-battery-for-the-better-the-2027-i7-60-xdrive-driven | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] BMW Is Giving New EV Buyers $500 In Free Charging
+       slug: bmw-is-giving-new-ev-buyers-500-in-free-charging | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy' → 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy'
+  [10] Why Is the Lexus RX So Popular? It’s Selling Like Crazy
+       slug: why-is-the-lexus-rx-so-popular-its-selling-like-crazy | tags: Lexus
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (508 words < 800 min) — skipping
+  [11] Gran Turismo 3, The PS2’s Defining Racing Game, Somehow Works on a Seg
+       slug: gran-turismo-3-the-ps2s-defining-racing-game-somehow-works-on-a-sega-d | tags: Motorsport
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (498 words < 800 min) — skipping
+       [Q3] title cleaned: 'The new Celica is nearly here! And a WRC version will c' → 'The new Celica is nearly here! And a WRC version will c'
+  [12] The new Celica is nearly here! And a WRC version will compete next yea
+       slug: the-new-celica-is-nearly-here-and-a-wrc-version-will-compete-next-year | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (350 words < 800 min) — skipping
+  [13] Mercedes-AMG GT 4-Door Coupe first drive: Where tech and fun collide
+       slug: mercedes-amg-gt-4-door-coupe-first-drive-where-tech-and-fun-collide | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] 1992 Schuppan Porsche 962R: One Man’s Plan to Put a Group C Race Car o
+       slug: 1992-schuppan-porsche-962r-one-mans-plan-to-put-a-group-c-race-car-on- | tags: Porsche
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (215 words < 800 min) — skipping
+  [15] View Photos of the 1992 Schuppan Porsche 962R
+       slug: view-photos-of-the-1992-schuppan-porsche-962r | tags: Porsche
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (142 words < 800 min) — skipping
+  [16] 5 Prestigious International Car Shows Where Automakers Reveal New Mode
+       slug: 5-prestigious-international-car-shows-where-automakers-reveal-new-mode | tags: Electric
+       [body] ✓ 18 paragraphs fetched
+       [body] 1311 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2303707/car-shows-where-automakers-... → https://www.jalopnik.com/2303707/car-shows-where-automakers-reveal-new-models/
+  [download] ✓ 5-prestigious-international-car-shows-where-automakers-reveal-new-mode-1.jpg (425KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/5-prestigious-international-car-shows-where...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-08-5-prestigious-international-car-shows-where-automakers-reveal-new-mode.md
+  [17] Lamborghini Gallardo’s Original Designer Polishes His Masterpiece
+       slug: lamborghini-gallardos-original-designer-polishes-his-masterpiece | tags: Lamborghini
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (510 words < 800 min) — skipping
+  [18] Is The 'Five-Year Rule' For Tires Still True?
+       slug: is-the-five-year-rule-for-tires-still-true | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [body] 801 words (≥800 ✓)
+  [decoder] https://www.carscoops.com/2304375/is-five-year-rule-tires-st... → https://www.carscoops.com/2304375/is-five-year-rule-tires-still-true/
+  [download] ✓ is-the-five-year-rule-for-tires-still-true-1.jpg (304KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/is-the-five-year-rule-for-tires-still-true...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-08-is-the-five-year-rule-for-tires-still-true.md
+
+  ℹ 14 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-08 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 3 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-08
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

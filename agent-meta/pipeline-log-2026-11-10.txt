@@ -1,0 +1,150 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 6 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 4 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:01] LLM returned 16/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (561 chars): '雷諾揭背車賣超跑價 點解都有人買？\n我試駕Slate電動皮卡原型車學到嘅嘢\n吉普Scrambler回歸 變身6.4公升V8沙漠賽車皮卡\n奧迪Quattro返嚟喇……以35萬鎊以上RS4改裝復刻車姿態登場 轉數可達一萬轉\n呢部係1956年福特F-100 搭載800匹Coyote V8引擎\n車廂設計回歸實體按鍵 儲物空間至緊要\n豐田Celica正式回歸 但暫時買唔到\n超越屏幕：平治全新全息抬頭顯示器\n2027萬事得3售價持平 揭背版配置大執位\n寶馬升級電池更上一層樓：2027 i7 60 xDrive試駕\n點解凌志RX咁受歡迎？賣到癲咗\nSmart #5 Brabus——長期測試\n試駕：2027平治AMG GT55同GT63四門轎跑電動車 邊個仲需要汽油？\n平治AMG GT四門轎跑首次試駕：科技與樂趣交匯之處\n2027雪佛蘭Trax加價兩千美元 都算合理\nKyle Larson喺錦標賽首階段鎖'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 91 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-10 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-10
+============================================================
+📰 news_to_website.py v3 — 2026-11-10
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • how-a-renaults-hatchback-with-a-supercar-price-can-make-any-sense — How a Renault's hatchback with a supercar price can make any
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] What I learned driving the Slate electric truck prototype
+       slug: what-i-learned-driving-the-slate-electric-truck-prototype | tags: Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Jeep brings back the Scrambler as a desert racing picku' → 'Jeep brings back the Scrambler as a desert racing picku'
+  [ 3] Jeep brings back the Scrambler as a desert racing pickup with a 6.4-li
+       slug: jeep-brings-back-the-scrambler-as-a-desert-racing-pickup-with-a-64-lit | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (362 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Audi Quattro returns... as a £350k+ RS4-based resto' → 'The Audi Quattro returns... as a £350k+ RS4-based resto'
+  [ 4] The Audi Quattro returns... as a £350k+ RS4-based restomod that can re
+       slug: the-audi-quattro-returns-as-a-350k-rs4-based-restomod-that-can-rev-to- | tags: Audi, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (357 words < 800 min) — skipping
+       [Q3] title cleaned: 'This is a 1956 Ford F-100 with an 800bhp Coyote V8 - To' → 'This is a 1956 Ford F-100 with an 800bhp Coyote V8'
+  [ 5] This is a 1956 Ford F-100 with an 800bhp Coyote V8
+       slug: this-is-a-1956-ford-f-100-with-an-800bhp-coyote-v8 | tags: Ford
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (337 words < 800 min) — skipping
+  [ 6] Buttons are back and storage is king when it comes to car interiors
+       slug: buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Beyond screens: Mercedes-Benz's new holographic heads-up display
+       slug: beyond-screens-mercedes-benzs-new-holographic-heads-up-display | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get ' → '2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get '
+  [ 9] 2027 Mazda 3 Prices Hold Steady as Hatchback Trims Get a Shake-Up
+       slug: 2027-mazda-3-prices-hold-steady-as-hatchback-trims-get-a-shake-up | tags: Mazda
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (504 words < 800 min) — skipping
+  [10] BMW bumps battery for the better: The 2027 i7 60 xDrive, driven
+       slug: bmw-bumps-battery-for-the-better-the-2027-i7-60-xdrive-driven | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy' → 'Why Is the Lexus RX So Popular? It’s Selling Like Crazy'
+  [11] Why Is the Lexus RX So Popular? It’s Selling Like Crazy
+       slug: why-is-the-lexus-rx-so-popular-its-selling-like-crazy | tags: Lexus
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (508 words < 800 min) — skipping
+       [Q3] title cleaned: 'Smart #5 Brabus - long-term review - Top Gear' → 'Smart #5 Brabus - long-term review'
+  [12] Smart #5 Brabus - long-term review
+       slug: smart-5-brabus-long-term-review | tags: Electric, Reviews
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (376 words < 800 min) — skipping
+       [Q3] title cleaned: 'Driven: When It Comes to the 2027 Mercedes-AMG GT55 and' → 'Driven: When It Comes to the 2027 Mercedes-AMG GT55 and'
+  [13] Driven: When It Comes to the 2027 Mercedes-AMG GT55 and GT63 4-Door Co
+       slug: driven-when-it-comes-to-the-2027-mercedes-amg-gt55-and-gt63-4-door-cou | tags: Mercedes, Electric
+       [body] ✓ 9 paragraphs fetched
+       [body] 993 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlZObmU... → https://www.motortrend.com/reviews/first-drive-2027-mercedes-amg-gt55-gt63-4-door-coupe
+  [download] ✓ driven-when-it-comes-to-the-2027-mercedes-amg-gt55-and-gt63-4-door-cou-1.jpg (187KB) via og:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-10-driven-when-it-comes-to-the-2027-mercedes-amg-gt55-and-gt63-4-door-cou.md
+  [14] Mercedes-AMG GT 4-Door Coupe first drive: Where tech and fun collide
+       slug: mercedes-amg-gt-4-door-coupe-first-drive-where-tech-and-fun-collide | tags: Mercedes
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [15] 2027 Chevy Trax's $2,000 Price Increase Makes Sense
+       slug: 2027-chevy-traxs-2000-price-increase-makes-sense | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (440 words < 800 min) — skipping
+  [16] Kyle Larson Secures His Third NASCAR Cup Championship in Opening Stage
+       slug: kyle-larson-secures-his-third-nascar-cup-championship-in-opening-stage | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (158 words < 800 min) — skipping
+  [17] Ezra Dyer: Maybe the Saturn Sky Red Line Is Not Quite a Discount Viper
+       slug: ezra-dyer-maybe-the-saturn-sky-red-line-is-not-quite-a-discount-viper- | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (197 words < 800 min) — skipping
+  [18] Lando Norris Wins Brazilian Grand Prix from Pole in Intense Mixed Cond
+       slug: lando-norris-wins-brazilian-grand-prix-from-pole-in-intense-mixed-cond | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (485 words < 800 min) — skipping
+  [19] Hungarian VW Bus Goes from ‘Matchbox: The Movie’ to Matchbox, the Toy 
+       slug: hungarian-vw-bus-goes-from-matchbox-the-movie-to-matchbox-the-toy-car | tags: Industry
+       [body] ✓ 20 paragraphs fetched
+       [body] 968 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/features/a74263645/hungarian-vw... → https://www.caranddriver.com/features/a74263645/hungarian-vw-microbus-matchbox-the-movie/
+  [download] ✓ hungarian-vw-bus-goes-from-matchbox-the-movie-to-matchbox-the-toy-car-1.jpg (1155KB) via og:image
+  [download] ✓ hungarian-vw-bus-goes-from-matchbox-the-movie-to-matchbox-the-toy-car-2.jpg (1155KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-10-hungarian-vw-bus-goes-from-matchbox-the-movie-to-matchbox-the-toy-car.md
+  [20] Tested: Electric Genesis GV60 Magma Is Louder Than a Corvette Stingray
+       slug: tested-electric-genesis-gv60-magma-is-louder-than-a-corvette-stingray | tags: Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (127 words < 800 min) — skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-10 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 2 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-10
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

@@ -1,0 +1,215 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 103 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-06 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-06
+============================================================
+📰 news_to_website.py v3 — 2026-09-06
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 15 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • mitsubishi-reveals-new-pajero-suv-in-japan — Mitsubishi Reveals New Pajero SUV In Japan
+     • donuts-labs-solid-state-battery-has-hit-409whkg-can-this-tech-transfor — Donut’s Lab’s solid-state battery has hit 409Wh/kg: can this
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'This is the new Polestar 4 'SUV'… that looks like a lif' → 'This is the new Polestar 4 'SUV'… that looks like a lif'
+  [ 3] This is the new Polestar 4 'SUV'… that looks like a lifted electric es
+       slug: this-is-the-new-polestar-4-suv-that-looks-like-a-lifted-electric-estat | tags: Polestar, Electric
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (604 words < 800 min) — skipping
+       [Q3] title cleaned: 'Polestar’s Porsche Macan rival has just had its biggest' → 'Polestar’s Porsche Macan rival has just had its biggest'
+  [ 4] Polestar’s Porsche Macan rival has just had its biggest flaw fixed
+       slug: polestars-porsche-macan-rival-has-just-had-its-biggest-flaw-fixed | tags: Porsche
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (596 words < 800 min) — skipping
+  [ 5] Here's our first look—and drive—of the 2027 Range Rover Electric
+       slug: heres-our-first-lookand-driveof-the-2027-range-rover-electric | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] This is what a supercar was like a century ago
+       slug: this-is-what-a-supercar-was-like-a-century-ago | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 7] Electric Cars Were The UK's Best-Selling Powertrain Last Month
+       slug: electric-cars-were-the-uks-best-selling-powertrain-last-month | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Slate Deliveries Could Start As Soon As December: Report
+       slug: slate-deliveries-could-start-as-soon-as-december-report | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Would You Sleep Inside Your Ford Bronco? This Patent Ma' → 'Would You Sleep Inside Your Ford Bronco? This Patent Ma'
+  [ 9] Would You Sleep Inside Your Ford Bronco? This Patent Makes a Strong Ca
+       slug: would-you-sleep-inside-your-ford-bronco-this-patent-makes-a-strong-cas | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (300 words < 800 min) — skipping
+  [10] How Much Range The Tesla Model 3 And Model Y Lose After Almost 100,000
+       slug: how-much-range-the-tesla-model-3-and-model-y-lose-after-almost-100000- | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] Tesla Buys Out Its Fire Truck Autopilot Case Before Trial
+       slug: tesla-buys-out-its-fire-truck-autopilot-case-before-trial | tags: Tesla
+       [body] ✓ 17 paragraphs fetched
+       [body] 819 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/tesla-buys-... → https://www.thetruthaboutcars.com/cars/news-blog/tesla-buys-out-its-fire-truck-autopilot-case-before-trial-45136303?utm_
+  [download] ✓ tesla-buys-out-its-fire-truck-autopilot-case-before-trial-1.jpg (139KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (26KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/14471/tesla-buys-out-i...)
+  [download] ✓ tesla-buys-out-its-fire-truck-autopilot-case-before-trial-2.jpg (56KB) via picture
+  [download] ✓ tesla-buys-out-its-fire-truck-autopilot-case-before-trial-3.jpg (65KB) via picture
+  [download] ✓ tesla-buys-out-its-fire-truck-autopilot-case-before-trial-4.jpg (28KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-06-tesla-buys-out-its-fire-truck-autopilot-case-before-trial.md
+  [12] The Ford Probe 1 Ghia — It Led Ford All in on Aero Designs
+       slug: the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs | tags: Ford
+       [body] ✓ 21 paragraphs fetched
+       [body] 866 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/the-ford-pr... → https://www.thetruthaboutcars.com/cars/news-blog/the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs-45136297?utm_m
+  [download] ✓ the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs-1.jpg (78KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x236 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/03/12571/the-ford-probe-1...)
+  [download] ✓ the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs-2.jpg (32KB) via picture
+  [download] ✓ the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs-3.jpg (36KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/06/09491/sporty-and-newly...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/30/09471/honda-s2000-did-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/28/09371/compact-truck-20...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/05/12331/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/24/11532/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/22/13314/junkyard-find-19...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/03/08441/vw-id-buzz-toure...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/06/17431/vw-clarifies-sta...)
+  [filter] skipped small image 350x220 (22KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/20/00292/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/04/12541/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/22/17411/media-notices-la...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/09/09311/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/29/06561/feds-investigati...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/27/11181/how-brake-lights...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/18/13372/chrysler-bent-on...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/16/17081/recall-alert-gen...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/27/14531/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/12/13594/used-car-of-the-...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/16/15541/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/25/14201/opinion-the-pick...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/14/20001/bmw-ix-discontin...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-06-the-ford-probe-1-ghia-it-led-ford-all-in-on-aero-designs.md
+  [13] When a Tornado Destroyed 100 Brand New Corvettes, This Salvage Yard Go
+       slug: when-a-tornado-destroyed-100-brand-new-corvettes-this-salvage-yard-got | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (610 words < 800 min) — skipping
+  [14] Question of the Day: Should Ford Keep or Kill Lincoln?
+       slug: question-of-the-day-should-ford-keep-or-kill-lincoln | tags: Ford
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (522 words < 800 min) — skipping
+  [15] Luxury Flying Cars Coming Soon
+       slug: luxury-flying-cars-coming-soon | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (315 words < 800 min) — skipping
+  [16] Ford Aims High With 100K Target for First-Year Fathom Sales
+       slug: ford-aims-high-with-100k-target-for-first-year-fathom-sales | tags: Ford
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (550 words < 800 min) — skipping
+       [Q3] title cleaned: 'First Drive: The 2027 Corvette Stingray Is More Than En' → 'First Drive: The 2027 Corvette Stingray Is More Than En'
+  [17] First Drive: The 2027 Corvette Stingray Is More Than Enough ’Vette for
+       slug: first-drive-the-2027-corvette-stingray-is-more-than-enough-vette-for-m | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (453 words < 800 min) — skipping
+       [Q3] title cleaned: 'Government doesn’t want to ban old cars, just polluting' → 'Government doesn’t want to ban old cars, just polluting'
+  [18] Government doesn’t want to ban old cars, just polluting ones
+       slug: government-doesnt-want-to-ban-old-cars-just-polluting-ones | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (756 words < 800 min) — skipping
+       [Q3] title cleaned: 'BMW's bargain coupe car faces Audi's wild hyper hot hat' → 'BMW's bargain coupe car faces Audi's wild hyper hot hat'
+  [19] BMW's bargain coupe car faces Audi's wild hyper hot hatch
+       slug: bmws-bargain-coupe-car-faces-audis-wild-hyper-hot-hatch | tags: BMW
+       [body] ✓ 32 paragraphs fetched
+       [body] 2129 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFk5WHV... → https://www.evo.co.uk/bmw/m240i/208935/bmw-m240i-v-audi-rs3-400bhp-german-stars-fight-it-out
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--J4J-X3Wk--/f_auto,t_content-image-mobil...)
+  [filter] skipped small image 375x210 (15KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--mj7Bcr0b--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--7UhVFMY6--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--9jKu5HlZ--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--Ng1nyZYM--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--NUwbHh-J--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--Ug1cc9IA--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--UqMsTJNq--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--zAl9gQj_--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--d4f8Pojy--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--_ZVl1SHI--/f_auto,t_card-mobile@1/v1788...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-06-bmws-bargain-coupe-car-faces-audis-wild-hyper-hot-hatch.md
+
+  ℹ 14 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-06 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-06
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

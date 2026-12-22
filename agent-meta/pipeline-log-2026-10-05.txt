@@ -1,0 +1,148 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 106 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-05 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-05
+============================================================
+📰 news_to_website.py v3 — 2026-10-05
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 20 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+       [Q3] title cleaned: 'The new DBX GT is a more comfortable take on Aston Mart' → 'The new DBX GT is a more comfortable take on Aston Mart'
+  [ 1] The new DBX GT is a more comfortable take on Aston Martin’s V8 SuperSU
+       slug: the-new-dbx-gt-is-a-more-comfortable-take-on-aston-martins-v8-supersuv | tags: Aston Martin
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (546 words < 800 min) — skipping
+  [ 2] BMW reveals US 3 series pricing: The EV carries a hefty premium
+       slug: bmw-reveals-us-3-series-pricing-the-ev-carries-a-hefty-premium | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '2027 Jeep Cherokee Trailhawk First Look: Back With More' → '2027 Jeep Cherokee Trailhawk First Look: Back With More'
+  [ 3] 2027 Jeep Cherokee Trailhawk First Look: Back With More Off
+       slug: 2027-jeep-cherokee-trailhawk-first-look-back-with-more-off | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (444 words < 800 min) — skipping
+       [Q3] title cleaned: 'Ford’s most recent Ferrari-beater was still a fatally f' → 'Ford’s most recent Ferrari-beater was still a fatally f'
+  [ 4] Ford’s most recent Ferrari-beater was still a fatally flawed supercar
+       slug: fords-most-recent-ferrari-beater-was-still-a-fatally-flawed-supercar | tags: Ferrari
+       [body] ✓ 41 paragraphs fetched
+       [body] 2615 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1owTjl... → https://www.evo.co.uk/ford/209142/ford-gt-2017-2023-review-fords-most-modern-ferrari-beater
+  [download] ✓ fords-most-recent-ferrari-beater-was-still-a-fatally-flawed-supercar-1.jpg (63KB) via og:image
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--APE2CW_z--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--fbCHCCIo--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--yUfE3Ppp--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--voLhvXqO--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--mAJfLNsG--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--CA-JnKe5--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--jYwJwK_U--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--glYR6Jqc--/f_auto,t_content-image-full-...)
+  [filter] skipped small image 375x210 (14KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--MnyqMsnH--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--QdsZwsra--/f_auto,t_card-mobile@1/v1759...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-05-fords-most-recent-ferrari-beater-was-still-a-fatally-flawed-supercar.md
+       [Q3] title cleaned: 'The petrol BMW 3 Series has arrived: meet the new 320 a' → 'The petrol BMW 3 Series has arrived: meet the new 320 a'
+  [ 5] The petrol BMW 3 Series has arrived: meet the new 320 and M350, yours 
+       slug: the-petrol-bmw-3-series-has-arrived-meet-the-new-320-and-m350-yours-fr | tags: BMW
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (788 words < 800 min) — skipping
+  [ 6] This study looks at how and with whom connected cars share your data
+       slug: this-study-looks-at-how-and-with-whom-connected-cars-share-your-data | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 7] Ionna's CEO Says Charging Has to Pay or EVs Die
+       slug: ionnas-ceo-says-charging-has-to-pay-or-evs-die | tags: Electric
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (735 words < 800 min) — skipping
+  [ 9] Can good design stop content creators from having sex in robotaxis?
+       slug: can-good-design-stop-content-creators-from-having-sex-in-robotaxis | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Here’s Your First Look at the 2027 Honda Civic Type R: ' → 'Here’s Your First Look at the 2027 Honda Civic Type R: '
+  [10] Here’s Your First Look at the 2027 Honda Civic Type R: Nicer and Coole
+       slug: heres-your-first-look-at-the-2027-honda-civic-type-r-nicer-and-cooler | tags: Honda
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (421 words < 800 min) — skipping
+       [Q3] title cleaned: 'Ford is returning to rallying to help make the next Fie' → 'Ford is returning to rallying to help make the next Fie'
+  [11] Ford is returning to rallying to help make the next Fiesta great
+       slug: ford-is-returning-to-rallying-to-help-make-the-next-fiesta-great | tags: Ford
+       [body] ✓ 13 paragraphs fetched
+       [body] 843 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHo2bVd... → https://www.evo.co.uk/ford/209148/ford-returns-to-rallying-to-help-bring-back-the-fun-to-its-road-cars
+  [download] ✓ ford-is-returning-to-rallying-to-help-make-the-next-fiesta-great-1.jpg (83KB) via og:image
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--SMjE48OT--/f_auto,t_content-image-mobil...)
+  [filter] skipped small image 375x210 (15KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--nOI7anLi--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--SUGkb_M9--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--c-5cTf9L--/f_auto,t_related-embed-mobil...)
+  [filter] skipped small image 375x210 (14KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--a3DxZ64X--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--18NN0HnO--/f_auto,t_card-mobile@1/v1768...)
+  [filter] skipped small image 321x188 (17KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--c-5cTf9L--/f_auto,t_card-mobile@1/v1762...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--QdsZwsra--/f_auto,t_card-mobile@1/v1759...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-05-ford-is-returning-to-rallying-to-help-make-the-next-fiesta-great.md
+       [Q3] title cleaned: 'Kia EV4 GT Review 2026 - Top Gear' → 'Kia EV4 GT Review 2026'
+  [12] Kia EV4 GT Review 2026
+       slug: kia-ev4-gt-review-2026 | tags: Kia, Electric, Reviews
+       [body] ✓ 19 paragraphs fetched
+       [body] 960 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HRmVDMGp... → https://www.topgear.com/car-reviews/kia/ev4-gt
+  [download] ✓ kia-ev4-gt-review-2026-1.jpg (217KB) via og:image
+  [download] ✓ kia-ev4-gt-review-2026-2.jpg (1726KB) via img
+  [download] ✓ kia-ev4-gt-review-2026-3.jpg (1448KB) via img
+  [download] ✓ kia-ev4-gt-review-2026-4.jpg (1589KB) via img
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-05-kia-ev4-gt-review-2026.md
+
+  ℹ 8 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-05 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 3 generated, 5 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-05
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

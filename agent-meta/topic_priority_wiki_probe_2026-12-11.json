@@ -1,0 +1,235 @@
+[
+ {
+  "brand": "Ferrari",
+  "model": "458 Italia",
+  "slug": "ferrari",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/ferrari/ferrari-458-italia.md",
+    "bytes": 506,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "2011–2015",
+    "engine": "4.0L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Ferrari",
+  "model": "488 GTB",
+  "slug": "ferrari",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Ferrari",
+  "model": "F40",
+  "slug": "ferrari",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/ferrari/ferrari-f40.md",
+    "bytes": 510,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "1987–1996",
+    "engine": "3.0L twin-turbo"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Ferrari",
+  "model": "LaFerrari",
+  "slug": "ferrari",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/ferrari/ferrari-laferrari.md",
+    "bytes": 509,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "2025–present",
+    "engine": "2022L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Ferrari",
+  "model": "812 Superfast",
+  "slug": "ferrari",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/ferrari/ferrari-812-superfast.md",
+    "bytes": 525,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "2017–2024",
+    "engine": "6.5L turbo"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Lamborghini",
+  "model": "Huracan",
+  "slug": "lamborghini",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Lamborghini",
+  "model": "Aventador",
+  "slug": "lamborghini",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Lamborghini",
+  "model": "Gallardo",
+  "slug": "lamborghini",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/lamborghini/gallardo/gallardo.md",
+    "bytes": 401,
+    "nodes": 0,
+    "generator_flat": false,
+    "production": "1960–2051",
+    "engine": "5.0L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "DB11",
+  "slug": "aston-martin",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "DBS",
+  "slug": "aston-martin",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/aston-martin/aston-martin-dbs.md",
+    "bytes": 2219,
+    "nodes": 3,
+    "generator_flat": true,
+    "production": "2007–2015",
+    "engine": "4.0L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Aston Martin",
+  "model": "Vantage",
+  "slug": "aston-martin",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/aston-martin/aston-martin-vantage.md",
+    "bytes": 509,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "?–present",
+    "engine": "4.0L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Bugatti",
+  "model": "Chiron",
+  "slug": "bugatti",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/bugatti/bugatti-chiron.md",
+    "bytes": 497,
+    "nodes": 0,
+    "generator_flat": true,
+    "production": "?–present",
+    "engine": "4.0L"
+   }
+  ],
+  "generations": []
+ },
+ {
+  "brand": "Tesla",
+  "model": "Model S",
+  "slug": "tesla",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Tesla",
+  "model": "Model 3",
+  "slug": "tesla",
+  "brand_dir_exists": true,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Mercedes",
+  "model": "AMG GT",
+  "slug": "mercedes",
+  "brand_dir_exists": false,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "BMW",
+  "model": "M3",
+  "slug": "bmw",
+  "brand_dir_exists": false,
+  "pages": [],
+  "generations": []
+ },
+ {
+  "brand": "Porsche",
+  "model": "911",
+  "slug": "porsche",
+  "brand_dir_exists": true,
+  "pages": [
+   {
+    "path": "wiki/series/porsche/911/911.md",
+    "bytes": 1786,
+    "nodes": 4,
+    "generator_flat": false,
+    "production": "1950–2053",
+    "engine": "List of Porsche engines"
+   }
+  ],
+  "generations": [
+   "wiki/generations/porsche/911/gt2_rs.md",
+   "wiki/generations/porsche/911/gt3_rs.md",
+   "wiki/generations/porsche/911/turbo_s.md",
+   "wiki/generations/porsche/911/turbos.md",
+   "wiki/generations/porsche/cayenne/convertible.md",
+   "wiki/generations/porsche/cayenne/coupe.md",
+   "wiki/generations/porsche/cayenne/sport.md",
+   "wiki/generations/porsche/cayenne/turbo_s.md",
+   "wiki/generations/porsche/macan/performance.md",
+   "wiki/generations/porsche/macan/s.md",
+   "wiki/generations/porsche/macan/sport.md",
+   "wiki/generations/porsche/panamera/gt2_rs.md",
+   "wiki/generations/porsche/panamera/s.md",
+   "wiki/generations/porsche/panamera/sport.md",
+   "wiki/generations/porsche/panamera/turbo_s.md"
+  ]
+ }
+]

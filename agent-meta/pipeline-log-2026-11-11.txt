@@ -1,0 +1,149 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:01] LLM returned 19/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (604 chars): '雷諾一架超跑價錢嘅揭背車點樣先至合理 - Evo\n我試駕Slate電動貨車原型車學到嘅嘢\n奧迪Quattro回歸……以35萬鎊以上、基於RS4嘅restomod形式，可以拉到10,000rpm - Top Gear\n實測：2027日產Rogue混能版電動多過汽油\n福特預告2027年新款Mustang Cobra，可能回歸平面曲軸V8\n呢啲車大聲嗌「我離咗婚！」\n福特確認新款Mustang Cobra；預告其高轉引擎聲\n本田全力押注混能車，喺俄亥俄州斥資30億美元建新廠\n福特Mustang Cobra確認2027年回歸，你而家就可以聽到佢把聲\n新款福特Shelby GT350可能就快推出：報道\n邊款車裝aftermarket鈴最好睇？\n極星以Formula 2030概念車展現新形象\n2027雪佛蘭Silverado HD，一架大猩猩咁強勁嘅農夫車，你唔使同佢搏鬥\n睇2027雪佛蘭Silver'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 96 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-11 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-11
+============================================================
+📰 news_to_website.py v3 — 2026-11-11
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • how-a-renaults-hatchback-with-a-supercar-price-can-make-any-sense — How a Renault's hatchback with a supercar price can make any
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] What I learned driving the Slate electric truck prototype
+       slug: what-i-learned-driving-the-slate-electric-truck-prototype | tags: Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The Audi Quattro returns... as a £350k+ RS4-based resto' → 'The Audi Quattro returns... as a £350k+ RS4-based resto'
+  [ 3] The Audi Quattro returns... as a £350k+ RS4-based restomod that can re
+       slug: the-audi-quattro-returns-as-a-350k-rs4-based-restomod-that-can-rev-to- | tags: Audi, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (357 words < 800 min) — skipping
+  [ 4] Tested: 2027 Nissan Rogue Hybrid Is More Electric Than Gas
+       slug: tested-2027-nissan-rogue-hybrid-is-more-electric-than-gas | tags: Nissan, Electric
+       [body] ✓ 21 paragraphs fetched
+       [body] 1200 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a74374933/tested-2027-n... → https://www.roadandtrack.com/reviews/a74374933/tested-2027-nissan-rogue-hybrid-is-more-electric-than-gas/
+  [download] ✓ tested-2027-nissan-rogue-hybrid-is-more-electric-than-gas-1.jpg (354KB) via og:image
+  [download] ✓ tested-2027-nissan-rogue-hybrid-is-more-electric-than-gas-2.jpg (174KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-11-tested-2027-nissan-rogue-hybrid-is-more-electric-than-gas.md
+  [ 5] Ford Teases New Mustang Cobra for 2027, Potential Return Of the Flat-P
+       slug: ford-teases-new-mustang-cobra-for-2027-potential-return-of-the-flat-pl | tags: Ford
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (365 words < 800 min) — skipping
+  [ 6] These Cars Scream 'I'm Divorced!'
+       slug: these-cars-scream-im-divorced | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [SKIP] body too short (654 words < 800 min) — skipping
+  [ 7] Ford confirms new Mustang Cobra; teases its high-revving engine sound
+       slug: ford-confirms-new-mustang-cobra-teases-its-high-revving-engine-sound | tags: Ford, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (222 words < 800 min) — skipping
+  [ 8] Honda Goes All-In On Hybrids With New $3 Billion Plant In Ohio
+       slug: honda-goes-all-in-on-hybrids-with-new-3-billion-plant-in-ohio | tags: Honda
+       [body] ✓ 42 paragraphs fetched
+       [body] 1970 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2312023/honda-all-in-on-hybrids-new... → https://www.jalopnik.com/2312023/honda-all-in-on-hybrids-new-3-billion-dollar-ohio-plant/
+  [download] ✓ honda-goes-all-in-on-hybrids-with-new-3-billion-plant-in-ohio-1.jpg (184KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/honda-goes-all-in-on-hybrids-with-new-3-bil...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-11-honda-goes-all-in-on-hybrids-with-new-3-billion-plant-in-ohio.md
+  [ 9] Ford Mustang Cobra Confirmed for 2027 Return, and You Can Hear It Now
+       slug: ford-mustang-cobra-confirmed-for-2027-return-and-you-can-hear-it-now | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (482 words < 800 min) — skipping
+  [10] New Ford Shelby GT350 Could Be Just Around The Corner: Report
+       slug: new-ford-shelby-gt350-could-be-just-around-the-corner-report | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (512 words < 800 min) — skipping
+  [11] What Car Looks Best On Aftermarket Wheels?
+       slug: what-car-looks-best-on-aftermarket-wheels | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (314 words < 800 min) — skipping
+  [12] Polestar has a new look with its Formula 2030 concept
+       slug: polestar-has-a-new-look-with-its-formula-2030-concept | tags: Polestar
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] 2027 Chevrolet Silverado HD, a Gorilla-Strong Pickup You Don’t Have to
+       slug: 2027-chevrolet-silverado-hd-a-gorilla-strong-pickup-you-dont-have-to-w | tags: Chevrolet, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (183 words < 800 min) — skipping
+  [14] View Photos of the 2027 Chevrolet Silverado HD
+       slug: view-photos-of-the-2027-chevrolet-silverado-hd | tags: Chevrolet, Electric
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (168 words < 800 min) — skipping
+  [15] 2027 Chevrolet Silverado HD
+       slug: 2027-chevrolet-silverado-hd | tags: Chevrolet, Electric
+       [body] ✓ 28 paragraphs fetched
+       [body] 1339 words (≥800 ✓)
+  [decoder] https://www.caranddriver.com/chevrolet/silverado-2500hd-3500... → https://www.caranddriver.com/chevrolet/silverado-2500hd-3500hd-2027
+  [download] ✓ 2027-chevrolet-silverado-hd-1.jpg (410KB) via og:image
+  [download] ✓ 2027-chevrolet-silverado-hd-2.jpg (410KB) via twitter:image
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-11-2027-chevrolet-silverado-hd.md
+
+  ℹ 11 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-11 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 4 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-11
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

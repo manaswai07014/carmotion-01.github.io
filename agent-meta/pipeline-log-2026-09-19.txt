@@ -1,0 +1,155 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 7 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 107 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-19 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-19
+============================================================
+📰 news_to_website.py v3 — 2026-09-19
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • reviving-our-supra-2jz-powered-bmw-e46-m3 — Reviving Our Supra 2JZ-Powered BMW E46 M3
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] Hyundai's Steering Wheel Wants To Smell Your Breath
+       slug: hyundais-steering-wheel-wants-to-smell-your-breath | tags: Hyundai
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (486 words < 800 min) — skipping
+  [ 3] Question of the Day: Should GM Be Lauded for Changing Course on Apple 
+       slug: question-of-the-day-should-gm-be-lauded-for-changing-course-on-apple-c | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (649 words < 800 min) — skipping
+       [Q3] title cleaned: '2028 Volvo XC90 First Look: Going the Distance - MotorT' → '2028 Volvo XC90 First Look: Going the Distance'
+  [ 4] 2028 Volvo XC90 First Look: Going the Distance
+       slug: 2028-volvo-xc90-first-look-going-the-distance | tags: Volvo
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (461 words < 800 min) — skipping
+  [ 5] GM Blinks: CarPlay Returns to the 2027 Silverado
+       slug: gm-blinks-carplay-returns-to-the-2027-silverado | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (615 words < 800 min) — skipping
+  [ 6] The world’s best racing driver is about to race 100 karts at once
+       slug: the-worlds-best-racing-driver-is-about-to-race-100-karts-at-once | tags: Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Tested: The 2026 Porsche Panamera GTS Still Has a Point' → 'Tested: The 2026 Porsche Panamera GTS Still Has a Point'
+  [ 7] Tested: The 2026 Porsche Panamera GTS Still Has a Point
+       slug: tested-the-2026-porsche-panamera-gts-still-has-a-point | tags: Porsche
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (419 words < 800 min) — skipping
+       [Q3] title cleaned: 'The most powerful VW GTI of all time isn't a Golf: welc' → 'The most powerful VW GTI of all time isn't a Golf: welc'
+  [ 8] The most powerful VW GTI of all time isn't a Golf: welcome to the VW I
+       slug: the-most-powerful-vw-gti-of-all-time-isnt-a-golf-welcome-to-the-vw-id3 | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (618 words < 800 min) — skipping
+       [Q3] title cleaned: 'BMW M5 Competition F90 – pictures - evo.co.uk' → 'BMW M5 Competition F90'
+  [ 9] BMW M5 Competition F90
+       slug: bmw-m5-competition-f90 | tags: BMW
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (172 words < 800 min) — skipping
+  [10] Demand for EV chargers is outstripping supply, says ChargePoint report
+       slug: demand-for-ev-chargers-is-outstripping-supply-says-chargepoint-report | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] GM gives its most important trucks a new UI—and includes CarPlay
+       slug: gm-gives-its-most-important-trucks-a-new-uiand-includes-carplay | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'De Tomaso Pantera – pictures - evo.co.uk' → 'De Tomaso Pantera'
+  [12] De Tomaso Pantera
+       slug: de-tomaso-pantera | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (76 words < 800 min) — skipping
+       [Q3] title cleaned: 'Volvo’s new long-range plug-in hybrid XC60 can do 124 m' → 'Volvo’s new long-range plug-in hybrid XC60 can do 124 m'
+  [13] Volvo’s new long-range plug-in hybrid XC60 can do 124 miles on e-power
+       slug: volvos-new-long-range-plug-in-hybrid-xc60-can-do-124-miles-on-e-power- | tags: Volvo
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (311 words < 800 min) — skipping
+       [Q3] title cleaned: 'First Look: The New 2028 Volvo XC60 Hybrid Is More EVis' → 'First Look: The New 2028 Volvo XC60 Hybrid Is More EVis'
+  [14] First Look: The New 2028 Volvo XC60 Hybrid Is More EVish Than Ever
+       slug: first-look-the-new-2028-volvo-xc60-hybrid-is-more-evish-than-ever | tags: Volvo, Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (372 words < 800 min) — skipping
+  [15] Volvo increases the batteries for 2028 XC60 and XC90 plug-in refresh
+       slug: volvo-increases-the-batteries-for-2028-xc60-and-xc90-plug-in-refresh | tags: Volvo
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The '80s supercar you forgot for half the price of a La' → 'The '80s supercar you forgot for half the price of a La'
+  [16] The '80s supercar you forgot for half the price of a Lamborghini Count
+       slug: the-80s-supercar-you-forgot-for-half-the-price-of-a-lamborghini-counta | tags: Lamborghini
+       [body] ✓ 19 paragraphs fetched
+       [body] 1314 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTlrenl... → https://www.evo.co.uk/reviews/13315/de-tomaso-pantera-1971-1992-review-the-forgotten-1980s-supercar
+  [download] ✗ skipped (https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-ima...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--IGT604WQ--/f_auto,t_content-image-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--jt62Jaut--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--OGRWJ5nE--/f_auto,t_related-embed-mobil...)
+  [filter] skipped small image 375x210 (14KB)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s---vmNpxLD--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--SExhhvF6--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--q_n2TE8A--/f_auto,t_related-embed-mobil...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s---KSSzssy--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--TCvgjMlV--/f_auto,t_content-image-full-...)
+  [download] ✗ skipped (https://media.evo.co.uk/image/private/s--n2oIH9Me--/f_auto,t_content-image-full-...)
+  [IMG] Wikipedia fallback: no relevant images found (searched 'Lamborghini 80s supercar you')
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-19-the-80s-supercar-you-forgot-for-half-the-price-of-a-lamborghini-counta.md
+       [Q3] title cleaned: 'Alfa Romeo Junior Ibrida - long-term review - Top Gear' → 'Alfa Romeo Junior Ibrida - long-term review'
+  [17] Alfa Romeo Junior Ibrida - long-term review
+       slug: alfa-romeo-junior-ibrida-long-term-review | tags: Alfa Romeo, Electric, Reviews
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (580 words < 800 min) — skipping
+  [18] 1987 Buick GNX For Sale With 30 Miles Is As Close As It Gets To Buying
+       slug: 1987-buick-gnx-for-sale-with-30-miles-is-as-close-as-it-gets-to-buying | tags: Buick
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (398 words < 800 min) — skipping
+  [19] 1992 Audi 100CS Archive Road Test
+       slug: 1992-audi-100cs-archive-road-test | tags: Audi
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (173 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 1 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-19 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 4 posts
+[OG] done. 1 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-19
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 2
+  LLM disabled: False

@@ -1,0 +1,157 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:01] LLM returned 19/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (660 chars): 'Ineos 將生產線移至美國，法國廠房售予中國比亞迪\n點樣令你嘅假期電動車公路旅行更輕鬆\n我哋試過倍耐力嘅智能網絡輪胎——點解呢項科技令人著迷兼帶來龐大好處 - MotorTrend\n卡內基梅隆大學嘅 buggy 原來係一項你從未聽過嘅百年賽事，但睇完就停唔到\n寶馬嘅紅燈停停走走功能將於 12 月在美國車款登場\n黑色星期五福特配件優惠：使用 BFCM 優惠碼可減 8 折\n而家你可以買齊 2026 年 F1 全場車隊……當然係以 1:64 比例 - Top Gear\n年度最佳車款：歡迎參加 2027 TopGear.com 選舉 - Top Gear\n你係咪每月都要付費訂閱加熱座椅？紐約州很快將禁止呢種做法 - MotorTrend\n紐約州禁止為你已經擁有嘅硬件收取訂閱費\n前大眾工程師就內幕交易認罪，我哋需要理唔理？\n保時捷 718 Boxster 原型車試駕：呢部電動開篷跑車真係存在\n由 '
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 105 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-29 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-29
+============================================================
+📰 news_to_website.py v3 — 2026-11-29
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • ineos-moving-production-to-america-sells-french-factory-to-chinas-byd — Ineos Moving Production to America, Sells French Factory to 
+     • how-to-make-your-holiday-ev-road-trip-easier — How To Make Your Holiday EV Road Trip Easier
+  ✓ 3 fresh articles queued
+
+Processing up to 15 candidates (target 3 published)
+
+       [Q3] title cleaned: 'We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’' → 'We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’'
+  [ 3] We Tried Out Pirelli’s Smart Cyber Tire. Here’s Why It’s Fascinating T
+       slug: we-tried-out-pirellis-smart-cyber-tire-heres-why-its-fascinating-tech- | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (611 words < 800 min) — skipping
+  [ 4] Carnegie Mellon’s Buggy Is the 100-Year-Old Race Series You Never Knew
+       slug: carnegie-mellons-buggy-is-the-100-year-old-race-series-you-never-knew- | tags: Electric
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (776 words < 800 min) — skipping
+  [ 5] BMW's Red-Light Stop-And-Go Hits U.S. Cars in December
+       slug: bmws-red-light-stop-and-go-hits-us-cars-in-december | tags: BMW
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (442 words < 800 min) — skipping
+       [Q3] title cleaned: 'You can now buy the whole 2026 F1 grid... at 1:64 scale' → 'You can now buy the whole 2026 F1 grid... at 1:64 scale'
+  [ 7] You can now buy the whole 2026 F1 grid... at 1:64 scale, that is
+       slug: you-can-now-buy-the-whole-2026-f1-grid-at-164-scale-that-is | tags: Motorsport
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (352 words < 800 min) — skipping
+       [Q3] title cleaned: 'Are You Paying a Monthly Subscription for Heated Seats?' → 'Are You Paying a Monthly Subscription for Heated Seats?'
+  [ 9] Are You Paying a Monthly Subscription for Heated Seats? It Will Soon B
+       slug: are-you-paying-a-monthly-subscription-for-heated-seats-it-will-soon-be | tags: Industry
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (393 words < 800 min) — skipping
+  [10] New York Bans Subscriptions for Hardware You Already Own
+       slug: new-york-bans-subscriptions-for-hardware-you-already-own | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (577 words < 800 min) — skipping
+  [12] Porsche 718 Boxster prototype drive: This electric roadster is real
+       slug: porsche-718-boxster-prototype-drive-this-electric-roadster-is-real | tags: Porsche, Electric, Spy Shots
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] No more heated seat subscriptions for cars in New York from 2027
+       slug: no-more-heated-seat-subscriptions-for-cars-in-new-york-from-2027 | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'We Drove the All-Electric 2027 Porsche 718 Boxster, and' → 'We Drove the All-Electric 2027 Porsche 718 Boxster, and'
+  [14] We Drove the All-Electric 2027 Porsche 718 Boxster, and It’s Almost To
+       slug: we-drove-the-all-electric-2027-porsche-718-boxster-and-its-almost-too- | tags: Porsche, Electric
+       [body] ✓ 8 paragraphs fetched
+       [body] 815 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2F5THF... → https://www.motortrend.com/reviews/prototype-drive-2027-porsche-718-boxster-ev
+  [download] ✓ we-drove-the-all-electric-2027-porsche-718-boxster-and-its-almost-too--1.jpg (355KB) via og:image
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-29-we-drove-the-all-electric-2027-porsche-718-boxster-and-its-almost-too-.md
+       [Q3] title cleaned: 'I drove a Porsche Boxster EV prototype and I'm seriousl' → 'I drove a Porsche Boxster EV prototype and I'm seriousl'
+  [15] I drove a Porsche Boxster EV prototype and I'm seriously impressed. Bu
+       slug: i-drove-a-porsche-boxster-ev-prototype-and-im-seriously-impressed-but- | tags: Porsche, Electric, Spy Shots
+       [body] ✓ 26 paragraphs fetched
+       [body] 2148 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFdTSHR... → https://www.evo.co.uk/porsche/718-boxster/209308/new-porsche-boxster-ev-prototype-review-impressive-but-will-it-sell
+  [download] ✓ i-drove-a-porsche-boxster-ev-prototype-and-im-seriously-impressed-but--1.jpg (115KB) via og:image
+  [filter] skipped small image 375x211 (18KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-01.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (19KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-13.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (18KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-14.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (22KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-05.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (22KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-06.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (30KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-07.jpg?w=375&a...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-08.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (18KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-11.jpg?w=375&a...)
+  [filter] skipped small image 375x211 (20KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/11/porsche-boxster-ev-prototype-10.jpg?w=375&a...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/04%20April/Best%20Porsches%20evo_gi1evu.jpg?w=...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-29-i-drove-a-porsche-boxster-ev-prototype-and-im-seriously-impressed-but-.md
+       [Q3] title cleaned: 'Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry Wi' → 'Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry Wi'
+  [16] Ford’s New GT41 Hypercar Revives Its Le Mans Rivalry With Ferrari
+       slug: fords-new-gt41-hypercar-revives-its-le-mans-rivalry-with-ferrari | tags: Ferrari, Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (432 words < 800 min) — skipping
+  [17] Ford’s Next Le Mans Dream Is Finally Here: Meet the GT41
+       slug: fords-next-le-mans-dream-is-finally-here-meet-the-gt41 | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (529 words < 800 min) — skipping
+  [18] Ford unveils the GT41 as it hopes to win Le Mans again
+       slug: ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again | tags: Ford
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [19] One More Than GT40: The Ford GT41 Le Mans Hypercar Is Finally Here
+       slug: one-more-than-gt40-the-ford-gt41-le-mans-hypercar-is-finally-here | tags: Ford
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (176 words < 800 min) — skipping
+  [20] Dually Noted: The Reasons Why Some Pickup Trucks and Vans Come with Du
+       slug: dually-noted-the-reasons-why-some-pickup-trucks-and-vans-come-with-dua | tags: Industry
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (136 words < 800 min) — skipping
+
+  ℹ 13 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-29 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 2 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-29
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

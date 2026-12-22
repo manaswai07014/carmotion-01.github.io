@@ -1,0 +1,221 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] Error fetching MotorTrend: HTTP 429 (https://news.google.com/rss/search?q=site:motortrend.com+cars&hl=en-US&gl=US&ceid=US:en)
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 3 articles
+[00:00] LLM returned 13/20 translations — using glossary fallback
+[00:00] [DEBUG] raw LLM response (594 chars): 'Waymo加州禁行後叫停高速公路Robotaxi載客服服務\n阿波羅IE：外形似惡魔嘅V12超級跑車\n觀點：其實冇人鍾意排放技術\nWaymo已停止其Robotaxi喺高速公路行駛——原因如下\n特斯拉3萬美元Cybercab有一個每月299美元嘅附加費\n電動車車主對傳聞嘅恐懼多過成本或充電問題\nDenza用新Bao 5拖走一架波音747……只用兩個車輪 - Top Gear\n呢架2.15萬美元嘅皮卡車由設計麥拿倫P1嘅嗰位仁兄操刀 - Top Gear\n《GTA 6》終極版有一款一開始就可以解鎖嘅汽車升級\n如果你想要《GTA 6》入面對應Pontiac Trans Am「尖叫雞」嘅車，咁樣做\n據報奧迪A8喺歐洲將會有繼任車款\n《GTA 6》有一款「尖叫雞」Trans Am仿生車，喺呢度搵到\n寶馬最接近打造M7轎車嘅一次\n2027年Volkswagen Golf GTI兔年版改變嘅唔止係外觀\nG'
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 97 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-21 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-21
+============================================================
+📰 news_to_website.py v3 — 2026-11-21
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • apollo-ie-the-v12-hypercar-that-looks-like-a-demon — Apollo IE: The V12 Hypercar That Looks Like a Demon
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Waymo Pulls Freeway Robotaxi Rides After California Ban
+       slug: waymo-pulls-freeway-robotaxi-rides-after-california-ban | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (559 words < 800 min) — skipping
+  [ 3] Opinion: Nobody Really Likes Emissions Tech
+       slug: opinion-nobody-really-likes-emissions-tech | tags: Industry
+       [body] ✓ 39 paragraphs fetched
+       [body] 2277 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/opinion-nob... → https://www.thetruthaboutcars.com/cars/news-blog/opinion-nobody-really-likes-emissions-tech-45137137?utm_medium=auto&utm
+  [download] ✓ opinion-nobody-really-likes-emissions-tech-1.jpg (77KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/18/12021/opinion-nobody-r...)
+  [download] ✓ opinion-nobody-really-likes-emissions-tech-2.jpg (36KB) via picture
+  [download] ✓ opinion-nobody-really-likes-emissions-tech-3.jpg (41KB) via picture
+  [filter] skipped small image 414x276 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/18/12281/opinion-nobody-r...)
+  [download] ✓ opinion-nobody-really-likes-emissions-tech-4.jpg (50KB) via picture
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-21-opinion-nobody-really-likes-emissions-tech.md
+  [ 4] Waymo has stopped its robotaxis from driving on the freeway—here’s why
+       slug: waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] Tesla’s $30,000 Cybercab comes with a $299 monthly catch
+       slug: teslas-30000-cybercab-comes-with-a-299-monthly-catch | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] EV Owners Fear Myths More Than Cost or Charging
+       slug: ev-owners-fear-myths-more-than-cost-or-charging | tags: Electric
+       [body] ✓ 25 paragraphs fetched
+       [body] 1515 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/ev-owners-f... → https://www.thetruthaboutcars.com/cars/news-blog/ev-owners-fear-myths-more-than-cost-or-charging-45137134?utm_medium=aut
+  [download] ✓ ev-owners-fear-myths-more-than-cost-or-charging-1.jpg (142KB) via og:image
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/10/17321/junkyard-find-19...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✓ ev-owners-fear-myths-more-than-cost-or-charging-2.jpg (32KB) via picture
+  [download] ✓ ev-owners-fear-myths-more-than-cost-or-charging-3.jpg (70KB) via picture
+  [download] ✓ ev-owners-fear-myths-more-than-cost-or-charging-4.jpg (81KB) via picture
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-21-ev-owners-fear-myths-more-than-cost-or-charging.md
+       [Q3] title cleaned: 'Denza towed a Boeing 747 using its new Bao 5… on two wh' → 'Denza towed a Boeing 747 using its new Bao 5… on two wh'
+  [ 7] Denza towed a Boeing 747 using its new Bao 5… on two wheels
+       slug: denza-towed-a-boeing-747-using-its-new-bao-5-on-two-wheels | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+       [Q3] title cleaned: 'This $21,500 truck was designed by the man who penned t' → 'This $21,500 truck was designed by the man who penned t'
+  [ 8] This $21,500 truck was designed by the man who penned the McLaren P1
+       slug: this-21500-truck-was-designed-by-the-man-who-penned-the-mclaren-p1 | tags: McLaren
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (769 words < 800 min) — skipping
+  [ 9] GTA 6 Ultimate Edition Has A Car Upgrade You Can Unlock Right From The
+       slug: gta-6-ultimate-edition-has-a-car-upgrade-you-can-unlock-right-from-the | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (735 words < 800 min) — skipping
+  [10] If You Want GTA 6's Analog For A Pontiac Trans Am With The Screaming C
+       slug: if-you-want-gta-6s-analog-for-a-pontiac-trans-am-with-the-screaming-ch | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (723 words < 800 min) — skipping
+  [11] The Audi A8 Will Get A Successor In Europe: Report
+       slug: the-audi-a8-will-get-a-successor-in-europe-report | tags: Audi
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (405 words < 800 min) — skipping
+  [12] GTA 6 Has A 'Screaming Chicken' Trans Am Lookalike And This Is Where T
+       slug: gta-6-has-a-screaming-chicken-trans-am-lookalike-and-this-is-where-to- | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (449 words < 800 min) — skipping
+  [13] This Is As Close As BMW Got To Building An M7 Sedan
+       slug: this-is-as-close-as-bmw-got-to-building-an-m7-sedan | tags: BMW
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (460 words < 800 min) — skipping
+  [14] 2027 Volkswagen Golf GTI Rabbit Edition Changes More Than Looks
+       slug: 2027-volkswagen-golf-gti-rabbit-edition-changes-more-than-looks | tags: Volkswagen
+       [body] ✓ 15 paragraphs fetched
+       [SKIP] body too short (545 words < 800 min) — skipping
+  [15] Google Maps Is Trying To Shoehorn AI Into Your Road Trips Now
+       slug: google-maps-is-trying-to-shoehorn-ai-into-your-road-trips-now | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (553 words < 800 min) — skipping
+  [16] You Can Get A Free Classic Car And Garage In GTA 6, But Only Until Tom
+       slug: you-can-get-a-free-classic-car-and-garage-in-gta-6-but-only-until-tomo | tags: Classic
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (729 words < 800 min) — skipping
+  [17] Get Up to $4,101 off Portable Power Solutions During Bluetti’s Already
+       slug: get-up-to-4101-off-portable-power-solutions-during-bluettis-already-li | tags: Industry
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (179 words < 800 min) — skipping
+  [18] Mechatronik Has Made The Mercedes C126 SEC Great Again
+       slug: mechatronik-has-made-the-mercedes-c126-sec-great-again | tags: Mercedes
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (571 words < 800 min) — skipping
+  [19] DIY Oil Change for the 2015-2020 Ford F-150 5.0 — It’s Easy!
+       slug: diy-oil-change-for-the-2015-2020-ford-f-150-50-its-easy | tags: Ford
+       [body] ✓ 45 paragraphs fetched
+       [body] 1335 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/diy-oil-cha... → https://www.thetruthaboutcars.com/cars/news-blog/diy-oil-change-for-the-2015-2020-ford-f-150-5-0-its-easy-45137155?utm_m
+  [download] ✓ diy-oil-change-for-the-2015-2020-ford-f-150-50-its-easy-1.jpg (89KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x228 (21KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/19/14221/diy-oil-change-f...)
+  [download] ✓ diy-oil-change-for-the-2015-2020-ford-f-150-50-its-easy-2.jpg (39KB) via picture
+  [download] ✓ diy-oil-change-for-the-2015-2020-ford-f-150-50-its-easy-3.jpg (45KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/16/01341/the-second-time-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/11/16381/acura-integra-ty...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/06/04081/is-the-2026-cadi...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/05/09521/fun-2026-mazda-m...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/28/08421/the-only-trim-to...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/22/08311/how-far-will-a-c...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/14/14481/2027-volkswagen-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/16/07521/amphibious-searc...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/08/09371/get-one-its-back...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/09511/cadillac-s-last-...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/17/09141/post.jpg?size=35...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/19/9407287/toyota-and-bmw...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/01/16011/ionna-s-ceo-says...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/26/08301/tesla-s-bet-robo...)
+  [filter] skipped small image 350x220 (28KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/12/11211/question-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/18/16471/mercedes-benz-up...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/07/16271/yangwang-u9-xtre...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/07/12061/junkyard-find-19...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/10/02/15571/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/15/16071/ford-customer-su...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/22/14231/question-of-the-...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/28/09371/compact-truck-20...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2025/07/18/10221/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/07/31/13161/opinion-german-a...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/25/11301/bondo-down-there...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-21-diy-oil-change-for-the-2015-2020-ford-f-150-50-its-easy.md
+
+  ℹ 15 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-21 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 9 posts
+[OG] done. 3 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-21
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

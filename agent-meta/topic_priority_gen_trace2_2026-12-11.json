@@ -1,0 +1,55 @@
+[
+ {
+  "candidate": "ferrari 458",
+  "file_read": "wiki/series/ferrari/ferrari-458.md",
+  "production": [
+   "2011",
+   "2015"
+  ],
+  "engine": "4.0L",
+  "node_count": 3,
+  "nodes_sample": [
+   "('2011–2015', '?', '570 hp', '4.0L', 'Generation 458 Spider')",
+   "('2011–2015', '?', '605 hp', '4.0L', 'Generation 458 Speciale')",
+   "('2011–2015', '?', '570 hp', '4.0L', 'Generation 458 Italia')"
+  ]
+ },
+ {
+  "candidate": "ferrari 458 Italia",
+  "file_read": "wiki/series/ferrari/ferrari-458-italia.md",
+  "production": [
+   "2011",
+   "2015"
+  ],
+  "engine": "4.0L",
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "ferrari 488 GTB",
+  "file_read": "wiki/series/ferrari/ferrari-308-gtb.md",
+  "production": [
+   "1973",
+   "1994"
+  ],
+  "engine": "3.0L turbo",
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "tesla Model S",
+  "file_read": "wiki/series/tesla/tesla-models.md",
+  "production": null,
+  "engine": null,
+  "node_count": 0,
+  "nodes_sample": []
+ },
+ {
+  "candidate": "porsche 911",
+  "file_read": null,
+  "production": null,
+  "engine": null,
+  "node_count": 0,
+  "nodes_sample": []
+ }
+]

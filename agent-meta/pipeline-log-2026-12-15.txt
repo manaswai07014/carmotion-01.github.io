@@ -1,0 +1,197 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] Error fetching TopGear: HTTP 404 (https://news.google.com/rss/search?q=cars+site:topgear.com&hl=en-US&gl=US&ceid=US:en)
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:01] Translated 20 titles via llm_client (NVIDIA primary)
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 100 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-12-15 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-12-15
+============================================================
+📰 news_to_website.py v3 — 2026-12-15
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Car prices to tick up as AI data centers gobble up chips needed by aut
+       slug: car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-aut | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 2] The EV market isn't getting a fair shake in America
+       slug: the-ev-market-isnt-getting-a-fair-shake-in-america | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 3] After efficiency and performance, Lucid’s new platform focuses on cost
+       slug: after-efficiency-and-performance-lucids-new-platform-focuses-on-cost | tags: Lucid
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+       [Q3] title cleaned: 'New Maserati Tridente and Levante – pictures - www.evo.' → 'New Maserati Tridente and Levante'
+  [ 4] New Maserati Tridente and Levante
+       slug: new-maserati-tridente-and-levante | tags: Maserati, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (166 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The Maserati Tridente Is a Gorgeous V-8 Concept That Mi' → 'The Maserati Tridente Is a Gorgeous V-8 Concept That Mi'
+  [ 5] The Maserati Tridente Is a Gorgeous V-8 Concept That Might Save the Br
+       slug: the-maserati-tridente-is-a-gorgeous-v-8-concept-that-might-save-the-br | tags: Maserati
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (697 words < 1000 min) — skipping
+       [Q3] title cleaned: 'The Maserati Quattroporte Could Come Back as a Crossove' → 'The Maserati Quattroporte Could Come Back as a Crossove'
+  [ 6] The Maserati Quattroporte Could Come Back as a Crossover
+       slug: the-maserati-quattroporte-could-come-back-as-a-crossover | tags: Maserati
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (397 words < 1000 min) — skipping
+  [ 7] The 2027 Rivian R2 more than lives up to the hype
+       slug: the-2027-rivian-r2-more-than-lives-up-to-the-hype | tags: Rivian
+       [SKIP] no body fetched — cannot verify ≥1000 words, skipping
+  [ 8] License Plate Shredders Prevent Fraud And Are Quite Entertaining To Wa
+       slug: license-plate-shredders-prevent-fraud-and-are-quite-entertaining-to-wa | tags: Electric
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (439 words < 1000 min) — skipping
+  [ 9] TRD Is Cooking Up Something Special Based On The Original Toyota 86
+       slug: trd-is-cooking-up-something-special-based-on-the-original-toyota-86 | tags: Toyota
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (397 words < 1000 min) — skipping
+  [10] Why Some BMW M Division Engines Experience More Mechanical Problems Th
+       slug: why-some-bmw-m-division-engines-experience-more-mechanical-problems-th | tags: BMW
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (877 words < 1000 min) — skipping
+  [11] 5 Things You Didn't Realize About Fog Lights
+       slug: 5-things-you-didnt-realize-about-fog-lights | tags: Industry
+       [body] ✓ 15 paragraphs fetched
+       [body] 1141 words (≥1000 ✓)
+  [decoder] https://www.carscoops.com/2340274/things-you-didnt-realize-a... → https://www.carscoops.com/2340274/things-you-didnt-realize-about-fog-lights/
+  [download] ✓ 5-things-you-didnt-realize-about-fog-lights-1.jpg (610KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/5-things-you-didnt-realize-about-fog-light...)
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8129 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-15-5-things-you-didnt-realize-about-fog-lights.md
+  [12] How To Visualize Just How Staggeringly Massive The SpaceX Starship Is
+       slug: how-to-visualize-just-how-staggeringly-massive-the-spacex-starship-is | tags: Motorsport
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (868 words < 1000 min) — skipping
+  [13] Is The Ford Bronco's 2.3-Liter EcoBoost Really The Same Engine As The 
+       slug: is-the-ford-broncos-23-liter-ecoboost-really-the-same-engine-as-the-ra | tags: Ford
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (575 words < 1000 min) — skipping
+  [14] Why Did GM Give The Oldsmobile Toronado Front-Wheel Drive?
+       slug: why-did-gm-give-the-oldsmobile-toronado-front-wheel-drive | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (471 words < 1000 min) — skipping
+  [15] December's Best Mopar Deals Before 2026 Ends
+       slug: decembers-best-mopar-deals-before-2026-ends | tags: Industry
+       [body] ✓ 21 paragraphs fetched
+       [body] 1304 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/december-s-... → https://www.thetruthaboutcars.com/cars/news-blog/december-s-best-mopar-deals-before-2026-ends-45137446?utm_medium=auto&u
+  [download] ✓ decembers-best-mopar-deals-before-2026-ends-1.jpg (196KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x276 (32KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/13/12321/december-s-best-...)
+  [download] ✓ decembers-best-mopar-deals-before-2026-ends-2.jpg (75KB) via picture
+  [download] ✓ decembers-best-mopar-deals-before-2026-ends-3.jpg (87KB) via picture
+  [filter] skipped small image 414x276 (24KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/13/12322/december-s-best-...)
+  [download] ✓ decembers-best-mopar-deals-before-2026-ends-4.jpg (55KB) via picture
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8765 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-15-decembers-best-mopar-deals-before-2026-ends.md
+  [16] The License Plate Predates Sliced Bread By 35 Years
+       slug: the-license-plate-predates-sliced-bread-by-35-years | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (489 words < 1000 min) — skipping
+  [17] Why Stiction Can Be A Major Problem For Diesel Engines
+       slug: why-stiction-can-be-a-major-problem-for-diesel-engines | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (528 words < 1000 min) — skipping
+  [18] The GMC Sierra Name: A Saw-Toothed Mountain Range
+       slug: the-gmc-sierra-name-a-saw-toothed-mountain-range | tags: GMC
+       [body] ✓ 23 paragraphs fetched
+       [body] 1366 words (≥1000 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/the-gmc-sie... → https://www.thetruthaboutcars.com/cars/news-blog/the-gmc-sierra-name-a-saw-toothed-mountain-range-45137443?utm_medium=au
+  [download] ✓ the-gmc-sierra-name-a-saw-toothed-mountain-range-1.jpg (97KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x268 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/12/13/11401/the-gmc-sierra-n...)
+  [download] ✓ the-gmc-sierra-name-a-saw-toothed-mountain-range-2.jpg (39KB) via picture
+  [download] ✓ the-gmc-sierra-name-a-saw-toothed-mountain-range-3.jpg (45KB) via picture
+  [download] ✓ the-gmc-sierra-name-a-saw-toothed-mountain-range-4.jpg (43KB) via picture
+  [LLM] model=minimaxai/minimax-m3.1-flash timeout=240s
+  [LLM] + rewrite generated (8839 chars) [minimaxai/minimax-m3.1-flash via openai]
+       ✓ wrote 2026-12-15-the-gmc-sierra-name-a-saw-toothed-mountain-range.md
+
+  ℹ 15 article(s) skipped (body < 1000 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-12-15 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 3 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+▶ Step 4/4: Verify live site serves today's post (+ self-heal deploy) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/verify_live_deploy.py
+============================================================
+🔎 Live deploy verification — 2026-12-15 00:07 HKT
+   post : 5-things-you-didnt-realize-about-fog-lights
+   url  : https://carmotion-daily.pages.dev/news/2026/12/15/5-things-you-didnt-realize-about-fog-lights/
+   sha  : f54b10d0
+❌ Live site is STALE — HTTP 404
+🚀 Triggered CF Pages deployment for f54b10d0 (deployment 7b97acb5 queued)
+    ⏳ CF Pages deployment initialize/active
+    ⏳ CF Pages deployment clone_repo/active
+    ⏳ CF Pages deployment build/active
+    ⏳ CF Pages deployment build/failure
+❌ CF Pages deployment did not succeed: build/failure
+⚠️ Step 4/4: Verify live site serves today's post (+ self-heal deploy) exited with code 1
+
+============================================================
+📋 Pipeline Summary — 2026-12-15
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  Step 4 (live): ❌ STALE
+  LLM rephrased: 3
+  LLM fallback: 0
+  LLM disabled: False

@@ -1,0 +1,154 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:01] LLM returned 18/20 translations — using glossary fallback
+[00:01] [DEBUG] raw LLM response (711 chars): '佳特力Escalade IQ評測：巨大電池、超長續航、巨型SUV\n積架最後一款V8代表作係媲美保時捷嘅GT，但只賣揭背車價錢 - Evo\n美國最佳汽車：歡迎嚟到TopGear.com嘅2027美國汽車大獎 - Top Gear\n2027捷尼賽思GV60 Magma首次測試：講笑還講笑，係認真嘅性能車 - MotorTrend\n呢部經典「自動駕駛車」放售：係《霹靂遊俠》Hasselhoff嘅KITT複製品 - Top Gear\n瑪莎拉蒂新款電動車大幅減價，慳埋夠買成部Alpine A110 - Evo\n愛快羅密歐Valhalla Spider開篷都可以照跑217英里每小時 - MotorTrend\n福特用3萬美元Fathom簡化你將電動車當家用電池咁用\n點解你要避開呢隻Nintendo Switch上嘅冒牌Gran Turismo遊戲 - Top Gear\n快意嗰部1.5萬美元細細粒電動車終'
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 95 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-31 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-31
+============================================================
+📰 news_to_website.py v3 — 2026-10-31
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Cadillac Escalade IQ review: Huge battery, huge range, huge SUV
+       slug: cadillac-escalade-iq-review-huge-battery-huge-range-huge-suv | tags: Cadillac, Electric, Reviews
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Jaguar’s last V8 icon is a Porsche-rivalling GT for hat' → 'Jaguar’s last V8 icon is a Porsche-rivalling GT for hat'
+  [ 2] Jaguar’s last V8 icon is a Porsche-rivalling GT for hatchback money
+       slug: jaguars-last-v8-icon-is-a-porsche-rivalling-gt-for-hatchback-money | tags: Porsche
+       [body] ✓ 45 paragraphs fetched
+       [body] 3036 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDRGRzh... → https://www.evo.co.uk/jaguar/f-type/205004/jaguar-f-type-2013-2024-review-a-sleek-sports-gt-for-family-hatch-money
+  [download] ✓ jaguars-last-v8-icon-is-a-porsche-rivalling-gt-for-hatchback-money-1.jpg (202KB) via og:image
+  [filter] skipped small image 375x211 (20KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Jaguar%20F-type%2008_iayzjs.jpg?w...)
+  [filter] skipped small image 375x211 (27KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Jaguar%20F-type%2002_l8coq3.jpg?w...)
+  [filter] skipped small image 375x211 (22KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/Jaguar%20F-type%2006_piwtzi.jpg?w...)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2024/12/Best_Jaguars_evo2_zrtvmr.jpg?w=152&amp;h=85...)
+  [filter] skipped small image 152x85 (22KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2025/08%20Aug/Jaguar%20ftype%20thumb.png?w=152&amp;...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-31-jaguars-last-v8-icon-is-a-porsche-rivalling-gt-for-hatchback-money.md
+       [Q3] title cleaned: 'The best cars in America: welcome to TopGear.com’s US C' → 'The best cars in America: welcome to TopGear.com’s US C'
+  [ 3] The best cars in America: welcome to TopGear.com’s US Car Awards 2027
+       slug: the-best-cars-in-america-welcome-to-topgearcoms-us-car-awards-2027 | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (694 words < 800 min) — skipping
+       [Q3] title cleaned: '2027 Genesis GV60 Magma First Test: All Jokes Aside, a ' → '2027 Genesis GV60 Magma First Test: All Jokes Aside, a '
+  [ 4] 2027 Genesis GV60 Magma First Test: All Jokes Aside, a Serious Perform
+       slug: 2027-genesis-gv60-magma-first-test-all-jokes-aside-a-serious-performer | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (442 words < 800 min) — skipping
+       [Q3] title cleaned: 'This classic 'self-driving car' is up for sale: it's Ha' → 'This classic 'self-driving car' is up for sale: it's Ha'
+  [ 5] This classic 'self-driving car' is up for sale: it's Hasselhoff's repl
+       slug: this-classic-self-driving-car-is-up-for-sale-its-hasselhoffs-replica-k | tags: Classic
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (309 words < 800 min) — skipping
+       [Q3] title cleaned: 'Maserati’s massive new electric car price cut could buy' → 'Maserati’s massive new electric car price cut could buy'
+  [ 6] Maserati’s massive new electric car price cut could buy you a whole Al
+       slug: maseratis-massive-new-electric-car-price-cut-could-buy-you-a-whole-alp | tags: Maserati, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (410 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W' → 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W'
+  [ 7] The Aston Martin Valhalla Spider Can Still Do 217 MPH With Its Top Off
+       slug: the-aston-martin-valhalla-spider-can-still-do-217-mph-with-its-top-off | tags: Aston Martin
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+  [ 8] Ford simplifies using your EV as a home battery with the $30K Fathom
+       slug: ford-simplifies-using-your-ev-as-a-home-battery-with-the-30k-fathom | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Why you need to avoid this wannabe Gran Turismo game fo' → 'Why you need to avoid this wannabe Gran Turismo game fo'
+  [ 9] Why you need to avoid this wannabe Gran Turismo game for the Nintendo 
+       slug: why-you-need-to-avoid-this-wannabe-gran-turismo-game-for-the-nintendo- | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (224 words < 800 min) — skipping
+  [10] Fiat's Tiny $15,000 EV Can Finally Hit American Streets
+       slug: fiats-tiny-15000-ev-can-finally-hit-american-streets | tags: Fiat, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'New BMW 3-series review – powerful M350 shows BMW can s' → 'New BMW 3-series review – powerful M350 shows BMW can s'
+  [11] New BMW 3-series review – powerful M350 shows BMW can still be brillia
+       slug: new-bmw-3-series-review-powerful-m350-shows-bmw-can-still-be-brilliant | tags: BMW, Electric, Reviews
+       [body] ✓ 12 paragraphs fetched
+       [body] 927 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMisgFBVV95cUxPRXM1NlF... → https://www.evo.co.uk/bmw/3-series/209239/new-bmw-3-series-review-powerful-m350-shows-bmw-can-still-be-brilliant
+  [download] ✓ new-bmw-3-series-review-powerful-m350-shows-bmw-can-still-be-brilliant-1.jpg (169KB) via og:image
+  [filter] skipped small image 375x211 (25KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/BMW%20M350%203-series%2001_huqob8...)
+  [filter] skipped small image 375x211 (23KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/BMW%20M350%203-series%2002_fgjest...)
+  [filter] skipped small image 375x211 (21KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/BMW%20M350%203-series%2005_qvcdcw...)
+  [filter] skipped small image 375x211 (21KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/BMW%20M350%203-series%2003_newgc6...)
+  [filter] skipped small image 375x211 (24KB)
+  [download] ✗ skipped (https://images.evo.co.uk/evo/2026/10%20October/BMW%20M350%203-series%2009_s5sfek...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-31-new-bmw-3-series-review-powerful-m350-shows-bmw-can-still-be-brilliant.md
+  [12] See Every Image Of The 2027 BMW M350 xDrive
+       slug: see-every-image-of-the-2027-bmw-m350-xdrive | tags: BMW, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] Tested: 2027 BMW M350 xDrive Is Fast But Not Furious
+       slug: tested-2027-bmw-m350-xdrive-is-fast-but-not-furious | tags: BMW
+       [body] ✓ 23 paragraphs fetched
+       [body] 1641 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a74283082/tested-2027-b... → https://www.roadandtrack.com/reviews/a74283082/tested-2027-bmw-m350-xdrive/
+  [download] ✓ tested-2027-bmw-m350-xdrive-is-fast-but-not-furious-1.jpg (938KB) via og:image
+  [download] ✓ tested-2027-bmw-m350-xdrive-is-fast-but-not-furious-2.jpg (938KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-31-tested-2027-bmw-m350-xdrive-is-fast-but-not-furious.md
+
+  ℹ 10 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-31 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 3 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-31
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

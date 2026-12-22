@@ -1,0 +1,172 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Retry 1/3 for Evo-GN: <urlopen error [Errno 101] Network is unreachable>
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 4 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 93 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-10-15 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-10-15
+============================================================
+📰 news_to_website.py v3 — 2026-10-15
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Honda Recalls Thousands of Accords, CR-Vs to Once Again Address Issue 
+       slug: honda-recalls-thousands-of-accords-cr-vs-to-once-again-address-issue-o | tags: Honda
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (378 words < 800 min) — skipping
+  [ 2] Dodge Is Bringing Back The Charger Hellcat With A V8 Next Year
+       slug: dodge-is-bringing-back-the-charger-hellcat-with-a-v8-next-year | tags: Dodge
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (411 words < 800 min) — skipping
+  [ 3] The Famous DeLorean Brand Is Getting into Electric Flying-Car Racing
+       slug: the-famous-delorean-brand-is-getting-into-electric-flying-car-racing | tags: Electric, Motorsport
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (567 words < 800 min) — skipping
+  [ 4] View Interior Photos of the 2026 Hyundai Elantra N TCR
+       slug: view-interior-photos-of-the-2026-hyundai-elantra-n-tcr | tags: Hyundai
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (223 words < 800 min) — skipping
+  [ 5] View Exterior Photos of the 2026 Hyundai Elantra N TCR
+       slug: view-exterior-photos-of-the-2026-hyundai-elantra-n-tcr | tags: Hyundai
+       [body] ✓ 20 paragraphs fetched
+       [SKIP] body too short (318 words < 800 min) — skipping
+  [ 6] Tested: 2026 Hyundai Elantra N TCR Channels the Porsche 911 GT3
+       slug: tested-2026-hyundai-elantra-n-tcr-channels-the-porsche-911-gt3 | tags: Porsche
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (228 words < 800 min) — skipping
+  [ 7] Rivian's Robot Startup Hires Veteran EV Exec Doug Field
+       slug: rivians-robot-startup-hires-veteran-ev-exec-doug-field | tags: Rivian, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Dubai Police Adds Hybrid Lamborghini To Supercar Fleet
+       slug: dubai-police-adds-hybrid-lamborghini-to-supercar-fleet | tags: Lamborghini
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (380 words < 800 min) — skipping
+  [ 9] Tesla Supercharging Prices Have Jumped 15% In A Year
+       slug: tesla-supercharging-prices-have-jumped-15-in-a-year | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] First Rimac Nevera R delivered; CEO hands over 2,107 hp electric hyper
+       slug: first-rimac-nevera-r-delivered-ceo-hands-over-2107-hp-electric-hyperca | tags: Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (192 words < 800 min) — skipping
+  [11] US Gas Prices Just Set A Record For Most Days Above $4/Gal
+       slug: us-gas-prices-just-set-a-record-for-most-days-above-4gal | tags: Industry
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (430 words < 800 min) — skipping
+  [12] GM Plans To Test Unmanned Silverado 3500s For The Army Next Year
+       slug: gm-plans-to-test-unmanned-silverado-3500s-for-the-army-next-year | tags: Industry
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (488 words < 800 min) — skipping
+  [13] Malaysia Banned The Sale Of One Of Its Most Popular Chinese Cars After
+       slug: malaysia-banned-the-sale-of-one-of-its-most-popular-chinese-cars-after | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (536 words < 800 min) — skipping
+  [14] Tested: The 2027 Mini Countryman Untamed Edition Increases the Adventu
+       slug: tested-the-2027-mini-countryman-untamed-edition-increases-the-adventur | tags: Mini
+       [body] ✓ 16 paragraphs fetched
+       [body] 1141 words (≥800 ✓)
+  [decoder] https://www.roadandtrack.com/reviews/a74110527/2027-mini-cou... → https://www.roadandtrack.com/reviews/a74110527/2027-mini-countryman-untamed-drive-review/
+  [download] ✓ tested-the-2027-mini-countryman-untamed-edition-increases-the-adventur-1.jpg (175KB) via og:image
+  [download] ✓ tested-the-2027-mini-countryman-untamed-edition-increases-the-adventur-2.jpg (175KB) via twitter:image
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-15-tested-the-2027-mini-countryman-untamed-edition-increases-the-adventur.md
+  [15] Chinese Automakers Are Moving In To European Factories To Beat Isolati
+       slug: chinese-automakers-are-moving-in-to-european-factories-to-beat-isolati | tags: Industry
+       [body] ✓ 22 paragraphs fetched
+       [body] 870 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2286474/chinese-automakers-use-euro... → https://www.jalopnik.com/2286474/chinese-automakers-use-european-factories-to-beat-isolationist-laws/
+  [download] ✓ chinese-automakers-are-moving-in-to-european-factories-to-beat-isolati-1.jpg (513KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/chinese-automakers-are-moving-in-to-europea...)
+  [LLM] + rewrite generated (4009 chars) [MiniMax-M2 via anthropic]
+       ✓ wrote 2026-10-15-chinese-automakers-are-moving-in-to-european-factories-to-beat-isolati.md
+  [16] These Are The Youth-Focused Car Programs Our Readers Would Create If T
+       slug: these-are-the-youth-focused-car-programs-our-readers-would-create-if-t | tags: Industry
+       [body] ✓ 22 paragraphs fetched
+       [body] 1168 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2286130/youth-focused-car-programs-... → https://www.jalopnik.com/2286130/youth-focused-car-programs-readers-would-create/
+  [download] ✓ these-are-the-youth-focused-car-programs-our-readers-would-create-if-t-1.jpg (302KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/these-are-the-youth-focused-car-programs-ou...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-10-15-these-are-the-youth-focused-car-programs-our-readers-would-create-if-t.md
+
+  ℹ 13 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-10-15 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 7 posts
+[OG] done. 3 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-10-15
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 1
+  LLM fallback: 4
+  LLM disabled: False

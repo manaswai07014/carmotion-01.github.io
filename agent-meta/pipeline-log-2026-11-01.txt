@@ -1,0 +1,176 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] Error fetching TTAC (attempt 1/3): syntax error: line 1, column 0
+[00:00] ArsTechnica: 6 articles
+[00:00] LLM returned 18/20 translations — using glossary fallback
+[00:00] [DEBUG] raw LLM response (649 chars): '佳特力 Escalade IQ 評測：巨大電池、超長續航、巨型 SUV\n美國最佳汽車：歡迎嚟到 TopGear.com 嘅 2027 美國汽車大獎 - Top Gear\n瑪莎拉蒂全新電動車大幅減價 慳返嘅錢夠買成部 Alpine A110 - Evo\n愛快羅密歐 Valhalla Spider 開篷依然可以跑到 217 英里每小時 - MotorTrend\n福特用 3 萬美元嘅 Fathom 簡化你將電動車當家用電池用\n雪鐵龍得意嘅 2CV 以電動車身份回歸 - MotorTrend\n柏德烈史超域同我哋一樣都係賽車迷\n豐田為 SEMA 改裝 Crown Signia SUV 變身惡辣旅行車 - Top Gear\nSinger 重新演繹嘅 Louis Vuitton 靈感保時捷 911 係咪一擊即中定係失手？ - Top Gear\n艾斯特班奧干被剔出墨西哥城大獎賽 平川亮將為哈斯出戰 F1 '
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 95 total articles, keeping top 20
+[llm_client] nvidia ok (attempt 1)
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-01 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-01
+============================================================
+📰 news_to_website.py v3 — 2026-11-01
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 18 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Cadillac Escalade IQ review: Huge battery, huge range, huge SUV
+       slug: cadillac-escalade-iq-review-huge-battery-huge-range-huge-suv | tags: Cadillac, Electric, Reviews
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The best cars in America: welcome to TopGear.com’s US C' → 'The best cars in America: welcome to TopGear.com’s US C'
+  [ 2] The best cars in America: welcome to TopGear.com’s US Car Awards 2027
+       slug: the-best-cars-in-america-welcome-to-topgearcoms-us-car-awards-2027 | tags: Industry
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (694 words < 800 min) — skipping
+       [Q3] title cleaned: 'Maserati’s massive new electric car price cut could buy' → 'Maserati’s massive new electric car price cut could buy'
+  [ 3] Maserati’s massive new electric car price cut could buy you a whole Al
+       slug: maseratis-massive-new-electric-car-price-cut-could-buy-you-a-whole-alp | tags: Maserati, Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (410 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W' → 'The Aston Martin Valhalla Spider Can Still Do 217 MPH W'
+  [ 4] The Aston Martin Valhalla Spider Can Still Do 217 MPH With Its Top Off
+       slug: the-aston-martin-valhalla-spider-can-still-do-217-mph-with-its-top-off | tags: Aston Martin
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+  [ 5] Ford simplifies using your EV as a home battery with the $30K Fathom
+       slug: ford-simplifies-using-your-ev-as-a-home-battery-with-the-30k-fathom | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Citroën’s Adorable 2CV Is Coming Back as an EV - MotorT' → 'Citroën’s Adorable 2CV Is Coming Back as an EV'
+  [ 6] Citroën’s Adorable 2CV Is Coming Back as an EV
+       slug: citroëns-adorable-2cv-is-coming-back-as-an-ev | tags: Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (583 words < 800 min) — skipping
+  [ 7] Patrick Stewart Was a Racing Fan, Like All of Us
+       slug: patrick-stewart-was-a-racing-fan-like-all-of-us | tags: Motorsport
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (354 words < 800 min) — skipping
+       [Q3] title cleaned: 'Toyota slams its Crown Signia SUV for SEMA, creates a w' → 'Toyota slams its Crown Signia SUV for SEMA, creates a w'
+  [ 8] Toyota slams its Crown Signia SUV for SEMA, creates a wicked wagon
+       slug: toyota-slams-its-crown-signia-suv-for-sema-creates-a-wicked-wagon | tags: Toyota
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (237 words < 800 min) — skipping
+       [Q3] title cleaned: 'Is the Louis Vuitton-inspired Porsche 911 Reimagined by' → 'Is the Louis Vuitton-inspired Porsche 911 Reimagined by'
+  [ 9] Is the Louis Vuitton-inspired Porsche 911 Reimagined by Singer a hit, 
+       slug: is-the-louis-vuitton-inspired-porsche-911-reimagined-by-singer-a-hit-o | tags: Porsche
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (287 words < 800 min) — skipping
+  [10] Estaban Ocon Removed from Mexico City Grand Prix, Ryō Hirakawa Set for
+       slug: estaban-ocon-removed-from-mexico-city-grand-prix-ryō-hirakawa-set-for- | tags: Motorsport
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (218 words < 800 min) — skipping
+  [11] 6 Of The Most Powerful Engines Ever Put In A Motorcycle
+       slug: 6-of-the-most-powerful-engines-ever-put-in-a-motorcycle | tags: Electric
+       [body] ✓ 17 paragraphs fetched
+       [body] 1484 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2296867/most-powerful-engines-in-mo... → https://www.jalopnik.com/2296867/most-powerful-engines-in-motorcycle/
+  [download] ✓ 6-of-the-most-powerful-engines-ever-put-in-a-motorcycle-1.jpg (563KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/6-of-the-most-powerful-engines-ever-put-in-...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-01-6-of-the-most-powerful-engines-ever-put-in-a-motorcycle.md
+  [12] Shaquille O’Neal Bought This 2004 Rolls-Royce Phantom Just to Prove a 
+       slug: shaquille-oneal-bought-this-2004-rolls-royce-phantom-just-to-prove-a-p | tags: Rolls-Royce
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (140 words < 800 min) — skipping
+  [13] 7 Toyota Models That Hold Their Value Best After Five Years
+       slug: 7-toyota-models-that-hold-their-value-best-after-five-years | tags: Toyota
+       [body] ✓ 17 paragraphs fetched
+       [body] 1409 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2296856/toyota-models-hold-value-be... → https://www.jalopnik.com/2296856/toyota-models-hold-value-best-five-years/
+  [download] ✓ 7-toyota-models-that-hold-their-value-best-after-five-years-1.jpg (488KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/7-toyota-models-that-hold-their-value-best-...)
+  [LLM] call failed: Request timed out. - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-01-7-toyota-models-that-hold-their-value-best-after-five-years.md
+  [14] Renault And Peugeot Revived Group B Rally Legends As EVs, But Which Di
+       slug: renault-and-peugeot-revived-group-b-rally-legends-as-evs-but-which-did | tags: Renault, Electric
+       [body] ✓ 12 paragraphs fetched
+       [body] 918 words (≥800 ✓)
+  [decoder] https://www.carscoops.com/2298170/renault-peugeot-group-b-ra... → https://www.carscoops.com/2298170/renault-peugeot-group-b-rally-car-revival-evs-compared/
+  [download] ✓ renault-and-peugeot-revived-group-b-rally-legends-as-evs-but-which-did-1.jpg (418KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/renault-and-peugeot-revived-group-b-rally-...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-01-renault-and-peugeot-revived-group-b-rally-legends-as-evs-but-which-did.md
+
+  ℹ 11 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-01 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 3 generated, 3 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-01
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

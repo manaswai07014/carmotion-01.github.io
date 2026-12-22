@@ -1,0 +1,110 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 5 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 3 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 5 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 93 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-18 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-18
+============================================================
+📰 news_to_website.py v3 — 2026-08-18
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 14 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Flock Tried To Turn Uber and Lyft Drivers Into Roaming Surveillance As
+       slug: flock-tried-to-turn-uber-and-lyft-drivers-into-roaming-surveillance-as | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (589 words < 800 min) — skipping
+  [ 2] Two hydrogen-burning engines powered this car to a new land speed reco
+       slug: two-hydrogen-burning-engines-powered-this-car-to-a-new-land-speed-reco | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] Formula E finds a new home on Disney+, ESPN+
+       slug: formula-e-finds-a-new-home-on-disney-espn | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] Used EV buying guide: The $30,000 edition
+       slug: used-ev-buying-guide-the-30000-edition | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] Want A Truly Bespoke Escalade IQ? Cadillac Has A New Customization Pro
+       slug: want-a-truly-bespoke-escalade-iq-cadillac-has-a-new-customization-prog | tags: Cadillac
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 7] Manual Cars Are Disappearing Fast In Britain, With Most New Buyers Goi
+       slug: manual-cars-are-disappearing-fast-in-britain-with-most-new-buyers-goin | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 8] Aston Martin Unleashes Three One-Off DB12 S Models For Pebble Beach
+       slug: aston-martin-unleashes-three-one-off-db12-s-models-for-pebble-beach | tags: Aston Martin
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 9] Hybrid SUVs Crush EVs In KBB’s 2026 Shopper Data
+       slug: hybrid-suvs-crush-evs-in-kbbs-2026-shopper-data | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [10] The McLaren P1 Is Getting A Huge Battery Upgrade With 3X The Original 
+       slug: the-mclaren-p1-is-getting-a-huge-battery-upgrade-with-3x-the-original- | tags: McLaren, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [11] BMW’s Car2Car Project Proves 51% Of Scrap Can Feed New Cars
+       slug: bmws-car2car-project-proves-51-of-scrap-can-feed-new-cars | tags: BMW
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] Only 12 Made: Caterham Seven Miami Edition Hits Monterey
+       slug: only-12-made-caterham-seven-miami-edition-hits-monterey | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] You Won’t Recognize These Two Chrysler Pacifica Minivans
+       slug: you-wont-recognize-these-two-chrysler-pacifica-minivans | tags: Mini
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] The 2027 Kia EV3 Is Almost Here—With 280 Miles Of Range For The AWD Mo
+       slug: the-2027-kia-ev3-is-almost-herewith-280-miles-of-range-for-the-awd-mod | tags: Kia, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [15] Gordon Murray’s New Supercar Channels F1—$20.6M Auction Spotlights Dem
+       slug: gordon-murrays-new-supercar-channels-f1206m-auction-spotlights-demand | tags: Motorsport
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] GM Walks Away From $3.5B Battery Factory, Leaving Samsung SDI In Full 
+       slug: gm-walks-away-from-35b-battery-factory-leaving-samsung-sdi-in-full-con | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [17] Rare Mazda 767B Engulfed In Flames At Laguna Seca
+       slug: rare-mazda-767b-engulfed-in-flames-at-laguna-seca | tags: Mazda
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [18] This 830-HP Porsche 911 Reborn Is A 30-Car GT Monster
+       slug: this-830-hp-porsche-911-reborn-is-a-30-car-gt-monster | tags: Porsche
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: '2028 Toyota Celica Review: Expert Insights, Pricing, an' → '2028 Toyota Celica Review: Expert Insights, Pricing, an'
+  [19] 2028 Toyota Celica Review: Expert Insights, Pricing, and Trims
+       slug: 2028-toyota-celica-review-expert-insights-pricing-and-trims | tags: Toyota, Electric, Reviews
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (667 words < 800 min) — skipping
+
+  ℹ 18 article(s) skipped (body < 800 words)
+
+✓ Done. 0 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-18 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-18
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 0
+  LLM disabled: False

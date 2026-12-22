@@ -1,0 +1,174 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 4 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:00] LLM returned 0/20 translations — using glossary fallback
+[00:00] [DEBUG] raw LLM response (0 chars): ''
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 101 total articles, keeping top 20
+[llm_client] NVIDIA HTTP 410 (thinking-off): {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."}
+
+[llm_client] NVIDIA HTTP 410 (plain): {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."}
+
+[llm_client] NVIDIA HTTP 410 (thinking-off): {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."}
+
+[llm_client] NVIDIA HTTP 410 (plain): {"type":"about:blank","title":"Gone","status":410,"detail":"The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."}
+
+[llm_client] nvidia exhausted — next provider
+[llm_client] MiniMax HTTP 402: {"type":"error","error":{"type":"insufficient_balance_error","message":"insufficient balance (1008)"},"request_id":"074bad31c11dde0ac9ca6e9bf929addd"}
+[llm_client] MiniMax HTTP 402: {"type":"error","error":{"type":"insufficient_balance_error","message":"insufficient balance (1008)"},"request_id":"074bad35b02ff594edf916e59fff5be8"}
+[llm_client] minimax exhausted — next provider
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-11-18 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-11-18
+============================================================
+📰 news_to_website.py v3 — 2026-11-18
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 19 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • ferrari-550-maranello-1996-2001-review-an-all-time-great-ferrari-for-l — Ferrari 550 Maranello (1996-2001) review – an all-time great
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] Trump wanted little Kei trucks for America, Toyota makes it happen
+       slug: trump-wanted-little-kei-trucks-for-america-toyota-makes-it-happen | tags: Toyota
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'The Rivian R2 Is the 2027 MotorTrend SUV of the Year - ' → 'The Rivian R2 Is the 2027 MotorTrend SUV of the Year'
+  [ 2] The Rivian R2 Is the 2027 MotorTrend SUV of the Year
+       slug: the-rivian-r2-is-the-2027-motortrend-suv-of-the-year | tags: Rivian
+       [body] ✓ 4 paragraphs fetched
+       [SKIP] body too short (285 words < 800 min) — skipping
+       [Q3] title cleaned: 'The 2028 Scion KEI-01 Is a 25-MPH Pickup Truck Coming t' → 'The 2028 Scion KEI-01 Is a 25-MPH Pickup Truck Coming t'
+  [ 4] The 2028 Scion KEI-01 Is a 25-MPH Pickup Truck Coming to America
+       slug: the-2028-scion-kei-01-is-a-25-mph-pickup-truck-coming-to-america | tags: Industry
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (441 words < 800 min) — skipping
+  [ 5] Aston Martin Is Taking Its Dreadnought to Dakar, With Fernando Alonso 
+       slug: aston-martin-is-taking-its-dreadnought-to-dakar-with-fernando-alonso-b | tags: Aston Martin
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (390 words < 800 min) — skipping
+  [ 6] Nurse Buys a New Ford Bronco and Drives 27 Hours Straight Home During 
+       slug: nurse-buys-a-new-ford-bronco-and-drives-27-hours-straight-home-during- | tags: Ford
+       [body] ✓ 5 paragraphs fetched
+       [SKIP] body too short (264 words < 800 min) — skipping
+  [ 7] Mercedes Wants Cobalt-Free Batteries by 2030
+       slug: mercedes-wants-cobalt-free-batteries-by-2030 | tags: Mercedes
+       [body] ✓ 20 paragraphs fetched
+       [body] 1233 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/mercedes-wa... → https://www.thetruthaboutcars.com/cars/news-blog/mercedes-wants-cobalt-free-batteries-by-2030-45137122?utm_medium=auto&u
+  [download] ✓ mercedes-wants-cobalt-free-batteries-by-2030-1.jpg (114KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/17/04541/post.jpg?size=41...)
+  [download] ✓ mercedes-wants-cobalt-free-batteries-by-2030-2.jpg (42KB) via picture
+  [download] ✓ mercedes-wants-cobalt-free-batteries-by-2030-3.jpg (48KB) via picture
+  [filter] skipped small image 414x276 (27KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/11/17/04542/post.jpg?size=41...)
+  [download] ✓ mercedes-wants-cobalt-free-batteries-by-2030-4.jpg (60KB) via picture
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-18-mercedes-wants-cobalt-free-batteries-by-2030.md
+  [ 8] Bentley Torcal EV Is Already Sold Out Through 2027
+       slug: bentley-torcal-ev-is-already-sold-out-through-2027 | tags: Bentley, Electric
+       [body] ✓ 42 paragraphs fetched
+       [body] 2033 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2319102/bentley-torcal-ev-already-s... → https://www.jalopnik.com/2319102/bentley-torcal-ev-already-sold-out-2027/
+  [download] ✓ bentley-torcal-ev-is-already-sold-out-through-2027-1.jpg (215KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/bentley-torcal-ev-is-already-sold-out-throu...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-18-bentley-torcal-ev-is-already-sold-out-through-2027.md
+  [ 9] These Are Your Weirdest Non-USDM Car Spotting Moments
+       slug: these-are-your-weirdest-non-usdm-car-spotting-moments | tags: Industry
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (561 words < 800 min) — skipping
+  [10] BMW Brings Neue Klasse EV Tech To M4 Convertible
+       slug: bmw-brings-neue-klasse-ev-tech-to-m4-convertible | tags: BMW, Electric
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (600 words < 800 min) — skipping
+  [11] Every Kind Of Hybrid Explained: Parallel, Series, EREV, PHEV, MHEV
+       slug: every-kind-of-hybrid-explained-parallel-series-erev-phev-mhev | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] Toyota's GRMN Corolla Is Fantastic, But The Regular One Makes A Strong
+       slug: toyotas-grmn-corolla-is-fantastic-but-the-regular-one-makes-a-strong-c | tags: Toyota
+       [body] ✓ 33 paragraphs fetched
+       [body] 2313 words (≥800 ✓)
+  [decoder] https://www.carscoops.com/2318444/2027-toyota-grmn-corolla-f... → https://www.carscoops.com/2318444/2027-toyota-grmn-corolla-first-drive-review/
+  [download] ✓ toyotas-grmn-corolla-is-fantastic-but-the-regular-one-makes-a-strong-c-1.jpg (411KB) via og:image
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [download] ✗ skipped (https://www.carscoops.com/img/gallery/toyotas-grmn-corolla-is-fantastic-but-the-...)
+  [LLM] call failed: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': "The model 'deepseek-ai/deepseek-v4.1-flash' has reached its end of life on 2026-11-16T08:00:00Z and is no longer available."} - falling back to regex engine
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-11-18-toyotas-grmn-corolla-is-fantastic-but-the-regular-one-makes-a-strong-c.md
+
+  ℹ 8 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-11-18 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 8 posts
+[OG] done. 4 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-11-18
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

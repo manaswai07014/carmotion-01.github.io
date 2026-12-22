@@ -1,0 +1,226 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 4 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 104 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-08-22 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-08-22
+============================================================
+📰 news_to_website.py v3 — 2026-08-22
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 13 unique slugs published in last 7d
+  ↳ skipped 1 duplicate(s):
+     • yep-the-backwards-doors-are-real-genesis-gv90-is-a-super-luxe-suv-from — Yep, the Backwards Doors Are Real: Genesis GV90 Is a Super-L
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 2] BMW's Chinese-Market iX3 50L Just Drove 640 Miles On One Charge
+       slug: bmws-chinese-market-ix3-50l-just-drove-640-miles-on-one-charge | tags: BMW
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] The Fiat Topolino Is Disrupting The U.S. Golf Cart Market
+       slug: the-fiat-topolino-is-disrupting-the-us-golf-cart-market | tags: Fiat
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Sharing Is Caring: See How A Lucid Gravity Can Charge A Tesla Model 3
+       slug: sharing-is-caring-see-how-a-lucid-gravity-can-charge-a-tesla-model-3 | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] U.S. and Canada Face Off Over Auto Tariffs
+       slug: us-and-canada-face-off-over-auto-tariffs | tags: Industry
+       [body] ✓ 17 paragraphs fetched
+       [SKIP] body too short (788 words < 800 min) — skipping
+  [ 6] Question of the Day: Do American Automakers Build Quality Cars?
+       slug: question-of-the-day-do-american-automakers-build-quality-cars | tags: Industry
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (640 words < 800 min) — skipping
+  [ 7] Fooling Flock: The Car Wrap That Blinds Plate Cameras
+       slug: fooling-flock-the-car-wrap-that-blinds-plate-cameras | tags: Industry
+       [body] ✓ 18 paragraphs fetched
+       [body] 841 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/fooling-flo... → https://www.thetruthaboutcars.com/cars/news-blog/fooling-flock-the-car-wrap-that-blinds-plate-cameras-45136129?utm_mediu
+  [download] ✓ fooling-flock-the-car-wrap-that-blinds-plate-cameras-1.jpg (191KB) via og:image
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/29/00201/this-tilting-ele...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (25KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/15/16271/report-denver-sh...)
+  [download] ✓ fooling-flock-the-car-wrap-that-blinds-plate-cameras-2.jpg (60KB) via picture
+  [download] ✓ fooling-flock-the-car-wrap-that-blinds-plate-cameras-3.jpg (70KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/19/10061/fooling-flock-th...)
+  [download] ✓ fooling-flock-the-car-wrap-that-blinds-plate-cameras-4.jpg (27KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-22-fooling-flock-the-car-wrap-that-blinds-plate-cameras.md
+       [Q3] title cleaned: 'Mercedes-AMG Doesn’t Care If You Hate Its EVs - MotorTr' → 'Mercedes-AMG Doesn’t Care If You Hate Its EVs'
+  [ 9] Mercedes-AMG Doesn’t Care If You Hate Its EVs
+       slug: mercedes-amg-doesnt-care-if-you-hate-its-evs | tags: Mercedes, Electric
+       [body] ✓ 14 paragraphs fetched
+       [SKIP] body too short (648 words < 800 min) — skipping
+  [10] Namco’s Cyber Cycles Is Finally Getting a Console Port After 31 Years
+       slug: namcos-cyber-cycles-is-finally-getting-a-console-port-after-31-years | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (512 words < 800 min) — skipping
+  [11] Hot-Rod 1976 Chrysler Slant-Six Now Powers a Whole House
+       slug: hot-rod-1976-chrysler-slant-six-now-powers-a-whole-house | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (498 words < 800 min) — skipping
+       [Q3] title cleaned: 'Crikey, the next gen Hyundai Tucson looks a bit bonkers' → 'Crikey, the next gen Hyundai Tucson looks a bit bonkers'
+  [12] Crikey, the next gen Hyundai Tucson looks a bit bonkers
+       slug: crikey-the-next-gen-hyundai-tucson-looks-a-bit-bonkers | tags: Hyundai
+       [body] ✓ 9 paragraphs fetched
+       [SKIP] body too short (340 words < 800 min) — skipping
+  [13] These Affordable EVs Just Got A New Lifeline: Replacement Motors Cost 
+       slug: these-affordable-evs-just-got-a-new-lifeline-replacement-motors-cost-3 | tags: Ford, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [14] Audi’s China-Built EVs Are Coming To Europe—And They Cost Less Than Lo
+       slug: audis-china-built-evs-are-coming-to-europeand-they-cost-less-than-loca | tags: Audi, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'High rollers! The 35 most expensive cars sold at Monter' → 'High rollers! The 35 most expensive cars sold at Monter'
+  [15] High rollers! The 35 most expensive cars sold at Monterey Car Week 202
+       slug: high-rollers-the-35-most-expensive-cars-sold-at-monterey-car-week-2026 | tags: Industry
+       [body] ✓ 38 paragraphs fetched
+       [body] 2658 words (≥800 ✓)
+  [decoder] https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemQ4cWd... → https://www.topgear.com/car-news/supercars/high-rollers-35-most-expensive-cars-sold-monterey-car-week-2026
+  [download] ✓ high-rollers-the-35-most-expensive-cars-sold-at-monterey-car-week-2026-1.jpg (156KB) via og:image
+  [filter] skipped small image 424x239 (26KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/GC_PB26_...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/35%20-%202019%20Bugatti%20Ch...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/34%20-%202004%20Gemballa%20M...)
+  [filter] skipped small image 424x239 (24KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/33%20-%201904%20Mercedes%20....)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/32%20-%201968%20Lamborghini%...)
+  [filter] skipped small image 424x238 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/31%20-%201947%20Talbot-Lago%...)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/30%20-%201959%20Maserati%20T...)
+  [filter] skipped small image 424x267 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/29%20-%201952%20Ferrari%2022...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/28%20-%201934%20Packard%2011...)
+  [filter] skipped small image 424x238 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/27%20-%202024%20Bugatti%20Ch...)
+  [filter] skipped small image 424x238 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/26%20-%202024%20Aston%20Mart...)
+  [filter] skipped small image 424x239 (14KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/25%20-%202024%20Ferrari%2081...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/24%20-%201958%20Ferrari%2025...)
+  [filter] skipped small image 424x238 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/23%20-%201937%20Bugatti%20Ty...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/22%20-%201928%20Mercedes-Ben...)
+  [filter] skipped small image 424x239 (21KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/21%20-%201937%20Delage%20D8-...)
+  [filter] skipped small image 424x239 (16KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/20%20-%201989%20Porsche%2095...)
+  [filter] skipped small image 424x239 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/19%20-%202024%20Pagani%20Hua...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/18%20-%201961%20FERRARI%2025...)
+  [filter] skipped small image 424x239 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/17%20-%202025%20Bugatti%20W1...)
+  [filter] skipped small image 424x239 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/16%20-%201991%20Ferrari%20F4...)
+  [filter] skipped small image 424x238 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/15%20-%202015%20Ferrari%20La...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/14%20-%202025%20Bugatti%20W1...)
+  [filter] skipped small image 424x238 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/13%20-%201935%20Duesenberg%2...)
+  [filter] skipped small image 424x239 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/12%20-%202003%20Ferrari%20En...)
+  [filter] skipped small image 424x239 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/11%20-%202003%20Ferrari%20En...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/10%20-%20Ferrari%20288%20GTO...)
+  [filter] skipped small image 424x238 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/9%20-%202003%20Ferrari%20Enz...)
+  [filter] skipped small image 424x239 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/8%20-%201995%20Ferrari%20F50...)
+  [filter] skipped small image 424x238 (18KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/7%20-%201996%20Ferrari%20F50...)
+  [filter] skipped small image 424x239 (19KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/6%20-%202023%20Ferrari%20Day...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/5%20-%20%201963%20Chevrolet%...)
+  [filter] skipped small image 424x267 (20KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/4%20-%201963%20FERRARI%20250...)
+  [filter] skipped small image 424x239 (15KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/3%20-%201996%20McLaren%20F1%...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/2%20-%202026%20Ferrari%20Luc...)
+  [filter] skipped small image 424x267 (22KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/2026/08/1%20-%201964%20SHELBY%20COBR...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/typer.jp...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/05/1-BMW-iX...)
+  [filter] skipped small image 405x228 (17KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/28%20-%2...)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/images/news-article/2026/08/aa8e7523...)
+  [filter] skipped small image 405x228 (14KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/The_2008...)
+  [filter] skipped small image 405x228 (28KB)
+  [download] ✗ skipped (https://www.topgear.com/sites/default/files/news-listicle/image/2026/08/1976_Rol...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-22-high-rollers-the-35-most-expensive-cars-sold-at-monterey-car-week-2026.md
+  [16] America's Strategic Oil Reserve Allegedly Nears Danger Zone
+       slug: americas-strategic-oil-reserve-allegedly-nears-danger-zone | tags: Industry
+       [body] ✓ 13 paragraphs fetched
+       [SKIP] body too short (574 words < 800 min) — skipping
+       [Q3] title cleaned: 'The Jeep Cherokee Just Came Back and It’s Already About' → 'The Jeep Cherokee Just Came Back and It’s Already About'
+  [17] The Jeep Cherokee Just Came Back and It’s Already About to Be Replaced
+       slug: the-jeep-cherokee-just-came-back-and-its-already-about-to-be-replaced | tags: Industry
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (405 words < 800 min) — skipping
+  [18] Tales From the Beat: Episode 144 — Jane Owen on Entertainment and Cele
+       slug: tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri | tags: Industry
+       [body] ✓ 42 paragraphs fetched
+       [body] 1676 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/tales-from-... → https://www.thetruthaboutcars.com/cars/news-blog/tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebrit
+  [download] ✓ tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri-1.jpg (103KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [download] ✓ tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri-2.jpg (29KB) via picture
+  [download] ✓ tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri-3.jpg (57KB) via picture
+  [download] ✓ tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri-4.jpg (64KB) via picture
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-08-22-tales-from-the-beat-episode-144-jane-owen-on-entertainment-and-celebri.md
+
+  ℹ 13 article(s) skipped (body < 800 words)
+
+✓ Done. 3 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-08-22 — OK
+
+============================================================
+📋 Pipeline Summary — 2026-08-22
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 6
+  LLM disabled: False

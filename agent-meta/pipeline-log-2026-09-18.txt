@@ -1,0 +1,194 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 10 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 10 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 6 articles
+[00:01] Using API key for 20 titles
+[00:01] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:01] Done. Fetched 106 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-18 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-18
+============================================================
+📰 news_to_website.py v3 — 2026-09-18
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 17 unique slugs published in last 7d
+  ✓ 3 fresh articles queued
+
+Processing up to 18 candidates (target 3 published)
+
+  [ 1] 1997 Land Rover Defender 90 For Sale With 45,000 Miles Has Had Just On
+       slug: 1997-land-rover-defender-90-for-sale-with-45000-miles-has-had-just-one | tags: Land Rover
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (766 words < 800 min) — skipping
+  [ 2] US Hybrid Sales Are Full Steam Ahead, But EV-Focused GM Missed The Boa
+       slug: us-hybrid-sales-are-full-steam-ahead-but-ev-focused-gm-missed-the-boat | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 3] This Hilarious 1961 Electric Shopper Can Get You To The Grocery Store 
+       slug: this-hilarious-1961-electric-shopper-can-get-you-to-the-grocery-store- | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 4] Fiat's Tiny Topolino Has Been Reworked as a Racing Barchetta
+       slug: fiats-tiny-topolino-has-been-reworked-as-a-racing-barchetta | tags: Fiat, Motorsport
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (523 words < 800 min) — skipping
+  [ 5] New Cayenne Electric Adds Power Doors And Wireless Charging
+       slug: new-cayenne-electric-adds-power-doors-and-wireless-charging | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 6] California's Car Culture Is Codified With Passing Of Leno's Law And Ne
+       slug: californias-car-culture-is-codified-with-passing-of-lenos-law-and-new- | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [body] 893 words (≥800 ✓)
+  [decoder] https://www.jalopnik.com/2260754/newsom-passed-lenos-law-cal... → https://www.jalopnik.com/2260754/newsom-passed-lenos-law-california-car-culture-regulations/
+  [download] ✓ californias-car-culture-is-codified-with-passing-of-lenos-law-and-new--1.jpg (403KB) via og:image
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [download] ✗ skipped (https://www.jalopnik.com/img/gallery/californias-car-culture-is-codified-with-pa...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-18-californias-car-culture-is-codified-with-passing-of-lenos-law-and-new-.md
+  [ 7] Reviving Our Supra 2JZ-Powered BMW E46 M3
+       slug: reviving-our-supra-2jz-powered-bmw-e46-m3 | tags: BMW, Electric
+       [body] ✓ 28 paragraphs fetched
+       [body] 1085 words (≥800 ✓)
+  [decoder] https://www.thetruthaboutcars.com/cars/news-blog/reviving-ou... → https://www.thetruthaboutcars.com/cars/news-blog/reviving-our-supra-2jz-powered-bmw-e46-m3-45136429?utm_medium=auto&utm_
+  [download] ✓ reviving-our-supra-2jz-powered-bmw-e46-m3-1.jpg (129KB) via og:image
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/resources/imgs-responsive/pixel.png...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/22/16291/report-gm-allege...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/30/10372/connie-peters-dr...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/contentmedia/2026/06/26/10031/med...)
+  [filter] skipped small image 414x233 (27KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/16/15131/reviving-our-sup...)
+  [download] ✓ reviving-our-supra-2jz-powered-bmw-e46-m3-2.jpg (55KB) via picture
+  [download] ✓ reviving-our-supra-2jz-powered-bmw-e46-m3-3.jpg (64KB) via picture
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/14/15191/2026-genesis-g70...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/10/10261/rugged-2026-hond...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/08/10391/post.jpg?size=16...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/10121/the-baby-telluri...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/28/08311/black-label-now-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/20/09531/2026-chevrolet-t...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/17/09521/i-love-minivans-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989240/best-bed-liner...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989159/best-car-lifts...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989264/best-tail-ligh...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989291/best-bumper-gu...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2022/07/14/8989213/best-oil-drain...)
+  [filter] skipped small image 350x220 (20KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/18/17371/inductive-roadwa...)
+  [filter] skipped small image 350x220 (17KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/13/14431/gas-war-we-alleg...)
+  [filter] skipped small image 350x220 (14KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/23/16591/used-car-of-the-...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/14/11166/junkyard-find-19...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/28/12471/high-speed-amphi...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/23/13593/a-bmw-you-may-ac...)
+  [filter] skipped small image 350x220 (16KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/16/14011/used-car-of-the-...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/16/16131/everything-car-r...)
+  [filter] skipped small image 350x220 (23KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/28/15023/building-the-ult...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/04/10/12101/post.jpg?size=35...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2024/08/13/17221/qotd-how-do-we-f...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/12/13591/media.jpg?size=3...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/28/13391/rav4-lineup-expl...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/08/06/09351/ford-reveals-nam...)
+  [filter] skipped small image 350x220 (19KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/06/03/10151/scout-is-coming-...)
+  [filter] skipped small image 350x220 (18KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/03/27/11243/junkyard-find-20...)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/09/02/15592/mitsubishi-revea...)
+  [filter] skipped small image 350x220 (15KB)
+  [download] ✗ skipped (https://cdn-fastly.thetruthaboutcars.com/media/2026/05/20/14121/ram-creates-a-bu...)
+  [LLM] output missing required sections - falling back
+  [LLM] fell back to regex engine for this article
+       ✓ wrote 2026-09-18-reviving-our-supra-2jz-powered-bmw-e46-m3.md
+  [ 8] Watch Max Verstappen Pass Dozens of Karts in One Start While Racing 10
+       slug: watch-max-verstappen-pass-dozens-of-karts-in-one-start-while-racing-10 | tags: Motorsport
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (458 words < 800 min) — skipping
+  [ 9] Volkswagen ID 3 GTI Is A Rear-Wheel-Drive EV With Golf R Power, And Do
+       slug: volkswagen-id-3-gti-is-a-rear-wheel-drive-ev-with-golf-r-power-and-don | tags: Volkswagen, Electric
+       [body] ✓ 6 paragraphs fetched
+       [SKIP] body too short (453 words < 800 min) — skipping
+  [10] Hyundai's Steering Wheel Wants To Smell Your Breath
+       slug: hyundais-steering-wheel-wants-to-smell-your-breath | tags: Hyundai
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (515 words < 800 min) — skipping
+  [11] The Mercedes CLA Is One Of America's Quickest Charging EVs: Test
+       slug: the-mercedes-cla-is-one-of-americas-quickest-charging-evs-test | tags: Mercedes, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [12] The Aventon Level 3 Made Me Fall Back In Love With E-Biking
+       slug: the-aventon-level-3-made-me-fall-back-in-love-with-e-biking | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] Baseball Fans Rejoice, AM Radio For Every Vehicle Act Passes House
+       slug: baseball-fans-rejoice-am-radio-for-every-vehicle-act-passes-house | tags: Electric
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (591 words < 800 min) — skipping
+  [14] The ID.3 EV Hatchback Just Became Volkswagen’s Most Powerful GTI
+       slug: the-id3-ev-hatchback-just-became-volkswagens-most-powerful-gti | tags: Volkswagen, Electric
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (755 words < 800 min) — skipping
+  [15] Tesla Says The Cybercab Is Street Legal. Regulators Want To Know How.
+       slug: tesla-says-the-cybercab-is-street-legal-regulators-want-to-know-how | tags: Tesla
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] 2027 Porsche Cayenne Electric Gives You Even More Luxury-Grade Options
+       slug: 2027-porsche-cayenne-electric-gives-you-even-more-luxury-grade-options | tags: Porsche, Electric
+       [body] ✓ 10 paragraphs fetched
+       [SKIP] body too short (558 words < 800 min) — skipping
+  [17] Porsche Cayenne Electric Adds 92 New Colors, Power-Closing Doors for 2
+       slug: porsche-cayenne-electric-adds-92-new-colors-power-closing-doors-for-20 | tags: Porsche, Electric
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (198 words < 800 min) — skipping
+  [18] The Porsche Cayenne Electric Can Now Charge Wirelessly
+       slug: the-porsche-cayenne-electric-can-now-charge-wirelessly | tags: Porsche, Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+
+  ℹ 16 article(s) skipped (body < 800 words)
+
+✓ Done. 2 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-18 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 2 generated, 4 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-18
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 4
+  LLM disabled: False

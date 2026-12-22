@@ -1,0 +1,133 @@
+
+============================================================
+▶ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/daily_news_fetcher.py
+============================================================
+[00:00] TopGear: 5 articles
+[00:00] CarAndDriver: 10 articles
+[00:00] RoadandTrack: 10 articles
+[00:00] TheDrive: 8 articles
+[00:00] Jalopnik: 10 articles
+[00:00] Evo-GN: 5 articles
+[00:00] MotorTrend: 5 articles
+[00:00] Motor1: 10 articles
+[00:00] Carscoops: 10 articles
+[00:00] InsideEVs: 9 articles
+[00:00] SupercarBlog: 5 articles
+[00:00] TTAC: 10 articles
+[00:00] ArsTechnica: 2 articles
+[00:00] MiniMax translation failed: HTTP Error 429: Too Many Requests
+[00:00] Using API key for 20 titles
+[00:00] Updated daily-brief.md with 20 detailed articles (bilingual)
+[00:00] Done. Fetched 99 total articles, keeping top 20
+✓ Step 1/3: Fetch RSS → daily-brief.md (20 headlines, 3 will be published) — OK
+
+============================================================
+▶ Step 2/3: Generate website posts for 2026-09-15 — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/news_to_website.py --date 2026-09-15
+============================================================
+📰 news_to_website.py v3 — 2026-09-15
+   brief:  /home/hermes/car-evolution-project/agent-meta/daily-brief.md
+   output: /home/hermes/car-evolution-project/website/_posts
+   llm:    enabled
+
+Found 20 entries in daily-brief.md
+
+Dedup: 16 unique slugs published in last 7d
+  ↳ skipped 2 duplicate(s):
+     • 21-car-design-easter-eggs-you-never-knew-about — 21 car design Easter eggs you never knew about - topgear.com
+     • rugged-2026-honda-pilot-trailsport — Rugged? 2026 Honda Pilot TrailSport
+  ✓ 3 fresh articles queued
+
+Processing up to 17 candidates (target 3 published)
+
+       [Q3] title cleaned: 'The 2027 Honda Passport TrailSport Gets More Ground Cle' → 'The 2027 Honda Passport TrailSport Gets More Ground Cle'
+  [ 1] The 2027 Honda Passport TrailSport Gets More Ground Clearance and Off-
+       slug: the-2027-honda-passport-trailsport-gets-more-ground-clearance-and-off- | tags: Honda
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (302 words < 800 min) — skipping
+  [ 3] EV batteries last longer than drivers feared
+       slug: ev-batteries-last-longer-than-drivers-feared | tags: Electric
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [ 5] Question of the Day: Does the Average Price Matter Anymore?
+       slug: question-of-the-day-does-the-average-price-matter-anymore | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (477 words < 800 min) — skipping
+       [Q3] title cleaned: 'Mercedes-AMG CLE 646 Spezialanfertigung – pictures - ev' → 'Mercedes-AMG CLE 646 Spezialanfertigung'
+  [ 6] Mercedes-AMG CLE 646 Spezialanfertigung
+       slug: mercedes-amg-cle-646-spezialanfertigung | tags: Mercedes
+       [body] ✓ 3 paragraphs fetched
+       [SKIP] body too short (120 words < 800 min) — skipping
+       [Q3] title cleaned: 'Woah, Porsche just made €1bn from selling off its stake' → 'Woah, Porsche just made €1bn from selling off its stake'
+  [ 8] Woah, Porsche just made €1bn from selling off its stake in Bugatti
+       slug: woah-porsche-just-made-1bn-from-selling-off-its-stake-in-bugatti | tags: Porsche
+       [body] ✓ 12 paragraphs fetched
+       [SKIP] body too short (428 words < 800 min) — skipping
+       [Q3] title cleaned: 'The AMB 002 is a two-wheeled Aston Martin that weighs j' → 'The AMB 002 is a two-wheeled Aston Martin that weighs j'
+  [ 9] The AMB 002 is a two-wheeled Aston Martin that weighs just 190kg*
+       slug: the-amb-002-is-a-two-wheeled-aston-martin-that-weighs-just-190kg | tags: Aston Martin
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (367 words < 800 min) — skipping
+  [10] Kyle Larson Ends Winless Streak at Record-Breaking Caution-Filled Race
+       slug: kyle-larson-ends-winless-streak-at-record-breaking-caution-filled-race | tags: Industry
+       [body] ✓ 11 paragraphs fetched
+       [SKIP] body too short (484 words < 800 min) — skipping
+  [11] Copart’s $1.9 Billion Bet Is About Controlling the Used-Car Pipeline
+       slug: coparts-19-billion-bet-is-about-controlling-the-used-car-pipeline | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+       [Q3] title cleaned: 'Ignore The Hate Because The Dodge Charger R/T Is A Trul' → 'Ignore The Hate Because The Dodge Charger R/T Is A Trul'
+  [12] Ignore The Hate Because The Dodge Charger R/T Is A Truly Impressive Mu
+       slug: ignore-the-hate-because-the-dodge-charger-rt-is-a-truly-impressive-mus | tags: Dodge
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [13] This Rare Ford Cortina Wagon Is Infused with Lotus Spirit
+       slug: this-rare-ford-cortina-wagon-is-infused-with-lotus-spirit | tags: Ford
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (513 words < 800 min) — skipping
+  [14] Antonelli Wins Inaugural Spanish Grand Prix at Madring Following Norri
+       slug: antonelli-wins-inaugural-spanish-grand-prix-at-madring-following-norri | tags: Motorsport
+       [body] ✓ 16 paragraphs fetched
+       [SKIP] body too short (603 words < 800 min) — skipping
+  [15] People Are Mad About The Jeep Recon's 222-Mile Range. Here's What They
+       slug: people-are-mad-about-the-jeep-recons-222-mile-range-heres-what-theyre- | tags: Industry
+       [SKIP] no body fetched — cannot verify ≥800 words, skipping
+  [16] Buy This NASCAR 1957 Ford Fairlane From When Stock Cars Were Actually 
+       slug: buy-this-nascar-1957-ford-fairlane-from-when-stock-cars-were-actually- | tags: Ford
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (505 words < 800 min) — skipping
+  [17] Survey: These Vehicles Will Most Likely Hit the 250,000-Mile Mark
+       slug: survey-these-vehicles-will-most-likely-hit-the-250000-mile-mark | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (603 words < 800 min) — skipping
+  [18] One of the Most Sorted Miatas Out There Is Ford EcoBoost-Powered
+       slug: one-of-the-most-sorted-miatas-out-there-is-ford-ecoboost-powered | tags: Ford
+       [body] ✓ 7 paragraphs fetched
+       [SKIP] body too short (425 words < 800 min) — skipping
+  [19] Suddenly 56% of Drivers Say High Gas Prices Have Them Interested in EV
+       slug: suddenly-56-of-drivers-say-high-gas-prices-have-them-interested-in-evs | tags: Electric
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (459 words < 800 min) — skipping
+  [20] Pit Crew Members Hit By Out-of-Control Wrecking Cars in Huge Pit Lane 
+       slug: pit-crew-members-hit-by-out-of-control-wrecking-cars-in-huge-pit-lane- | tags: Industry
+       [body] ✓ 8 paragraphs fetched
+       [SKIP] body too short (370 words < 800 min) — skipping
+
+  ℹ 17 article(s) skipped (body < 800 words)
+
+✓ Done. 0 posts written to /home/hermes/car-evolution-project/website/_posts
+   Images saved under: /home/hermes/car-evolution-project/website/static/images/news
+✓ Step 2/3: Generate website posts for 2026-09-15 — OK
+
+============================================================
+▶ Step 2b/3: Generate 1200x630 OG images — /home/hermes/apps/hermes-agent/venv/bin/python3 /home/hermes/car-evolution-project/scripts/og_image_generator.py --days 2
+============================================================
+[OG] processing 6 posts
+[OG] done. 0 generated, 6 cached, 0 failed
+✓ Step 2b/3: Generate 1200x630 OG images — OK
+
+============================================================
+📋 Pipeline Summary — 2026-09-15
+============================================================
+  Step 1 (fetch): ✅
+  Step 2 (website): ✅
+  Step 3 (git): done
+  LLM rephrased: 0
+  LLM fallback: 0
+  LLM disabled: False
